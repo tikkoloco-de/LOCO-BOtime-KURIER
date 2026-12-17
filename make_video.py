@@ -93,13 +93,23 @@ def folie_titel(daten, index, gesamt):
     # Kopf
     d.text((72, 96), "LOCO BOTIME KURIER", font=font(40, True), fill=ACCENT)
     meta = daten.get("meta", {})
-    d.text((72, 152), f'{meta.get("datum", "")}  ·  {meta.get("kw", "")}',
+    uhr = (meta.get("stand", "")[-5:] + " Uhr") if meta.get("stand") else ""
+    d.text((72, 152), f'{meta.get("datum", "")}  ·  {meta.get("kw", "")}' + (f'  ·  {uhr}' if uhr else ""),
            font=font(30), fill=MUTED)
     d.line([72, 214, W - 72, 214], fill=(30, 41, 59), width=3)
 
     s1 = daten.get("seite1", {})
-    d.text((72, 300), "DIE THEMEN DES TAGES", font=font(34, True), fill=AMBER)
-    y = text_block(d, (72, 370), s1.get("schlagzeile", "Ausgabe des Tages"), font(78, True), TEXT, W - 144, 1.15)
+    aufhaenger = meta.get("aufhaenger") or ""
+    kopf = 300
+    if aufhaenger:
+        d.text((72, 286), "JETZT GRATIS", font=font(32, True), fill=GREEN)
+        # "Gratis:" am Anfang waere doppelt zur Ueberschrift
+        aufhaenger = re.sub(r"^Gratis:\s*", "", aufhaenger)
+        y0 = text_block(d, (72, 336), aufhaenger, font(46, True), GREEN, W - 144, 1.25)
+        kopf = y0 + 54
+        d.line([72, kopf - 24, W - 72, kopf - 24], fill=(30, 41, 59), width=2)
+    d.text((72, kopf), "DIE THEMEN DES TAGES", font=font(34, True), fill=AMBER)
+    y = text_block(d, (72, kopf + 70), s1.get("schlagzeile", "Ausgabe des Tages"), font(70, True), TEXT, W - 144, 1.15)
     y = text_block(d, (72, y + 40), s1.get("untertitel", ""), font(42), MUTED, W - 144, 1.3)
 
     # Kennzahlen-Kacheln – direkt unter dem Untertitel, aber nie in die Fusszeile
@@ -234,7 +244,9 @@ def baue_video(pfad_news="news.json", ziel="video", dauer=4, mit_cover=False):
     with open(pfad_news, encoding="utf-8") as f:
         daten = json.load(f)
 
-    heute = datetime.now(ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d")
+    jetzt_berlin = datetime.now(ZoneInfo("Europe/Berlin"))
+    heute = jetzt_berlin.strftime("%Y-%m-%d")
+    stunde_datei = jetzt_berlin.strftime("%H")
     os.makedirs(ziel, exist_ok=True)
     frames_dir = os.path.join(ziel, f"frames-{heute}")
     os.makedirs(frames_dir, exist_ok=True)
@@ -262,7 +274,7 @@ def baue_video(pfad_news="news.json", ziel="video", dauer=4, mit_cover=False):
 
     ausgabe = os.path.join("reels")
     os.makedirs(ausgabe, exist_ok=True)
-    mp4 = os.path.join(ausgabe, f"{heute}.mp4")
+    mp4 = os.path.join(ausgabe, f"{heute}-{stunde_datei}.mp4")
     cmd = ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", liste,
            "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "medium",
            "-crf", "20", "-movflags", "+faststart", mp4]
