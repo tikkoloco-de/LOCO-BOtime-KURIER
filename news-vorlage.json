@@ -1,444 +1,476 @@
 {
-  "meta": {
-    "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
-    "kw": "KW 51",
-    "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt."
-  },
-  "seite1": {
-    "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
-    "untertitel": "Zwei große Wirtschaftsräume rücken enger zusammen",
-    "text": "Nach rund zwei Jahrzehnten Verhandlungen haben die Europäische Union und Indien ein Handelsabkommen unterzeichnet. Es soll den Austausch von Waren und Dienstleistungen erleichtern und eine der größten Freihandelszonen der Welt schaffen.<br><br>Für Unternehmen eröffnet das neue Möglichkeiten. Gleichzeitig wird entscheidend sein, wie die Vereinbarungen in der Praxis umgesetzt werden – und welche Branchen besonders profitieren.",
-    "deutschland_bezug": "Deutschland ist stark vom internationalen Handel abhängig. Neue Absatzmärkte können Unternehmen helfen, ihre Geschäfte breiter aufzustellen. Für Verbraucher stellt sich dagegen die Frage, ob mehr Wettbewerb tatsächlich zu günstigeren Produkten führt.",
-    "weitere_themen": [
-      "Mieterschutz: Bundestag beschließt Änderungen am Mietrecht.",
-      "Ostfriesland: A31-Baustelle zwischen Riepe und Emden bleibt ein Thema.",
-      "Gaming: Steam-Wintersale startet am 17. Dezember.",
-      "Bundesliga: Dortmund führt die Tabelle nach 13 Spieltagen an.",
-      "Technik: KI, digitale Dienste und die Zukunft des Spielens."
-    ],
-    "titelgedanke": "Große Entscheidungen fallen in Brüssel und Berlin. Ihre Auswirkungen spüren Menschen aber oft ganz konkret vor Ort."
-  },
-  "seite2": [
-    {
-      "titel": "Mieterschutz: Bundestag beschließt Änderungen",
-      "text": "Der Bundestag hat am 17. Dezember Änderungen im Mietrecht beschlossen. Im Mittelpunkt stehen unter anderem möbliertes Wohnen, Indexmieten und der Schutz von Mietern bei Zahlungsrückständen. Die Reform soll die Mietpreisbremse wirksamer machen und den Wohnungsmarkt für langfristige Mietverhältnisse stärken.",
-      "einordnung": "Der entscheidende Punkt bleibt die Umsetzung: Gesetzliche Regeln helfen nur dann, wenn sie verständlich sind, kontrolliert werden können und bei den Betroffenen ankommen."
-    },
-    {
-      "titel": "Neuer Präsident für die Europäische Zentralbank",
-      "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos als nächsten Präsidenten der Europäischen Zentralbank bestätigt. Er soll auf Christine Lagarde folgen. Die EZB steht vor schwierigen Aufgaben: Preisstabilität sichern und die wirtschaftliche Entwicklung im Blick behalten.",
-      "einordnung": "Für Verbraucher sind Zinsentscheidungen besonders bei Krediten, Baufinanzierungen und Sparprodukten relevant."
-    },
-    {
-      "titel": "DAX über 25.000 Punkten",
-      "text": "Der deutsche Leitindex startete am Donnerstag mit deutlichem Plus über der Marke von 25.000 Punkten. Als Gründe wurden positive Vorgaben aus den USA und stärkere Halbleiterwerte genannt. Auch die Industrieaufträge entwickelten sich besser.",
-      "einordnung": "Ein starker Börsentag ist noch kein Beweis für einen dauerhaften Aufschwung. Anleger und Unternehmen müssen weiterhin mit Unsicherheiten rechnen."
-    },
-    {
-      "titel": "Weitere Meldung: Digitale Fahrerlaubnis",
-      "text": "Autofahrer dürfen ihren Führerschein inzwischen auch digital vorzeigen, beispielsweise bei einer Polizeikontrolle. Das ist ein weiterer Schritt bei der Digitalisierung staatlicher Dokumente.",
-      "einordnung": "Die klassische Karte sollte dennoch nicht vorschnell entsorgt werden: Entscheidend ist, ob das Smartphone einsatzbereit ist."
-    }
+ "meta": {
+  "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
+  "kw": "KW 51",
+  "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt."
+ },
+ "seite1": {
+  "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
+  "untertitel": "Zwei große Wirtschaftsräume rücken enger zusammen",
+  "text": "Nach rund zwei Jahrzehnten Verhandlungen haben die Europäische Union und Indien ein Handelsabkommen unterzeichnet. Es soll den Austausch von Waren und Dienstleistungen erleichtern und eine der größten Freihandelszonen der Welt schaffen.<br><br>Für Unternehmen eröffnet das neue Möglichkeiten. Gleichzeitig wird entscheidend sein, wie die Vereinbarungen in der Praxis umgesetzt werden – und welche Branchen besonders profitieren.",
+  "deutschland_bezug": "Deutschland ist stark vom internationalen Handel abhängig. Neue Absatzmärkte können Unternehmen helfen, ihre Geschäfte breiter aufzustellen. Für Verbraucher stellt sich dagegen die Frage, ob mehr Wettbewerb tatsächlich zu günstigeren Produkten führt.",
+  "weitere_themen": [
+   "Mieterschutz: Bundestag beschließt Änderungen am Mietrecht.",
+   "Ostfriesland: A31-Baustelle zwischen Riepe und Emden bleibt ein Thema.",
+   "Gaming: Steam-Wintersale startet am 17. Dezember.",
+   "Bundesliga: Dortmund führt die Tabelle nach 13 Spieltagen an.",
+   "Technik: KI, digitale Dienste und die Zukunft des Spielens."
   ],
-  "seite3": [
-    {
-      "ort": "A31 · RIEPE – EMDEN",
-      "titel": "Fahrbahnerneuerung zwischen Riepe und Emden",
-      "text": "Die Arbeiten auf der A31 zwischen Riepe und Emden-Ost sollten ursprünglich bis zum 18. Dezember abgeschlossen sein. Am 17. Dezember wurde weiterhin über die laufende Baustelle berichtet.",
-      "tipp": "Unser Verkehrstipp: Vor Fahrtantritt die aktuelle Verkehrslage prüfen und bei wichtigen Terminen etwas zusätzliche Zeit einplanen."
-    },
-    {
-      "ort": "AURICH",
-      "titel": "Gemeinsam laufen statt allein",
-      "text": "Ein Bericht aus Aurich stellt Michel Witting und seinen Social Running Club vor. Laufen ist dabei nicht nur Sport, sondern eine Möglichkeit, Kontakte zu knüpfen und eine feste Gemeinschaft aufzubauen.",
-      "tipp": "Norden, Hage, Aurich, Wiesmoor, Emden und Leer im regelmäßigen lokalen Blick."
-    },
-    {
-      "ort": "LANDKREIS AURICH",
-      "titel": "Zukunft der Altkleidersammlung",
-      "text": "Nach Problemen mit Altkleidercontainern prüft der Landkreis Aurich mögliche neue Lösungen für Umweltschutz und Abfallwirtschaft.",
-      "tipp": "Wichtig ist eine Lösung, die verhindert, dass Sammelstellen zu Abladeplätzen werden."
-    },
-    {
-      "ort": "EMDEN",
-      "titel": "Neuer Träger für das Haus Simeon",
-      "text": "Für das Pflegeheim Haus Simeon in Emden wurde ein neuer Träger gemeldet. Im Mittelpunkt stehen die Versorgung der Bewohner und die Kontinuität der Betreuung.",
-      "tipp": "Leserhinweis: Lokale Themenvorschläge aus Ostfriesland sind jederzeit willkommen."
-    }
+  "titelgedanke": "Große Entscheidungen fallen in Brüssel und Berlin. Ihre Auswirkungen spüren Menschen aber oft ganz konkret vor Ort."
+ },
+ "seite2": [
+  {
+   "titel": "Mieterschutz: Bundestag beschließt Änderungen",
+   "text": "Der Bundestag hat am 17. Dezember Änderungen im Mietrecht beschlossen. Im Mittelpunkt stehen unter anderem möbliertes Wohnen, Indexmieten und der Schutz von Mietern bei Zahlungsrückständen. Die Reform soll die Mietpreisbremse wirksamer machen und den Wohnungsmarkt für langfristige Mietverhältnisse stärken.",
+   "einordnung": "Der entscheidende Punkt bleibt die Umsetzung: Gesetzliche Regeln helfen nur dann, wenn sie verständlich sind, kontrolliert werden können und bei den Betroffenen ankommen."
+  },
+  {
+   "titel": "Neuer Präsident für die Europäische Zentralbank",
+   "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos als nächsten Präsidenten der Europäischen Zentralbank bestätigt. Er soll auf Christine Lagarde folgen. Die EZB steht vor schwierigen Aufgaben: Preisstabilität sichern und die wirtschaftliche Entwicklung im Blick behalten.",
+   "einordnung": "Für Verbraucher sind Zinsentscheidungen besonders bei Krediten, Baufinanzierungen und Sparprodukten relevant."
+  },
+  {
+   "titel": "DAX über 25.000 Punkten",
+   "text": "Der deutsche Leitindex startete am Donnerstag mit deutlichem Plus über der Marke von 25.000 Punkten. Als Gründe wurden positive Vorgaben aus den USA und stärkere Halbleiterwerte genannt. Auch die Industrieaufträge entwickelten sich besser.",
+   "einordnung": "Ein starker Börsentag ist noch kein Beweis für einen dauerhaften Aufschwung. Anleger und Unternehmen müssen weiterhin mit Unsicherheiten rechnen."
+  },
+  {
+   "titel": "Weitere Meldung: Digitale Fahrerlaubnis",
+   "text": "Autofahrer dürfen ihren Führerschein inzwischen auch digital vorzeigen, beispielsweise bei einer Polizeikontrolle. Das ist ein weiterer Schritt bei der Digitalisierung staatlicher Dokumente.",
+   "einordnung": "Die klassische Karte sollte dennoch nicht vorschnell entsorgt werden: Entscheidend ist, ob das Smartphone einsatzbereit ist."
+  }
+ ],
+ "seite3": [
+  {
+   "ort": "A31 · RIEPE – EMDEN",
+   "titel": "Fahrbahnerneuerung zwischen Riepe und Emden",
+   "text": "Die Arbeiten auf der A31 zwischen Riepe und Emden-Ost sollten ursprünglich bis zum 18. Dezember abgeschlossen sein. Am 17. Dezember wurde weiterhin über die laufende Baustelle berichtet.",
+   "tipp": "Unser Verkehrstipp: Vor Fahrtantritt die aktuelle Verkehrslage prüfen und bei wichtigen Terminen etwas zusätzliche Zeit einplanen."
+  },
+  {
+   "ort": "AURICH",
+   "titel": "Gemeinsam laufen statt allein",
+   "text": "Ein Bericht aus Aurich stellt Michel Witting und seinen Social Running Club vor. Laufen ist dabei nicht nur Sport, sondern eine Möglichkeit, Kontakte zu knüpfen und eine feste Gemeinschaft aufzubauen.",
+   "tipp": "Norden, Hage, Aurich, Wiesmoor, Emden und Leer im regelmäßigen lokalen Blick."
+  },
+  {
+   "ort": "LANDKREIS AURICH",
+   "titel": "Zukunft der Altkleidersammlung",
+   "text": "Nach Problemen mit Altkleidercontainern prüft der Landkreis Aurich mögliche neue Lösungen für Umweltschutz und Abfallwirtschaft.",
+   "tipp": "Wichtig ist eine Lösung, die verhindert, dass Sammelstellen zu Abladeplätzen werden."
+  },
+  {
+   "ort": "EMDEN",
+   "titel": "Neuer Träger für das Haus Simeon",
+   "text": "Für das Pflegeheim Haus Simeon in Emden wurde ein neuer Träger gemeldet. Im Mittelpunkt stehen die Versorgung der Bewohner und die Kontinuität der Betreuung.",
+   "tipp": "Leserhinweis: Lokale Themenvorschläge aus Ostfriesland sind jederzeit willkommen."
+  }
+ ],
+ "seite4": {
+  "ki_titel": "Künstliche Intelligenz: Fortschritt braucht Regeln",
+  "ki_text": "Künstliche Intelligenz verändert die digitale Welt. In den USA muss Google wegen KI-Funktionen in Suchmaschinen für Schulen eine milliardenschwere Strafe zahlen. Der Fall zeigt, wie sensibel der Einsatz von KI im Bildungsbereich ist.",
+  "ki_tipps": [
+   "Persönliche Daten nicht unüberlegt in KI-Dienste eingeben.",
+   "Wichtige Informationen anhand verlässlicher Quellen überprüfen.",
+   "KI-Ergebnisse nicht automatisch als Wahrheit übernehmen.",
+   "Bei Bildern, Texten und Videos auf Urheberrechte achten.",
+   "KI als Werkzeug einsetzen – nicht als Ersatz für eigenes Denken."
   ],
-  "seite4": {
-    "ki_titel": "Künstliche Intelligenz: Fortschritt braucht Regeln",
-    "ki_text": "Künstliche Intelligenz verändert die digitale Welt. In den USA muss Google wegen KI-Funktionen in Suchmaschinen für Schulen eine milliardenschwere Strafe zahlen. Der Fall zeigt, wie sensibel der Einsatz von KI im Bildungsbereich ist.",
-    "ki_tipps": [
-      "Persönliche Daten nicht unüberlegt in KI-Dienste eingeben.",
-      "Wichtige Informationen anhand verlässlicher Quellen überprüfen.",
-      "KI-Ergebnisse nicht automatisch als Wahrheit übernehmen.",
-      "Bei Bildern, Texten und Videos auf Urheberrechte achten.",
-      "KI als Werkzeug einsetzen – nicht als Ersatz für eigenes Denken."
-    ],
-    "pc_check": [
-      "Grafikkarte: Besonders wichtig für hohe Auflösungen und anspruchsvolle Effekte.",
-      "Prozessor: Entscheidend für Simulationen, Strategiespiele und hohe Bildraten.",
-      "Arbeitsspeicher: Genügend RAM verhindert Engpässe beim Spielen und Multitasking.",
-      "SSD: Verkürzt Ladezeiten und macht das System im Alltag angenehmer.",
-      "Netzteil & Kühlung: Qualität und Reserven sind wichtiger als ein auffälliges Gehäuse."
-    ]
-  },
-  "seite5": {
-    "sale_titel": "Steam-Wintersale: Die große Versuchung zum Jahresende",
-    "sale_text": "Der Steam-Wintersale beginnt am 17. Dezember und läuft bis zum 4. Januar. Für PC-Spieler ist das die Gelegenheit, die Wunschliste zu prüfen – doch Rabatte sind nicht automatisch gute Käufe.",
-    "sale_regeln": [
-      "Vorher eine Wunschliste anlegen.",
-      "Frühere Preise vergleichen.",
-      "Nicht nur wegen eines großen Rabatt-Prozents kaufen.",
-      "Systemanforderungen und Bewertungen prüfen.",
-      "Das eigene Spiele-Backlog nicht vergessen."
-    ],
-    "updates_titel": "Dezember bringt Updates statt Spieleflut",
-    "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
-    "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert."
-  },
-  "seite6": {
-    "ps_titel": "PlayStation 5: Astro Bot verstärkt den Spielekatalog",
-    "ps_text": "Sony meldet für den Dezember-Zugang zum PlayStation-Plus-Spielekatalog unter anderem Astro Bot, Mass Effect Legendary Edition und Dynasty Warriors: Origins. Zudem hat Capcom Mega Man: Dual Override für den 23. April 2027 (PS5/PS4) angekündigt.",
-    "nintendo_titel": "Nintendo: Die Community bleibt neugierig",
-    "nintendo_text": "Für diese Ausgabe liegt keine belastbare aktuelle Nintendo-Ankündigung vom 17. Dezember vor. Deshalb verzichten wir bewusst auf erfundene Direct-Termine oder unbestätigte Leaks.",
-    "nintendo_wunschliste": [
-      "Mehr Informationen zu kommenden Switch-2-Spielen.",
-      "Neue Abenteuer mit Mario und Zelda.",
-      "Langfristige Unterstützung für Pokémon.",
-      "Klare Kommunikation zu Updates und Abwärtskompatibilität."
-    ]
-  },
-  "seite7": {
-    "schlagzeile": "Dortmund führt – Bayern bleibt in Schlagdistanz",
-    "spitze": "Dortmund hat sich mit 30 Punkten eine gute Ausgangslage erarbeitet. Leverkusen (28) und Freiburg (27) folgen knapp dahinter, Bayern liegt auf Rang vier (26).",
-    "keller": "Auf den letzten Plätzen wird es für Schalke (10), Union Berlin (7) und Schlusslicht Borussia Mönchengladbach (6) zunehmend kritisch.",
-    "kommentar": "Eine Tabelle nach 13 Spieltagen ist noch keine Saisonentscheidung. Aber sie zeigt, wer konstant arbeitet und wer sich schon früh mit Problemen beschäftigen muss.",
-    "tabelle": [
-      [
-        1,
-        "Borussia Dortmund",
-        13,
-        30,
-        "9-3-1",
-        "23:11",
-        "+12"
-      ],
-      [
-        2,
-        "Bayer 04 Leverkusen",
-        13,
-        28,
-        "9-1-3",
-        "32:19",
-        "+13"
-      ],
-      [
-        3,
-        "SC Freiburg",
-        13,
-        27,
-        "8-3-2",
-        "28:14",
-        "+14"
-      ],
-      [
-        4,
-        "FC Bayern München",
-        13,
-        26,
-        "7-5-1",
-        "32:13",
-        "+19"
-      ],
-      [
-        5,
-        "RB Leipzig",
-        13,
-        22,
-        "7-1-5",
-        "36:23",
-        "+13"
-      ],
-      [
-        6,
-        "Eintracht Frankfurt",
-        13,
-        20,
-        "5-5-3",
-        "22:25",
-        "-3"
-      ],
-      [
-        7,
-        "SV Werder Bremen",
-        13,
-        19,
-        "5-4-4",
-        "25:23",
-        "+2"
-      ],
-      [
-        8,
-        "SV Elversberg",
-        13,
-        19,
-        "6-1-6",
-        "26:27",
-        "-1"
-      ],
-      [
-        9,
-        "FC Augsburg",
-        13,
-        18,
-        "5-3-5",
-        "31:25",
-        "+6"
-      ],
-      [
-        10,
-        "VfB Stuttgart",
-        13,
-        17,
-        "5-2-6",
-        "21:23",
-        "-2"
-      ],
-      [
-        11,
-        "1. FC Köln",
-        13,
-        16,
-        "4-4-5",
-        "20:18",
-        "+2"
-      ],
-      [
-        12,
-        "1. FSV Mainz 05",
-        13,
-        16,
-        "5-1-7",
-        "25:28",
-        "-3"
-      ],
-      [
-        13,
-        "TSG 1899 Hoffenheim",
-        13,
-        16,
-        "5-1-7",
-        "20:24",
-        "-4"
-      ],
-      [
-        14,
-        "Hamburger SV",
-        13,
-        16,
-        "5-1-7",
-        "13:28",
-        "-15"
-      ],
-      [
-        15,
-        "SC Paderborn 07",
-        13,
-        13,
-        "3-4-6",
-        "17:21",
-        "-4"
-      ],
-      [
-        16,
-        "FC Schalke 04",
-        13,
-        10,
-        "2-4-7",
-        "9:21",
-        "-12"
-      ],
-      [
-        17,
-        "1. FC Union Berlin",
-        13,
-        7,
-        "1-4-8",
-        "11:32",
-        "-21"
-      ],
-      [
-        18,
-        "Borussia Mönchengladbach",
-        13,
-        6,
-        "1-3-9",
-        "18:34",
-        "-16"
-      ]
-    ]
-  },
-  "seite8": {
-    "satire_titel": "Der ganz normale Dezember-Wahnsinn",
-    "satire_text": "Es ist Dezember. Die Straßen werden voller, die Einkaufslisten länger und die Zeit bis Weihnachten kürzer. Und irgendwo sitzt jemand vor dem PC, öffnet Steam und denkt: „Nur mal kurz schauen.“ Zwei Stunden später sind sieben Spiele auf der Wunschliste, drei im Warenkorb und das eigentliche Spiel ist immer noch nicht gestartet.",
-    "satire_moral": "Nicht jede digitale Versuchung muss angenommen werden. Manchmal ist der beste Fortschritt, einfach den Rechner auszuschalten.",
-    "karussell": [
-      "Folie 1: LOCO BOtime KURIER – Die Ausgabe vom 17. Dezember 2026.",
-      "Folie 2: EU und Indien unterzeichnen Handelsabkommen – ein großer Schritt für den internationalen Handel.",
-      "Folie 3: Bundestag beschließt Änderungen beim Mieterschutz.",
-      "Folie 4: Ostfriesland im Blick – A31-Baustelle zwischen Riepe und Emden bleibt Thema.",
-      "Folie 5: Bundesliga: Dortmund steht nach 13 Spieltagen an der Spitze."
-    ],
-    "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
-  },
-  "gratis": {
-    "stand": "17.12.2026 18:55",
-    "steam": [
-      {
-        "titel": "World of Warships – Starterpaket: Ishizuchi",
-        "typ": "Zum Behalten",
-        "wert": "21,78 €",
-        "url": "https://store.steampowered.com/app/844890",
-        "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
-        "bis": "",
-        "bis_iso": ""
-      },
-      {
-        "titel": "ARK: Survival Ascended",
-        "typ": "Gratis-Wochenende",
-        "wert": "44,99 €",
-        "url": "https://store.steampowered.com/app/2399830",
-        "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/157abe35b22e96ea4ecea8eb723fb923ea198715/capsule_616x353.jpg?t=1797457053",
-        "bis": "17.12. 19:00",
-        "bis_iso": "2026-12-17T18:00:00+00:00"
-      }
-    ],
-    "epic": [
-      {
-        "titel": "My Time at Sandrock",
-        "typ": "Geschenk im Spiel",
-        "wert": "",
-        "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
-        "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
-        "bis": "18.12. 17:00",
-        "bis_iso": "2026-12-18T16:00:00+00:00"
-      }
-    ],
-    "gog": [],
-    "naechste": [
-      {
-        "titel": "Mystery-Spiel",
-        "typ": "Zum Behalten",
-        "wert": "",
-        "url": "https://store.epicgames.com/p/[]?lang=de",
-        "bild": "",
-        "ab": "18.12. 17:00",
-        "ab_iso": "2026-12-18T16:00:00+00:00",
-        "store": "Epic Games Store"
-      }
-    ],
-    "f2p": [
-      {
-        "name": "Counter-Strike 2",
-        "spieler": "1.042.200",
-        "hoch": "1.178.163"
-      },
-      {
-        "name": "Dota 2",
-        "spieler": "735.879",
-        "hoch": "769.697"
-      },
-      {
-        "name": "Path of Exile 2",
-        "spieler": "502.018",
-        "hoch": "544.095"
-      },
-      {
-        "name": "ROB RUN",
-        "spieler": "347.894",
-        "hoch": "380.925"
-      },
-      {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "303.185",
-        "hoch": "824.845"
-      },
-      {
-        "name": "Bongo Cat",
-        "spieler": "198.566",
-        "hoch": "211.267"
-      },
-      {
-        "name": "Team Fortress 2",
-        "spieler": "115.082",
-        "hoch": "115.821"
-      },
-      {
-        "name": "AION 2",
-        "spieler": "92.760",
-        "hoch": "101.271"
-      },
-      {
-        "name": "War Thunder",
-        "spieler": "83.999",
-        "hoch": "97.588"
-      },
-      {
-        "name": "Apex Legends™",
-        "spieler": "74.600",
-        "hoch": "191.504"
-      }
-    ],
-    "quellen": [
-      "https://steamdb.com/de/tools/free-games/steam",
-      "https://steamdb.com/de/tools/free-games/epic",
-      "https://steamdb.com/de/tools/free-games/gog",
-      "store.steampowered.com/search (100 % Rabatt)"
-    ]
-  },
-  "umfrage": {
-    "id": "woche-2026-KW51",
-    "frage": "Was interessiert euch diese Woche am meisten?",
-    "optionen": [
-      "Deutschland & Welt",
-      "Ostfriesland",
-      "PC Gaming & Hardware",
-      "PlayStation 5",
-      "Nintendo & Switch 2",
-      "Bundesliga",
-      "Satire & Kommentare"
-    ]
-  },
-  "zitat": {
-    "text": "Erst informieren, dann mitreden.",
-    "her": "Leitsatz des LOCO BOtime KURIER"
-  },
-  "quiz": {
-    "id": "2026-12-17",
-    "frage": "Welches Land schließt mit der EU ein großes Handelsabkommen?",
-    "antworten": [
-      "Indien",
-      "Kanada",
-      "Brasilien",
-      "Japan"
-    ],
-    "richtig": 0,
-    "erklaerung": "Die EU und Indien haben das Abkommen nach rund zwei Jahrzehnten Verhandlungen unterzeichnet."
-  },
-  "glossar": [
-    {
-      "begriff": "Freihandelszone",
-      "erklaerung": "Ein Gebiet, in dem Waren ohne Zölle gehandelt werden."
-    },
-    {
-      "begriff": "Mieterschutz",
-      "erklaerung": "Regeln, die Mieter vor zu schnellen Erhöhungen und Kündigungen schützen."
-    },
-    {
-      "begriff": "Free-to-Play",
-      "erklaerung": "Spiele, die dauerhaft nichts kosten; finanziert wird über Extras im Spiel."
-    }
+  "pc_check": [
+   "Grafikkarte: Besonders wichtig für hohe Auflösungen und anspruchsvolle Effekte.",
+   "Prozessor: Entscheidend für Simulationen, Strategiespiele und hohe Bildraten.",
+   "Arbeitsspeicher: Genügend RAM verhindert Engpässe beim Spielen und Multitasking.",
+   "SSD: Verkürzt Ladezeiten und macht das System im Alltag angenehmer.",
+   "Netzteil & Kühlung: Qualität und Reserven sind wichtiger als ein auffälliges Gehäuse."
   ]
+ },
+ "seite5": {
+  "sale_titel": "Steam-Wintersale: Die große Versuchung zum Jahresende",
+  "sale_text": "Der Steam-Wintersale beginnt am 17. Dezember und läuft bis zum 4. Januar. Für PC-Spieler ist das die Gelegenheit, die Wunschliste zu prüfen – doch Rabatte sind nicht automatisch gute Käufe.",
+  "sale_regeln": [
+   "Vorher eine Wunschliste anlegen.",
+   "Frühere Preise vergleichen.",
+   "Nicht nur wegen eines großen Rabatt-Prozents kaufen.",
+   "Systemanforderungen und Bewertungen prüfen.",
+   "Das eigene Spiele-Backlog nicht vergessen."
+  ],
+  "updates_titel": "Dezember bringt Updates statt Spieleflut",
+  "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
+  "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert."
+ },
+ "seite6": {
+  "ps_titel": "PlayStation 5: Astro Bot verstärkt den Spielekatalog",
+  "ps_text": "Sony meldet für den Dezember-Zugang zum PlayStation-Plus-Spielekatalog unter anderem Astro Bot, Mass Effect Legendary Edition und Dynasty Warriors: Origins. Zudem hat Capcom Mega Man: Dual Override für den 23. April 2027 (PS5/PS4) angekündigt.",
+  "nintendo_titel": "Nintendo: Die Community bleibt neugierig",
+  "nintendo_text": "Für diese Ausgabe liegt keine belastbare aktuelle Nintendo-Ankündigung vom 17. Dezember vor. Deshalb verzichten wir bewusst auf erfundene Direct-Termine oder unbestätigte Leaks.",
+  "nintendo_wunschliste": [
+   "Mehr Informationen zu kommenden Switch-2-Spielen.",
+   "Neue Abenteuer mit Mario und Zelda.",
+   "Langfristige Unterstützung für Pokémon.",
+   "Klare Kommunikation zu Updates und Abwärtskompatibilität."
+  ]
+ },
+ "seite7": {
+  "schlagzeile": "Dortmund führt – Bayern bleibt in Schlagdistanz",
+  "spitze": "Dortmund hat sich mit 30 Punkten eine gute Ausgangslage erarbeitet. Leverkusen (28) und Freiburg (27) folgen knapp dahinter, Bayern liegt auf Rang vier (26).",
+  "keller": "Auf den letzten Plätzen wird es für Schalke (10), Union Berlin (7) und Schlusslicht Borussia Mönchengladbach (6) zunehmend kritisch.",
+  "kommentar": "Eine Tabelle nach 13 Spieltagen ist noch keine Saisonentscheidung. Aber sie zeigt, wer konstant arbeitet und wer sich schon früh mit Problemen beschäftigen muss.",
+  "tabelle": [
+   [
+    1,
+    "Borussia Dortmund",
+    13,
+    30,
+    "9-3-1",
+    "23:11",
+    "+12"
+   ],
+   [
+    2,
+    "Bayer 04 Leverkusen",
+    13,
+    28,
+    "9-1-3",
+    "32:19",
+    "+13"
+   ],
+   [
+    3,
+    "SC Freiburg",
+    13,
+    27,
+    "8-3-2",
+    "28:14",
+    "+14"
+   ],
+   [
+    4,
+    "FC Bayern München",
+    13,
+    26,
+    "7-5-1",
+    "32:13",
+    "+19"
+   ],
+   [
+    5,
+    "RB Leipzig",
+    13,
+    22,
+    "7-1-5",
+    "36:23",
+    "+13"
+   ],
+   [
+    6,
+    "Eintracht Frankfurt",
+    13,
+    20,
+    "5-5-3",
+    "22:25",
+    "-3"
+   ],
+   [
+    7,
+    "SV Werder Bremen",
+    13,
+    19,
+    "5-4-4",
+    "25:23",
+    "+2"
+   ],
+   [
+    8,
+    "SV Elversberg",
+    13,
+    19,
+    "6-1-6",
+    "26:27",
+    "-1"
+   ],
+   [
+    9,
+    "FC Augsburg",
+    13,
+    18,
+    "5-3-5",
+    "31:25",
+    "+6"
+   ],
+   [
+    10,
+    "VfB Stuttgart",
+    13,
+    17,
+    "5-2-6",
+    "21:23",
+    "-2"
+   ],
+   [
+    11,
+    "1. FC Köln",
+    13,
+    16,
+    "4-4-5",
+    "20:18",
+    "+2"
+   ],
+   [
+    12,
+    "1. FSV Mainz 05",
+    13,
+    16,
+    "5-1-7",
+    "25:28",
+    "-3"
+   ],
+   [
+    13,
+    "TSG 1899 Hoffenheim",
+    13,
+    16,
+    "5-1-7",
+    "20:24",
+    "-4"
+   ],
+   [
+    14,
+    "Hamburger SV",
+    13,
+    16,
+    "5-1-7",
+    "13:28",
+    "-15"
+   ],
+   [
+    15,
+    "SC Paderborn 07",
+    13,
+    13,
+    "3-4-6",
+    "17:21",
+    "-4"
+   ],
+   [
+    16,
+    "FC Schalke 04",
+    13,
+    10,
+    "2-4-7",
+    "9:21",
+    "-12"
+   ],
+   [
+    17,
+    "1. FC Union Berlin",
+    13,
+    7,
+    "1-4-8",
+    "11:32",
+    "-21"
+   ],
+   [
+    18,
+    "Borussia Mönchengladbach",
+    13,
+    6,
+    "1-3-9",
+    "18:34",
+    "-16"
+   ]
+  ]
+ },
+ "seite8": {
+  "satire_titel": "Der ganz normale Dezember-Wahnsinn",
+  "satire_text": "Es ist Dezember. Die Straßen werden voller, die Einkaufslisten länger und die Zeit bis Weihnachten kürzer. Und irgendwo sitzt jemand vor dem PC, öffnet Steam und denkt: „Nur mal kurz schauen.“ Zwei Stunden später sind sieben Spiele auf der Wunschliste, drei im Warenkorb und das eigentliche Spiel ist immer noch nicht gestartet.",
+  "satire_moral": "Nicht jede digitale Versuchung muss angenommen werden. Manchmal ist der beste Fortschritt, einfach den Rechner auszuschalten.",
+  "karussell": [
+   "Folie 1: LOCO BOtime KURIER – Die Ausgabe vom 17. Dezember 2026.",
+   "Folie 2: EU und Indien unterzeichnen Handelsabkommen – ein großer Schritt für den internationalen Handel.",
+   "Folie 3: Bundestag beschließt Änderungen beim Mieterschutz.",
+   "Folie 4: Ostfriesland im Blick – A31-Baustelle zwischen Riepe und Emden bleibt Thema.",
+   "Folie 5: Bundesliga: Dortmund steht nach 13 Spieltagen an der Spitze."
+  ],
+  "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
+ },
+ "gratis": {
+  "stand": "17.12.2026 18:55",
+  "steam": [
+   {
+    "titel": "World of Warships – Starterpaket: Ishizuchi",
+    "typ": "Zum Behalten",
+    "wert": "21,78 €",
+    "url": "https://store.steampowered.com/app/844890",
+    "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
+    "bis": "",
+    "bis_iso": ""
+   },
+   {
+    "titel": "ARK: Survival Ascended",
+    "typ": "Gratis-Wochenende",
+    "wert": "44,99 €",
+    "url": "https://store.steampowered.com/app/2399830",
+    "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/157abe35b22e96ea4ecea8eb723fb923ea198715/capsule_616x353.jpg?t=1797457053",
+    "bis": "17.12. 19:00",
+    "bis_iso": "2026-12-17T18:00:00+00:00"
+   }
+  ],
+  "epic": [
+   {
+    "titel": "My Time at Sandrock",
+    "typ": "Geschenk im Spiel",
+    "wert": "",
+    "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
+    "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
+    "bis": "18.12. 17:00",
+    "bis_iso": "2026-12-18T16:00:00+00:00"
+   }
+  ],
+  "gog": [],
+  "naechste": [
+   {
+    "titel": "Mystery-Spiel",
+    "typ": "Zum Behalten",
+    "wert": "",
+    "url": "https://store.epicgames.com/p/[]?lang=de",
+    "bild": "",
+    "ab": "18.12. 17:00",
+    "ab_iso": "2026-12-18T16:00:00+00:00",
+    "store": "Epic Games Store"
+   }
+  ],
+  "f2p": [
+   {
+    "name": "Counter-Strike 2",
+    "spieler": "1.042.200",
+    "hoch": "1.178.163"
+   },
+   {
+    "name": "Dota 2",
+    "spieler": "735.879",
+    "hoch": "769.697"
+   },
+   {
+    "name": "Path of Exile 2",
+    "spieler": "502.018",
+    "hoch": "544.095"
+   },
+   {
+    "name": "ROB RUN",
+    "spieler": "347.894",
+    "hoch": "380.925"
+   },
+   {
+    "name": "PUBG: BATTLEGROUNDS",
+    "spieler": "303.185",
+    "hoch": "824.845"
+   },
+   {
+    "name": "Bongo Cat",
+    "spieler": "198.566",
+    "hoch": "211.267"
+   },
+   {
+    "name": "Team Fortress 2",
+    "spieler": "115.082",
+    "hoch": "115.821"
+   },
+   {
+    "name": "AION 2",
+    "spieler": "92.760",
+    "hoch": "101.271"
+   },
+   {
+    "name": "War Thunder",
+    "spieler": "83.999",
+    "hoch": "97.588"
+   },
+   {
+    "name": "Apex Legends™",
+    "spieler": "74.600",
+    "hoch": "191.504"
+   }
+  ],
+  "quellen": [
+   "https://steamdb.com/de/tools/free-games/steam",
+   "https://steamdb.com/de/tools/free-games/epic",
+   "https://steamdb.com/de/tools/free-games/gog",
+   "store.steampowered.com/search (100 % Rabatt)"
+  ],
+  "apps": {
+   "stand": "18.12.2026",
+   "android": [
+    {
+     "titel": "Cipher Dashboard Watch Face",
+     "entwickler": "Zaheer Udeen",
+     "wert": "0,49 $",
+     "url": "https://play.google.com/store/apps/details?id=com.zaheer.cipherdashboardwatchface",
+     "bild": "https://lh3.googleusercontent.com/xWVXN4TuT93Ls1F1HcUPbTWoz8uWr3wPFuArcneE1fbQv-nUJSOe5cHJvFK8J7W770Z6vnh2aRkoV0bZAeOQWK7kK6T24TGoPc9WvroraMbGMsc=s56-rp-e7",
+     "bewertung": "0,0",
+     "downloads": "1K"
+    },
+    {
+     "titel": "Simple Bookmark Manager",
+     "entwickler": "Bhanu",
+     "wert": "",
+     "url": "https://play.google.com/store/apps/details?id=com.bhanu.simplebookmarkmanager",
+     "bild": "",
+     "bewertung": "",
+     "downloads": ""
+    }
+   ],
+   "windows": [
+    {
+     "titel": "Premium Datei-Explorer (CHIP Spezial)",
+     "wert": "29,99 €",
+     "url": "https://www.chip.de/",
+     "beschreibung": "Leistungsstarke Alternative zum Windows-Explorer mit Dual-Pane-Ansicht und Tab-Verwaltung als Gratis-Vollversion.",
+     "bild": ""
+    }
+   ]
+  }
+ },
+ "umfrage": {
+  "id": "woche-2026-KW51",
+  "frage": "Was interessiert euch diese Woche am meisten?",
+  "optionen": [
+   "Deutschland & Welt",
+   "Ostfriesland",
+   "PC Gaming & Hardware",
+   "PlayStation 5",
+   "Nintendo & Switch 2",
+   "Bundesliga",
+   "Satire & Kommentare"
+  ]
+ },
+ "zitat": {
+  "text": "Erst informieren, dann mitreden.",
+  "her": "Leitsatz des LOCO BOtime KURIER"
+ },
+ "quiz": {
+  "id": "2026-12-17",
+  "frage": "Welches Land schließt mit der EU ein großes Handelsabkommen?",
+  "antworten": [
+   "Indien",
+   "Kanada",
+   "Brasilien",
+   "Japan"
+  ],
+  "richtig": 0,
+  "erklaerung": "Die EU und Indien haben das Abkommen nach rund zwei Jahrzehnten Verhandlungen unterzeichnet."
+ },
+ "glossar": [
+  {
+   "begriff": "Freihandelszone",
+   "erklaerung": "Ein Gebiet, in dem Waren ohne Zölle gehandelt werden."
+  },
+  {
+   "begriff": "Mieterschutz",
+   "erklaerung": "Regeln, die Mieter vor zu schnellen Erhöhungen und Kündigungen schützen."
+  },
+  {
+   "begriff": "Free-to-Play",
+   "erklaerung": "Spiele, die dauerhaft nichts kosten; finanziert wird über Extras im Spiel."
+  }
+ ]
 }
