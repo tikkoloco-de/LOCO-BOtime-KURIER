@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: World of Warships – Starterpaket: Ishizuchi (statt 21,78 €)",
-    "stand": "17.12.2026 19:20"
+    "stand": "17.12.2026 19:26"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "17.12.2026 19:20",
+      "stand": "17.12.2026 19:26",
       "steam": [
         {
           "titel": "World of Warships – Starterpaket: Ishizuchi",
@@ -110,6 +110,15 @@
           "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
           "bis": "11.12. 01:00",
           "bis_iso": "2026-12-11T00:00:00"
+        },
+        {
+          "titel": "The Holiday Express",
+          "typ": "Zum Behalten",
+          "bis": "",
+          "bis_iso": "",
+          "wert": "6,99€",
+          "url": "https://store.steampowered.com/app/222621",
+          "bild": ""
         }
       ],
       "epic": [
@@ -139,53 +148,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.048.206",
+          "spieler": "1.051.369",
           "hoch": "1.178.163"
         },
         {
           "name": "Dota 2",
-          "spieler": "727.519",
+          "spieler": "720.937",
           "hoch": "769.697"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "507.683",
+          "spieler": "510.997",
           "hoch": "544.095"
         },
         {
           "name": "ROB RUN",
-          "spieler": "355.221",
+          "spieler": "358.760",
           "hoch": "380.925"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "277.451",
+          "spieler": "263.278",
           "hoch": "824.845"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "198.003",
+          "spieler": "197.640",
           "hoch": "211.267"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "114.808",
+          "spieler": "115.056",
           "hoch": "115.821"
         },
         {
           "name": "AION 2",
-          "spieler": "94.016",
-          "hoch": "101.271"
+          "spieler": "93.724",
+          "hoch": "100.351"
         },
         {
           "name": "War Thunder",
-          "spieler": "83.380",
+          "spieler": "82.603",
           "hoch": "97.588"
         },
         {
-          "name": "Apex Legends™",
-          "spieler": "70.029",
-          "hoch": "191.504"
+          "name": "Warframe",
+          "spieler": "69.209",
+          "hoch": "85.094"
         }
       ],
       "quellen": [
@@ -392,7 +401,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "17.12.2026 19:20",
+    "stand": "17.12.2026 19:26",
     "steam": [
       {
         "titel": "World of Warships – Starterpaket: Ishizuchi",
@@ -402,6 +411,15 @@
         "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
         "bis": "11.12. 01:00",
         "bis_iso": "2026-12-11T00:00:00"
+      },
+      {
+        "titel": "The Holiday Express",
+        "typ": "Zum Behalten",
+        "bis": "",
+        "bis_iso": "",
+        "wert": "6,99€",
+        "url": "https://store.steampowered.com/app/222621",
+        "bild": ""
       }
     ],
     "epic": [
@@ -431,53 +449,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.048.206",
+        "spieler": "1.051.369",
         "hoch": "1.178.163"
       },
       {
         "name": "Dota 2",
-        "spieler": "727.519",
+        "spieler": "720.937",
         "hoch": "769.697"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "507.683",
+        "spieler": "510.997",
         "hoch": "544.095"
       },
       {
         "name": "ROB RUN",
-        "spieler": "355.221",
+        "spieler": "358.760",
         "hoch": "380.925"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "277.451",
+        "spieler": "263.278",
         "hoch": "824.845"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "198.003",
+        "spieler": "197.640",
         "hoch": "211.267"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "114.808",
+        "spieler": "115.056",
         "hoch": "115.821"
       },
       {
         "name": "AION 2",
-        "spieler": "94.016",
-        "hoch": "101.271"
+        "spieler": "93.724",
+        "hoch": "100.351"
       },
       {
         "name": "War Thunder",
-        "spieler": "83.380",
+        "spieler": "82.603",
         "hoch": "97.588"
       },
       {
-        "name": "Apex Legends™",
-        "spieler": "70.029",
-        "hoch": "191.504"
+        "name": "Warframe",
+        "spieler": "69.209",
+        "hoch": "85.094"
       }
     ],
     "quellen": [
