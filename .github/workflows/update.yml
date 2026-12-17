@@ -29,7 +29,13 @@ jobs:
       - name: Ausgabe erzeugen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python generate_news.py
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "Kein GEMINI_API_KEY gesetzt – Text bleibt stehen, Reel wird trotzdem gebaut."
+            [ -f news.json ] || cp news-vorlage.json news.json
+            exit 0
+          fi
+          python generate_news.py
       - name: Reel + Karussell bauen (kostenlos, ohne KI-Video)
         continue-on-error: true
         run: |
