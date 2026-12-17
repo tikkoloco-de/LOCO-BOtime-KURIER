@@ -78,3 +78,4 @@ jobs:
           body: Neueste Android-App. Die Inhalte aktualisieren sich automatisch, du musst die APK nur bei App-Änderungen neu installieren.
           files: LOCO-Kurier.apk
           make_latest: true
+          overwrite_files: true
