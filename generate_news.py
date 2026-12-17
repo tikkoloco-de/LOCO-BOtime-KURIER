@@ -7,6 +7,7 @@ from google.genai import types
 
 import lokal_norden
 import steam_deals
+import gratis_apps
 
 TAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
@@ -33,6 +34,12 @@ try:
 except Exception as ex:
     print("Gratis-Spiele nicht ladbar:", ex)
     gratis = alt.get("gratis", {})
+try:
+    apps = gratis_apps.hole_apps()
+    if apps.get("android") or apps.get("windows"):
+        gratis["apps"] = apps
+except Exception as ex:
+    print("Gratis-Apps nicht ladbar:", type(ex).__name__)
 
 
 def aufhaenger_bauen():
