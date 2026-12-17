@@ -327,7 +327,8 @@
     }
 
     function renderRaw(d) {
-      document.getElementById('meta-datum').innerText = d.meta.datum;
+      document.getElementById('meta-datum').innerText = d.meta.datum +
+        (d.meta.stand ? ' · Stand ' + d.meta.stand + ' Uhr' : '');
       document.getElementById('meta-kw').innerText = d.meta.kw;
       document.getElementById('app-content').innerHTML = `
         <section id="p1" class="page active">
