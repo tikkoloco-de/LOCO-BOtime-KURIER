@@ -1,0 +1,40 @@
+name: Tagesausgabe generieren
+on:
+  schedule:
+    - cron: '0 5 * * *'   # 05:00 UTC = 06:00/07:00 Uhr deutscher Zeit
+    - cron: '0 17 * * *'  # 18:00/19:00 Uhr deutscher Zeit – fängt neue Gratis-Aktionen des Tages ein
+  workflow_dispatch:
+
+permissions:
+  contents: write         # nötig, damit der Bot news.json pushen darf
+
+concurrency:
+  group: tagesausgabe
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Gratis-Spiele holen (Steam, Epic, GOG)
+        continue-on-error: true
+        run: python steam_deals.py
+      - name: Ausgabe erzeugen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python generate_news.py
+      - run: |
+          git config user.name "Kurier-Bot"
+          git config user.email "bot@locokurier.de"
+          git add news.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Tagesausgabe aktualisiert"
+          git pull --rebase
+          git push
