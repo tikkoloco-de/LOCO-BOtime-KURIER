@@ -1,0 +1,7 @@
+{
+  "appId": "de.loco.kurier",
+  "appName": "LOCO BOtime KURIER",
+  "webDir": "www",
+  "backgroundColor": "#0b111e",
+  "android": { "backgroundColor": "#0b111e" }
+}
