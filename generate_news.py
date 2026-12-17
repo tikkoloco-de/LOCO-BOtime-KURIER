@@ -23,6 +23,12 @@ try:
 except Exception:
     alt = {}
 
+# --- Stundencache: jede Stunde frisch, aber nicht mehrfach in derselben Stunde ---
+stunde = jetzt.strftime("%Y-%m-%dT%H")
+if os.environ.get("KURIER_FORCE") != "1" and alt.get("meta", {}).get("stunde") == stunde:
+    print(f"Ausgabe fuer {stunde} existiert bereits - kein neuer Text, nur Stores bleiben aktuell.")
+    sys.exit(0)
+
 # --- Bundesliga-Tabelle (bei Ausfall: letzter bekannter Stand) ---
 try:
     r = requests.get(f"https://api.openligadb.de/getbltable/bl1/{saison}", timeout=20, headers=HEADERS)
@@ -148,12 +154,23 @@ for versuch in range(1, 4):
 if daten is None:
     sys.exit("Generierung fehlgeschlagen – bestehende Ausgabe bleibt unverändert.")
 
-daten["meta"] = {"datum": heute, "kw": f"KW {kw}", "stand": jetzt.strftime("%d.%m.%Y %H:%M")}
+daten["meta"] = {"datum": heute, "kw": f"KW {kw}", "stand": jetzt.strftime("%d.%m.%Y %H:%M"),
+                 "stunde": stunde}
 daten["seite7"]["tabelle"] = tabelle
 # Gratis-Spiele bleiben echte Daten aus den Stores, nicht aus dem Modell
 daten["gratis"] = gratis
 daten.setdefault("seite5", {})["gratis"] = gratis
 daten["seite5"]["gratis_titel"] = "Gratis-Spiele: Was es heute umsonst gibt"
+# Titel und Reel bekommen die aktuellen Gratis-Spiele als Aufhaenger
+aktuell = (gratis.get("steam") or []) + (gratis.get("epic") or []) + (gratis.get("gog") or [])
+if aktuell:
+    top = aktuell[0]
+    daten["meta"]["aufhaenger"] = f'Gratis: {top.get("titel", "")}' + (
+        f' (statt {top["wert"]})' if top.get("wert") else "")
+    if not alt.get("meta", {}).get("datum") == heute:
+        daten["seite1"]["weitere_themen"] = (
+            [daten["meta"]["aufhaenger"]] + (daten["seite1"].get("weitere_themen") or []))[:5]
+print("Gratis-Aufhaenger:", daten["meta"].get("aufhaenger", "-"))
 daten["seite5"]["gratis_text"] = (
     "Täglich frisch aus den Stores gelesen – Steam, Epic Games Store und GOG. "
     "Zeiten in deutscher Zeit; „Zum Behalten“ heißt: einmal hinzufügen und dauerhaft in der Bibliothek."
