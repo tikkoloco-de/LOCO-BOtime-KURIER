@@ -30,10 +30,27 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python generate_news.py
+      - name: Reel + Karussell bauen (kostenlos, ohne KI-Video)
+        continue-on-error: true
+        run: |
+          pip install pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python make_video.py --cover
+      - name: Reel als Release bereitstellen
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DATEI=$(ls reels/*.mp4 | tail -1)
+          TAG=reel-$(date +%Y-%m-%d)
+          gh release create "$TAG" "$DATEI" \
+            --title "Reel $(date +%d.%m.%Y)" \
+            --notes "Taegliches Kurzvideo aus der Ausgabe. Karussell-Bilder im Repo unter karussell/." \
+            || gh release upload "$TAG" "$DATEI" --clobber
       - run: |
           git config user.name "Kurier-Bot"
           git config user.email "bot@locokurier.de"
-          git add news.json
+          git add news.json karussell || true
           git diff --cached --quiet && exit 0
           git commit -m "Tagesausgabe aktualisiert"
           git pull --rebase
