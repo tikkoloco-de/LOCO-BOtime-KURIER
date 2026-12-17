@@ -3,8 +3,8 @@
     "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
-    "aufhaenger": "Gratis: World of Warships – Starterpaket: Ishizuchi (statt 21,78 €)",
-    "stand": "17.12.2026 19:26"
+    "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
+    "stand": "17.12.2026 20:30"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -89,25 +89,34 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "17.12.2026 19:26",
+      "stand": "17.12.2026 20:30",
       "steam": [
+        {
+          "titel": "The Holiday Express",
+          "typ": "Zum Behalten",
+          "wert": "6,99 €",
+          "url": "https://store.steampowered.com/app/222621",
+          "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_616x353.jpg?t=1796406978",
+          "bis": "",
+          "bis_iso": ""
+        },
+        {
+          "titel": "Train Sim World® 7: Metrolink Holiday Train Pack",
+          "typ": "Zum Behalten",
+          "wert": "5,99 €",
+          "url": "https://store.steampowered.com/app/4680240",
+          "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/8e0c4dc03593e2f82e058c43b8bbce17f00b7aea/capsule_616x353.jpg?t=1797532564",
+          "bis": "",
+          "bis_iso": ""
+        },
         {
           "titel": "World of Warships – Starterpaket: Ishizuchi",
           "typ": "Zum Behalten",
           "wert": "21,78 €",
           "url": "https://store.steampowered.com/app/844890",
           "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
-          "bis": "11.12. 01:00",
-          "bis_iso": "2026-12-11T00:00:00"
-        },
-        {
-          "titel": "The Holiday Express",
-          "typ": "Zum Behalten",
-          "bis": "",
-          "bis_iso": "",
-          "wert": "6,99€",
-          "url": "https://store.steampowered.com/app/222621",
-          "bild": ""
+          "bis": "17.12. 01:00",
+          "bis_iso": "2026-12-17T00:00:00"
         }
       ],
       "epic": [
@@ -127,7 +136,7 @@
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
           "wert": "",
-          "url": "https://store.epicgames.com/p/[]?lang=de",
+          "url": "",
           "bild": "",
           "ab": "18.12. 17:00",
           "ab_iso": "2026-12-18T16:00:00+00:00",
@@ -137,52 +146,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.051.369",
+          "spieler": "1.052.845",
           "hoch": "1.178.163"
         },
         {
           "name": "Dota 2",
-          "spieler": "720.937",
+          "spieler": "691.379",
           "hoch": "769.697"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "510.997",
+          "spieler": "520.845",
           "hoch": "544.095"
         },
         {
           "name": "ROB RUN",
-          "spieler": "358.760",
+          "spieler": "367.815",
           "hoch": "380.925"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "263.278",
+          "spieler": "222.600",
           "hoch": "824.845"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "197.640",
+          "spieler": "195.980",
           "hoch": "211.267"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "115.056",
-          "hoch": "115.821"
+          "spieler": "115.717",
+          "hoch": "119.528"
         },
         {
           "name": "AION 2",
-          "spieler": "93.724",
-          "hoch": "100.351"
+          "spieler": "93.827",
+          "hoch": "97.264"
         },
         {
           "name": "War Thunder",
-          "spieler": "82.603",
+          "spieler": "79.490",
           "hoch": "97.588"
         },
         {
           "name": "Warframe",
-          "spieler": "69.209",
+          "spieler": "68.620",
           "hoch": "85.094"
         }
       ],
@@ -390,25 +399,34 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "17.12.2026 19:26",
+    "stand": "17.12.2026 20:30",
     "steam": [
+      {
+        "titel": "The Holiday Express",
+        "typ": "Zum Behalten",
+        "wert": "6,99 €",
+        "url": "https://store.steampowered.com/app/222621",
+        "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_616x353.jpg?t=1796406978",
+        "bis": "",
+        "bis_iso": ""
+      },
+      {
+        "titel": "Train Sim World® 7: Metrolink Holiday Train Pack",
+        "typ": "Zum Behalten",
+        "wert": "5,99 €",
+        "url": "https://store.steampowered.com/app/4680240",
+        "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/8e0c4dc03593e2f82e058c43b8bbce17f00b7aea/capsule_616x353.jpg?t=1797532564",
+        "bis": "",
+        "bis_iso": ""
+      },
       {
         "titel": "World of Warships – Starterpaket: Ishizuchi",
         "typ": "Zum Behalten",
         "wert": "21,78 €",
         "url": "https://store.steampowered.com/app/844890",
         "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
-        "bis": "11.12. 01:00",
-        "bis_iso": "2026-12-11T00:00:00"
-      },
-      {
-        "titel": "The Holiday Express",
-        "typ": "Zum Behalten",
-        "bis": "",
-        "bis_iso": "",
-        "wert": "6,99€",
-        "url": "https://store.steampowered.com/app/222621",
-        "bild": ""
+        "bis": "17.12. 01:00",
+        "bis_iso": "2026-12-17T00:00:00"
       }
     ],
     "epic": [
@@ -428,7 +446,7 @@
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
         "wert": "",
-        "url": "https://store.epicgames.com/p/[]?lang=de",
+        "url": "",
         "bild": "",
         "ab": "18.12. 17:00",
         "ab_iso": "2026-12-18T16:00:00+00:00",
@@ -438,52 +456,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.051.369",
+        "spieler": "1.052.845",
         "hoch": "1.178.163"
       },
       {
         "name": "Dota 2",
-        "spieler": "720.937",
+        "spieler": "691.379",
         "hoch": "769.697"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "510.997",
+        "spieler": "520.845",
         "hoch": "544.095"
       },
       {
         "name": "ROB RUN",
-        "spieler": "358.760",
+        "spieler": "367.815",
         "hoch": "380.925"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "263.278",
+        "spieler": "222.600",
         "hoch": "824.845"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "197.640",
+        "spieler": "195.980",
         "hoch": "211.267"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "115.056",
-        "hoch": "115.821"
+        "spieler": "115.717",
+        "hoch": "119.528"
       },
       {
         "name": "AION 2",
-        "spieler": "93.724",
-        "hoch": "100.351"
+        "spieler": "93.827",
+        "hoch": "97.264"
       },
       {
         "name": "War Thunder",
-        "spieler": "82.603",
+        "spieler": "79.490",
         "hoch": "97.588"
       },
       {
         "name": "Warframe",
-        "spieler": "69.209",
+        "spieler": "68.620",
         "hoch": "85.094"
       }
     ],
