@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "LOCO BOtime KURIER",
+  "short_name": "LBK Kurier",
+  "description": "Die tägliche Ausgabe: Nachrichten, Ostfriesland, Gaming und Bundesliga.",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b111e",
+  "theme_color": "#0b111e",
+  "categories": [
+    "news"
+  ],
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
