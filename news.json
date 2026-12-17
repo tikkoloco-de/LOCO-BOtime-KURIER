@@ -517,5 +517,35 @@
       "Bundesliga",
       "Satire & Kommentare"
     ]
-  }
+  },
+  "zitat": {
+    "text": "Erst informieren, dann mitreden.",
+    "her": "Leitsatz des LOCO BOtime KURIER"
+  },
+  "quiz": {
+    "id": "2026-12-17",
+    "frage": "Welches Land schließt mit der EU ein großes Handelsabkommen?",
+    "antworten": [
+      "Indien",
+      "Kanada",
+      "Brasilien",
+      "Japan"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die EU und Indien haben das Abkommen nach rund zwei Jahrzehnten Verhandlungen unterzeichnet."
+  },
+  "glossar": [
+    {
+      "begriff": "Freihandelszone",
+      "erklaerung": "Ein Gebiet, in dem Waren ohne Zölle gehandelt werden."
+    },
+    {
+      "begriff": "Mieterschutz",
+      "erklaerung": "Regeln, die Mieter vor zu schnellen Erhöhungen und Kündigungen schützen."
+    },
+    {
+      "begriff": "Free-to-Play",
+      "erklaerung": "Spiele, die dauerhaft nichts kosten; finanziert wird über Extras im Spiel."
+    }
+  ]
 }
