@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>LOCO BOTime KURIER</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icon-512.png">
+  <link rel="apple-touch-icon" href="icon-512.png">
+  <meta name="theme-color" content="#0b111e">
+  <style>
+    :root { --bg: #0b111e; --card: #151f32; --accent: #38bdf8; --text: #f1f5f9; --muted: #94a3b8; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding-bottom: 30px; }
+    header { background: var(--bg); padding: 16px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; position: sticky; top: 0; z-index: 20; }
+    header h1 { font-size: 18px; margin: 0; color: var(--accent); letter-spacing: 0.5px; }
+    header .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .offline-bar { background: #334155; color: #fbbf24; text-align: center; font-size: 12px; padding: 6px; display: none; }
+    .tabs { display: flex; overflow-x: auto; gap: 8px; padding: 12px 16px; scrollbar-width: none; border-bottom: 1px solid #1e293b; background: var(--bg); position: sticky; top: var(--hh, 61px); z-index: 15; }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn { background: var(--card); color: var(--muted); border: none; padding: 8px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+    .tab-btn.active { background: var(--accent); color: #0b111e; }
+    .page { display: none; padding: 16px; max-width: 720px; margin: 0 auto; }
+    .page.active { display: block; }
+    .card { background: var(--card); border-radius: 14px; padding: 16px; margin-bottom: 14px; border: 1px solid #1e293b; }
+    .badge { color: var(--accent); font-size: 11px; font-weight: 700; text-transform: uppercase; margin-bottom: 6px; display: block; letter-spacing: 0.5px; }
+    h2 { font-size: 20px; margin: 0 0 10px; line-height: 1.3; color: #fff; }
+    h3 { font-size: 16px; margin: 14px 0 8px; color: #e2e8f0; }
+    p, li { font-size: 15px; line-height: 1.6; color: #cbd5e1; margin: 0 0 10px; }
+    ul, ol { padding-left: 20px; margin: 8px 0; }
+    .box { background: rgba(56, 189, 248, 0.1); border-left: 3px solid var(--accent); padding: 12px; border-radius: 6px; font-size: 13px; margin-top: 12px; color: #e0f2fe; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    td, th { padding: 10px 8px; text-align: left; border-bottom: 1px solid #1e293b; }
+    th { color: var(--accent); font-size: 11px; text-transform: uppercase; }
+    .btn { background: var(--accent); color: #0b111e; border: none; width: 100%; padding: 12px; border-radius: 10px; font-weight: 700; margin-top: 8px; cursor: pointer; font-size: 14px; }
+    .vote-btn { background: #1e293b; color: #fff; border: 1px solid #334155; width: 100%; padding: 10px; border-radius: 8px; text-align: left; margin-bottom: 8px; cursor: pointer; font-size: 13px; }
+    .vote-btn.selected { border-color: var(--accent); background: rgba(56, 189, 248, 0.15); }
+    footer { text-align: center; padding: 20px 16px; font-size: 12px; color: var(--muted); border-top: 1px solid #1e293b; margin-top: 20px; }
+      body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); -webkit-text-size-adjust: 100%; }
+    header { padding-top: calc(16px + env(safe-area-inset-top)); }
+    .page.active { animation: fade .25s ease; }
+    @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .tab-btn, .vote-btn, .btn { min-height: 40px; }
+    .vote-btn::before { content: "\25CB  "; color: var(--muted); }
+    .vote-btn.selected::before { content: "\2713  "; color: var(--accent); }
+    tbody tr:nth-child(-n+4) td:first-child { color: var(--accent); font-weight: 700; }
+    tbody tr:nth-last-child(-n+2) td:first-child { color: #f87171; font-weight: 700; }
+    table { font-size: 12px; white-space: nowrap; }
+    td, th { padding: 8px 5px; }
+    .card.ad { background: transparent; border-style: dashed; }
+    /* Gratis-Spiele */
+    .free-store { margin: 18px 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+    .free-store:first-child { margin-top: 4px; }
+    .free-item { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #1e293b; }
+    .free-item:last-child { border-bottom: 0; }
+    .free-item img { width: 84px; height: 47px; object-fit: cover; border-radius: 6px; flex: 0 0 auto; background: #0f172a; }
+    .free-item .fi-body { min-width: 0; flex: 1 1 auto; }
+    .free-item .fi-title { font-size: 15px; font-weight: 600; color: #fff; margin: 0 0 4px; line-height: 1.35; }
+    .free-item .fi-meta { font-size: 12px; color: var(--muted); margin: 0; }
+    .free-item .fi-meta strong { color: #fbbf24; font-weight: 600; }
+    .free-item a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 13px; }
+    .free-item a:hover { text-decoration: underline; }
+    .chip { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 2px 6px; border-radius: 4px; margin-right: 6px; vertical-align: 1px; }
+    .chip.keep { background: rgba(74, 222, 128, .16); color: #86efac; }
+    .chip.weekend { background: rgba(251, 191, 36, .16); color: #fcd34d; }
+    .chip.ingame { background: rgba(148, 163, 184, .18); color: #cbd5e1; }
+    .f2p-list { list-style: none; padding: 0; margin: 6px 0 0; counter-reset: f2p; }
+    .f2p-list li { counter-increment: f2p; display: flex; justify-content: space-between; gap: 10px; font-size: 14px; padding: 7px 0; border-bottom: 1px solid #1e293b; }
+    .f2p-list li:last-child { border-bottom: 0; }
+    .f2p-list li::before { content: counter(f2p) "."; color: var(--muted); width: 20px; flex: 0 0 auto; }
+    .f2p-list li span:first-of-type { flex: 1 1 auto; color: #e2e8f0; }
+    .f2p-list li span:last-child { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+    .card.ad p { font-style: italic; margin: 0; font-size: 13px; }
+    #toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); background: var(--accent); color: #0b111e; padding: 10px 18px; border-radius: 20px; font-size: 13px; font-weight: 700; opacity: 0; pointer-events: none; transition: .25s; z-index: 50; }
+    #toast.show { opacity: 1; transform: translate(-50%, 0); }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+
+  <div id="offline-banner" class="offline-bar">Offline-Modus · Gespeicherte Ausgabe wird angezeigt</div>
+
+  <header>
+    <div>
+      <h1>LOCO BOTime KURIER</h1>
+      <div class="sub" id="meta-datum">Donnerstag, 17. Dezember 2026 · Ausgabe 01</div>
+    </div>
+    <span id="meta-kw" style="background:var(--card); padding:6px 10px; border-radius:8px; font-size:12px; font-weight:700; color:var(--accent);">KW 51</span>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Rubriken">
+    <button role="tab" aria-selected="true" class="tab-btn active" onclick="openPage(1, this)">1. Titel</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(2, this)">2. Welt</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(3, this)">3. Ostfriesland</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(4, this)">4. Technik</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(5, this)">5. PC Gaming</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(6, this)">6. Gratis-Spiele</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(7, this)">7. Konsolen</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(8, this)">8. Bundesliga</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(9, this)">9. Satire &amp; Studio</button>
+  </nav>
+
+  <main id="app-content"></main>
+
+  <footer>
+    <strong>LOCO BOtime KURIER – nah dran. Klar im Blick.</strong><br><br>
+    Quellen: Deutschlandfunk · Tagesschau · Bundestag · NDR/Ostfriesland · PC Gamer · PlayStation Blog · Bundesliga 2026/27
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+
+    // Beim Erzeugen eingefrorene Gratis-Spiele (echte Store-Daten, Fallback ohne Netz)
+    const START_GRATIS = {"stand":"17.12.2026 18:55","steam":[{"titel":"World of Warships – Starterpaket: Ishizuchi","typ":"Zum Behalten","wert":"21,78 €","url":"https://store.steampowered.com/app/844890","bild":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828","bis":"","bis_iso":""},{"titel":"ARK: Survival Ascended","typ":"Gratis-Wochenende","wert":"44,99 €","url":"https://store.steampowered.com/app/2399830","bild":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/157abe35b22e96ea4ecea8eb723fb923ea198715/capsule_616x353.jpg?t=1797457053","bis":"17.12. 19:00","bis_iso":"2026-12-17T18:00:00+00:00"}],"epic":[{"titel":"My Time at Sandrock","typ":"Geschenk im Spiel","wert":"","url":"https://store.epicgames.com/p/my-time-at-sandrock?lang=de","bild":"https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1","bis":"18.12. 17:00","bis_iso":"2026-12-18T16:00:00+00:00"}],"gog":[],"naechste":[{"titel":"Mystery-Spiel","typ":"Zum Behalten","wert":"","url":"https://store.epicgames.com/p/[]?lang=de","bild":"","ab":"18.12. 17:00","ab_iso":"2026-12-18T16:00:00+00:00","store":"Epic Games Store"}],"f2p":[{"name":"Counter-Strike 2","spieler":"1.042.200","hoch":"1.178.163"},{"name":"Dota 2","spieler":"735.879","hoch":"769.697"},{"name":"Path of Exile 2","spieler":"502.018","hoch":"544.095"},{"name":"ROB RUN","spieler":"347.894","hoch":"380.925"},{"name":"PUBG: BATTLEGROUNDS","spieler":"303.185","hoch":"824.845"},{"name":"Bongo Cat","spieler":"198.566","hoch":"211.267"},{"name":"Team Fortress 2","spieler":"115.082","hoch":"115.821"},{"name":"AION 2","spieler":"92.760","hoch":"101.271"},{"name":"War Thunder","spieler":"83.999","hoch":"97.588"},{"name":"Apex Legends™","spieler":"74.600","hoch":"191.504"}],"quellen":["https://steamdb.com/de/tools/free-games/steam","https://steamdb.com/de/tools/free-games/epic","https://steamdb.com/de/tools/free-games/gog","store.steampowered.com/search (100 % Rabatt)"]};
+
+    const START_AUSGABE = {
+      meta: { datum: "Donnerstag, 17. Dezember 2026 · Ausgabe 01", kw: "KW 51" },
+      seite1: {
+        schlagzeile: "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
+        untertitel: "Zwei große Wirtschaftsräume rücken enger zusammen",
+        text: "Nach rund zwei Jahrzehnten Verhandlungen haben die Europäische Union und Indien ein Handelsabkommen unterzeichnet. Es soll den Austausch von Waren und Dienstleistungen erleichtern und eine der größten Freihandelszonen der Welt schaffen.<br><br>Für Unternehmen eröffnet das neue Möglichkeiten. Gleichzeitig wird entscheidend sein, wie die Vereinbarungen in der Praxis umgesetzt werden – und welche Branchen besonders profitieren.",
+        deutschland_bezug: "Deutschland ist stark vom internationalen Handel abhängig. Neue Absatzmärkte können Unternehmen helfen, ihre Geschäfte breiter aufzustellen. Für Verbraucher stellt sich dagegen die Frage, ob mehr Wettbewerb tatsächlich zu günstigeren Produkten führt.",
+        weitere_themen: [
+          "Mieterschutz: Bundestag beschließt Änderungen am Mietrecht.",
+          "Ostfriesland: A31-Baustelle zwischen Riepe und Emden bleibt ein Thema.",
+          "Gaming: Steam-Wintersale startet am 17. Dezember.",
+          "Bundesliga: Dortmund führt die Tabelle nach 13 Spieltagen an.",
+          "Technik: KI, digitale Dienste und die Zukunft des Spielens."
+        ],
+        titelgedanke: "Große Entscheidungen fallen in Brüssel und Berlin. Ihre Auswirkungen spüren Menschen aber oft ganz konkret vor Ort."
+      },
+      seite2: [
+        { titel: "Mieterschutz: Bundestag beschließt Änderungen", text: "Der Bundestag hat am 17. Dezember Änderungen im Mietrecht beschlossen. Im Mittelpunkt stehen unter anderem möbliertes Wohnen, Indexmieten und der Schutz von Mietern bei Zahlungsrückständen. Die Reform soll die Mietpreisbremse wirksamer machen und den Wohnungsmarkt für langfristige Mietverhältnisse stärken.", einordnung: "Der entscheidende Punkt bleibt die Umsetzung: Gesetzliche Regeln helfen nur dann, wenn sie verständlich sind, kontrolliert werden können und bei den Betroffenen ankommen." },
+        { titel: "Neuer Präsident für die Europäische Zentralbank", text: "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos als nächsten Präsidenten der Europäischen Zentralbank bestätigt. Er soll auf Christine Lagarde folgen. Die EZB steht vor schwierigen Aufgaben: Preisstabilität sichern und die wirtschaftliche Entwicklung im Blick behalten.", einordnung: "Für Verbraucher sind Zinsentscheidungen besonders bei Krediten, Baufinanzierungen und Sparprodukten relevant." },
+        { titel: "DAX über 25.000 Punkten", text: "Der deutsche Leitindex startete am Donnerstag mit deutlichem Plus über der Marke von 25.000 Punkten. Als Gründe wurden positive Vorgaben aus den USA und stärkere Halbleiterwerte genannt. Auch die Industrieaufträge entwickelten sich besser.", einordnung: "Ein starker Börsentag ist noch kein Beweis für einen dauerhaften Aufschwung. Anleger und Unternehmen müssen weiterhin mit Unsicherheiten rechnen." },
+        { titel: "Weitere Meldung: Digitale Fahrerlaubnis", text: "Autofahrer dürfen ihren Führerschein inzwischen auch digital vorzeigen, beispielsweise bei einer Polizeikontrolle. Das ist ein weiterer Schritt bei der Digitalisierung staatlicher Dokumente.", einordnung: "Die klassische Karte sollte dennoch nicht vorschnell entsorgt werden: Entscheidend ist, ob das Smartphone einsatzbereit ist." }
+      ],
+      seite3: [
+        { ort: "A31 · RIEPE – EMDEN", titel: "Fahrbahnerneuerung zwischen Riepe und Emden", text: "Die Arbeiten auf der A31 zwischen Riepe und Emden-Ost sollten ursprünglich bis zum 18. Dezember abgeschlossen sein. Am 17. Dezember wurde weiterhin über die laufende Baustelle berichtet.", tipp: "Unser Verkehrstipp: Vor Fahrtantritt die aktuelle Verkehrslage prüfen und bei wichtigen Terminen etwas zusätzliche Zeit einplanen." },
+        { ort: "AURICH", titel: "Gemeinsam laufen statt allein", text: "Ein Bericht aus Aurich stellt Michel Witting und seinen Social Running Club vor. Laufen ist dabei nicht nur Sport, sondern eine Möglichkeit, Kontakte zu knüpfen und eine feste Gemeinschaft aufzubauen.", tipp: "Norden, Hage, Aurich, Wiesmoor, Emden und Leer im regelmäßigen lokalen Blick." },
+        { ort: "LANDKREIS AURICH", titel: "Zukunft der Altkleidersammlung", text: "Nach Problemen mit Altkleidercontainern prüft der Landkreis Aurich mögliche neue Lösungen für Umweltschutz und Abfallwirtschaft.", tipp: "Wichtig ist eine Lösung, die verhindert, dass Sammelstellen zu Abladeplätzen werden." },
+        { ort: "EMDEN", titel: "Neuer Träger für das Haus Simeon", text: "Für das Pflegeheim Haus Simeon in Emden wurde ein neuer Träger gemeldet. Im Mittelpunkt stehen die Versorgung der Bewohner und die Kontinuität der Betreuung.", tipp: "Leserhinweis: Lokale Themenvorschläge aus Ostfriesland sind jederzeit willkommen." }
+      ],
+      seite4: {
+        ki_titel: "Künstliche Intelligenz: Fortschritt braucht Regeln",
+        ki_text: "Künstliche Intelligenz verändert die digitale Welt. In den USA muss Google wegen KI-Funktionen in Suchmaschinen für Schulen eine milliardenschwere Strafe zahlen. Der Fall zeigt, wie sensibel der Einsatz von KI im Bildungsbereich ist.",
+        ki_tipps: [
+          "Persönliche Daten nicht unüberlegt in KI-Dienste eingeben.",
+          "Wichtige Informationen anhand verlässlicher Quellen überprüfen.",
+          "KI-Ergebnisse nicht automatisch als Wahrheit übernehmen.",
+          "Bei Bildern, Texten und Videos auf Urheberrechte achten.",
+          "KI als Werkzeug einsetzen – nicht als Ersatz für eigenes Denken."
+        ],
+        pc_check: [
+          "Grafikkarte: Besonders wichtig für hohe Auflösungen und anspruchsvolle Effekte.",
+          "Prozessor: Entscheidend für Simulationen, Strategiespiele und hohe Bildraten.",
+          "Arbeitsspeicher: Genügend RAM verhindert Engpässe beim Spielen und Multitasking.",
+          "SSD: Verkürzt Ladezeiten und macht das System im Alltag angenehmer.",
+          "Netzteil & Kühlung: Qualität und Reserven sind wichtiger als ein auffälliges Gehäuse."
+        ]
+      },
+      gratis: START_GRATIS,
+      seite5: {
+        sale_titel: "Steam-Wintersale: Die große Versuchung zum Jahresende",
+        sale_text: "Der Steam-Wintersale beginnt am 17. Dezember und läuft bis zum 4. Januar. Für PC-Spieler ist das die Gelegenheit, die Wunschliste zu prüfen – doch Rabatte sind nicht automatisch gute Käufe.",
+        sale_regeln: [
+          "Vorher eine Wunschliste anlegen.",
+          "Frühere Preise vergleichen.",
+          "Nicht nur wegen eines großen Rabatt-Prozents kaufen.",
+          "Systemanforderungen und Bewertungen prüfen.",
+          "Das eigene Spiele-Backlog nicht vergessen."
+        ],
+        updates_titel: "Dezember bringt Updates statt Spieleflut",
+        updates_text: "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
+        fazit: "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert."
+      },
+      seite6: {
+        ps_titel: "PlayStation 5: Astro Bot verstärkt den Spielekatalog",
+        ps_text: "Sony meldet für den Dezember-Zugang zum PlayStation-Plus-Spielekatalog unter anderem Astro Bot, Mass Effect Legendary Edition und Dynasty Warriors: Origins. Zudem hat Capcom Mega Man: Dual Override für den 23. April 2027 (PS5/PS4) angekündigt.",
+        nintendo_titel: "Nintendo: Die Community bleibt neugierig",
+        nintendo_text: "Für diese Ausgabe liegt keine belastbare aktuelle Nintendo-Ankündigung vom 17. Dezember vor. Deshalb verzichten wir bewusst auf erfundene Direct-Termine oder unbestätigte Leaks.",
+        nintendo_wunschliste: [
+          "Mehr Informationen zu kommenden Switch-2-Spielen.",
+          "Neue Abenteuer mit Mario und Zelda.",
+          "Langfristige Unterstützung für Pokémon.",
+          "Klare Kommunikation zu Updates und Abwärtskompatibilität."
+        ]
+      },
+      seite7: {
+        schlagzeile: "Dortmund führt – Bayern bleibt in Schlagdistanz",
+        spitze: "Dortmund hat sich mit 30 Punkten eine gute Ausgangslage erarbeitet. Leverkusen (28) und Freiburg (27) folgen knapp dahinter, Bayern liegt auf Rang vier (26).",
+        keller: "Auf den letzten Plätzen wird es für Schalke (10), Union Berlin (7) und Schlusslicht Borussia Mönchengladbach (6) zunehmend kritisch.",
+        kommentar: "Eine Tabelle nach 13 Spieltagen ist noch keine Saisonentscheidung. Aber sie zeigt, wer konstant arbeitet und wer sich schon früh mit Problemen beschäftigen muss.",
+        tabelle: [[1, "Borussia Dortmund", 13, 30, "9-3-1", "23:11", "+12"], [2, "Bayer 04 Leverkusen", 13, 28, "9-1-3", "32:19", "+13"], [3, "SC Freiburg", 13, 27, "8-3-2", "28:14", "+14"], [4, "FC Bayern München", 13, 26, "7-5-1", "32:13", "+19"], [5, "RB Leipzig", 13, 22, "7-1-5", "36:23", "+13"], [6, "Eintracht Frankfurt", 13, 20, "5-5-3", "22:25", "-3"], [7, "SV Werder Bremen", 13, 19, "5-4-4", "25:23", "+2"], [8, "SV Elversberg", 13, 19, "6-1-6", "26:27", "-1"], [9, "FC Augsburg", 13, 18, "5-3-5", "31:25", "+6"], [10, "VfB Stuttgart", 13, 17, "5-2-6", "21:23", "-2"], [11, "1. FC Köln", 13, 16, "4-4-5", "20:18", "+2"], [12, "1. FSV Mainz 05", 13, 16, "5-1-7", "25:28", "-3"], [13, "TSG 1899 Hoffenheim", 13, 16, "5-1-7", "20:24", "-4"], [14, "Hamburger SV", 13, 16, "5-1-7", "13:28", "-15"], [15, "SC Paderborn 07", 13, 13, "3-4-6", "17:21", "-4"], [16, "FC Schalke 04", 13, 10, "2-4-7", "9:21", "-12"], [17, "1. FC Union Berlin", 13, 7, "1-4-8", "11:32", "-21"], [18, "Borussia Mönchengladbach", 13, 6, "1-3-9", "18:34", "-16"]]
+      },
+      seite8: {
+        satire_titel: "Der ganz normale Dezember-Wahnsinn",
+        satire_text: "Es ist Dezember. Die Straßen werden voller, die Einkaufslisten länger und die Zeit bis Weihnachten kürzer. Und irgendwo sitzt jemand vor dem PC, öffnet Steam und denkt: „Nur mal kurz schauen.“ Zwei Stunden später sind sieben Spiele auf der Wunschliste, drei im Warenkorb und das eigentliche Spiel ist immer noch nicht gestartet.",
+        satire_moral: "Nicht jede digitale Versuchung muss angenommen werden. Manchmal ist der beste Fortschritt, einfach den Rechner auszuschalten.",
+        karussell: [
+          "Folie 1: LOCO BOtime KURIER – Die Ausgabe vom 17. Dezember 2026.",
+          "Folie 2: EU und Indien unterzeichnen Handelsabkommen – ein großer Schritt für den internationalen Handel.",
+          "Folie 3: Bundestag beschließt Änderungen beim Mieterschutz.",
+          "Folie 4: Ostfriesland im Blick – A31-Baustelle zwischen Riepe und Emden bleibt Thema.",
+          "Folie 5: Bundesliga: Dortmund steht nach 13 Spieltagen an der Spitze."
+        ],
+        reel_skript: "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
+      }
+    };
+
+    const e = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])).replace(/&lt;br\s*\/?&gt;|\n/g, '<br>');
+    const tabs = () => [...document.querySelectorAll('.tab-btn')];
+    let current = 1;
+
+    function openPage(num, btn) {
+      const p = document.getElementById('p' + num);
+      if (!p) return;
+      current = num;
+      btn = btn || tabs()[num - 1];
+      document.querySelectorAll('.page').forEach(x => x.classList.remove('active'));
+      tabs().forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+      p.classList.add('active');
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+      btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      try { localStorage.setItem('kurier_tab', num); } catch (_) {}
+      history.replaceState(null, '', '#s' + num);
+      window.scrollTo(0, 0);
+    }
+
+    function toast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg; t.classList.add('show');
+      clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2000);
+    }
+
+    function toggleVote(b) {
+      b.classList.toggle('selected');
+      b.setAttribute('aria-pressed', b.classList.contains('selected'));
+      try { localStorage.setItem('kurier_votes', JSON.stringify([...document.querySelectorAll('.vote-btn.selected')].map(x => x.dataset.v))); } catch (_) {}
+    }
+
+    function restoreState() {
+      let votes = [], tab = parseInt(location.hash.slice(2)) || 0;
+      try { votes = JSON.parse(localStorage.getItem('kurier_votes')) || []; if (!tab) tab = parseInt(localStorage.getItem('kurier_tab')) || 1; } catch (_) {}
+      document.querySelectorAll('.vote-btn').forEach(b => { if (votes.includes(b.dataset.v)) { b.classList.add('selected'); b.setAttribute('aria-pressed', 'true'); } });
+      openPage(tab >= 1 && tab <= 9 ? tab : 1);
+    }
+
+    const setHH = () => document.documentElement.style.setProperty('--hh', document.querySelector('header').offsetHeight + 'px');
+    setHH(); addEventListener('resize', setHH);
+
+    let tx = 0, ty = 0;
+    document.addEventListener('touchstart', ev => { tx = ev.touches[0].clientX; ty = ev.touches[0].clientY; }, { passive: true });
+    document.addEventListener('touchend', ev => {
+      const dx = ev.changedTouches[0].clientX - tx, dy = ev.changedTouches[0].clientY - ty;
+      if (Math.abs(dx) > 70 && Math.abs(dy) < 40) openPage(Math.min(9, Math.max(1, current + (dx < 0 ? 1 : -1))));
+    }, { passive: true });
+
+    async function copyText() {
+      const txt = document.getElementById('skript').innerText;
+      try { await navigator.clipboard.writeText(txt); toast('Reel-Skript kopiert'); }
+      catch (_) { toast('Kopieren nicht möglich'); }
+    }
+
+    const ad = t => t ? `<div class="card ad"><span class="badge">SATIRE-ANZEIGE</span><p>${e(t)}</p></div>` : '';
+
+    // ---- Gratis-Spiele ----
+    const CHIP = { 'Zum Behalten': 'keep', 'Gratis-Wochenende': 'weekend', 'Geschenk im Spiel': 'ingame' };
+    const STORES = [['steam', 'Steam'], ['epic', 'Epic Games Store'], ['gog', 'GOG']];
+
+    function freeItem(s) {
+      const chip = `<span class="chip ${CHIP[s.typ] || 'ingame'}">${e(s.typ || 'Gratis')}</span>`;
+      const teile = [];
+      if (s.wert) teile.push(`statt ${e(s.wert)}`);
+      if (s.bis) teile.push(`bis <strong>${e(s.bis)}</strong>`);
+      if (s.ab) teile.push(`ab <strong>${e(s.ab)}</strong>`);
+      const bild = s.bild ? `<img src="${e(s.bild)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+      const link = s.url ? ` <a href="${e(s.url)}" target="_blank" rel="noopener">Zum Store &rarr;</a>` : '';
+      return `<div class="free-item">${bild}<div class="fi-body"><p class="fi-title">${e(s.titel)}</p>
+        <p class="fi-meta">${chip}${teile.join(' · ') || 'kostenlos'}${link}</p></div></div>`;
+    }
+
+    function renderGratis(g) {
+      if (!g || typeof g !== 'object') g = {};
+      const eingefroren = !g.stand;
+      let html = `<div class="card">
+        <span class="badge">GRATIS-SPIELE · TÄGLICH AKTUELL</span>
+        <h2>Was es heute umsonst gibt</h2>
+        <p>Direkt aus den Stores gelesen${g.stand ? ' – Stand ' + e(g.stand) + ' Uhr' : ''}. Alle Zeiten in deutscher Zeit.</p>`;
+      let leer = true;
+      STORES.forEach(([key, name]) => {
+        const list = Array.isArray(g[key]) ? g[key] : [];
+        if (!list.length) return;
+        leer = false;
+        html += `<div class="free-store">${e(name)}</div>` + list.map(freeItem).join('');
+      });
+      if (leer) html += `<p style="color:var(--muted)">Gerade läuft in keinem der drei Stores eine Aktion. Die Liste aktualisiert sich mit der nächsten Ausgabe.</p>`;
+      html += `</div>`;
+
+      const next = Array.isArray(g.naechste) ? g.naechste : [];
+      if (next.length) {
+        html += `<div class="card"><span class="badge">ALS NÄCHSTES</span>` +
+          next.map(s => freeItem(s)).join('') + `</div>`;
+      }
+
+      const f2p = Array.isArray(g.f2p) ? g.f2p : [];
+      if (f2p.length) {
+        html += `<div class="card"><span class="badge">FREE-TO-PLAY · LIVE-CHARTS</span>
+          <h3 style="margin-top:0">Meistgespielte Gratis-Spiele auf Steam</h3>
+          <ul class="f2p-list">${f2p.map(x => `<li><span>${e(x.name)}</span><span>${e(x.spieler)} Spieler</span></li>`).join('')}</ul>
+          <div class="box"><strong>Immer gratis</strong> ist etwas anderes als „gerade gratis“: Diese Titel kosten dauerhaft nichts und brauchen kein Zeitfenster.</div>
+        </div>`;
+      }
+
+      html += `<div class="card ad"><span class="badge">KURZ ERKLÄRT</span>
+        <p><strong>Zum Behalten</strong> – während der Aktion hinzufügen, danach dauerhaft in der Bibliothek.<br>
+        <strong>Gratis-Wochenende</strong> – nur im Zeitraum spielbar, verschwindet danach aus der Bibliothek.<br>
+        <strong>Geschenk im Spiel</strong> – Inhalt für ein Spiel, nicht das Spiel selbst.</p></div>`;
+
+      return `<section id="p6" class="page">${html}</section>`;
+    }
+
+    function renderRaw(d) {
+      document.getElementById('meta-datum').innerText = d.meta.datum;
+      document.getElementById('meta-kw').innerText = d.meta.kw;
+      document.getElementById('app-content').innerHTML = `
+        <section id="p1" class="page active">
+          <div class="card">
+            <span class="badge">SEITE 1 · TITELSEITE</span>
+            <h2>${e(d.seite1.schlagzeile)}</h2>
+            <h3>${e(d.seite1.untertitel)}</h3>
+            <p>${e(d.seite1.text)}</p>
+            <div class="box"><strong>Was bedeutet das für Deutschland?</strong><br>${e(d.seite1.deutschland_bezug)}</div>
+          </div>
+          <div class="card">
+            <span class="badge">WEITERE THEMEN DIESER AUSGABE</span>
+            <ul>${d.seite1.weitere_themen.map(t => `<li>${e(t)}</li>`).join('')}</ul>
+            <div class="box"><strong>Unser Titelgedanke:</strong> ${e(d.seite1.titelgedanke)}</div>
+          </div>
+        </section>
+
+        <section id="p2" class="page">
+          ${d.seite2.map(a => `<div class="card"><span class="badge">DEUTSCHLAND & WELT</span><h2>${e(a.titel)}</h2><p>${e(a.text)}</p><div class="box">${e(a.einordnung)}</div></div>`).join('')}
+          ${ad(d.anzeigen?.welt)}
+        </section>
+
+        <section id="p3" class="page">
+          ${d.seite3.map(o => `<div class="card"><span class="badge">OSTFRIESLAND · ${e(o.ort)}</span><h2>${e(o.titel)}</h2><p>${e(o.text)}</p><div class="box">${e(o.tipp)}</div></div>`).join('')}
+          ${ad(d.anzeigen?.ostfriesland)}
+        </section>
+
+        <section id="p4" class="page">
+          <div class="card">
+            <span class="badge">TECHNIK & DIGITALWELT</span>
+            <h2>${e(d.seite4.ki_titel)}</h2>
+            <p>${e(d.seite4.ki_text)}</p>
+            <h3>Was Nutzer beachten sollten</h3>
+            <ul>${d.seite4.ki_tipps.map(t => `<li>${e(t)}</li>`).join('')}</ul>
+          </div>
+          <div class="card">
+            <span class="badge">TECHNIK-CHECK</span>
+            <h2>Was ein Gaming-PC wirklich braucht</h2>
+            <ul>${d.seite4.pc_check.map(c => `<li>${e(c)}</li>`).join('')}</ul>
+          </div>
+        </section>
+
+        <section id="p5" class="page">
+          <div class="card">
+            <span class="badge">GAMING · PC, STEAM & HARDWARE</span>
+            <h2>${e(d.seite5.sale_titel)}</h2>
+            <p>${e(d.seite5.sale_text)}</p>
+            <h3>Unsere fünf Regeln für den Sale</h3>
+            <ol>${d.seite5.sale_regeln.map(r => `<li>${e(r)}</li>`).join('')}</ol>
+          </div>
+          <div class="card">
+            <span class="badge">UPDATES & MEINUNG</span>
+            <h2>${e(d.seite5.updates_titel)}</h2>
+            <p>${e(d.seite5.updates_text)}</p>
+            <div class="box"><strong>LOCO-Fazit:</strong> ${e(d.seite5.fazit)}</div>
+          </div>
+        </section>
+
+        ${renderGratis(d.gratis)}
+
+        <section id="p7" class="page">
+          <div class="card">
+            <span class="badge">PLAYSTATION 5</span>
+            <h2>${e(d.seite6.ps_titel)}</h2>
+            <p>${e(d.seite6.ps_text)}</p>
+          </div>
+          <div class="card">
+            <span class="badge">NINTENDO</span>
+            <h2>${e(d.seite6.nintendo_titel)}</h2>
+            <p>${e(d.seite6.nintendo_text)}</p>
+            <h3>Unsere Nintendo-Wunschliste</h3>
+            <ul>${d.seite6.nintendo_wunschliste.map(w => `<li>${e(w)}</li>`).join('')}</ul>
+          </div>
+        </section>
+
+        <section id="p8" class="page">
+          <div class="card">
+            <span class="badge">1. BUNDESLIGA · SAISON 2026/27</span>
+            <h2>${e(d.seite7.schlagzeile)}</h2>
+            <p>${e(d.seite7.spitze)}</p>
+            <p>${e(d.seite7.keller)}</p>
+            <div class="box"><strong>LOCO-Kommentar:</strong> ${e(d.seite7.kommentar)}</div>
+          </div>
+          <div class="card" style="padding:8px;overflow-x:auto;">
+            <table>
+              <thead><tr><th>Pl.</th><th>Verein</th><th>Sp.</th><th>S-U-N</th><th>Tore</th><th>Diff.</th><th>Pkt.</th></tr></thead>
+              <tbody>${d.seite7.tabelle.map(r => `<tr><td>${e(r[0])}</td><td><strong>${e(r[1])}</strong></td><td>${e(r[2])}</td><td>${e(r[4] ?? '')}</td><td>${e(r[5] ?? '')}</td><td>${e(r[6] ?? '')}</td><td><strong>${e(r[3])}</strong></td></tr>`).join('')}</tbody>
+            </table>
+          </div>
+          ${ad(d.anzeigen?.bundesliga)}
+        </section>
+
+        <section id="p9" class="page">
+          <div class="card">
+            <span class="badge">SATIRE · KEINE TATSACHENMELDUNG</span>
+            <h2>${e(d.seite8.satire_titel)}</h2>
+            <p>${e(d.seite8.satire_text)}</p>
+            <div class="box"><strong>Die Moral:</strong> ${e(d.seite8.satire_moral)}</div>
+          </div>
+          <div class="card">
+            <span class="badge">COMMUNITY-ABSTIMMUNG</span>
+            <h3>Was interessiert euch am meisten?</h3>
+            ${["Deutschland & Welt", "Ostfriesland", "PC Gaming & Hardware", "PlayStation 5", "Nintendo & Switch 2", "Bundesliga", "Satire & Kommentare"].map(opt => `<button class="vote-btn" data-v="${e(opt)}" aria-pressed="false" onclick="toggleVote(this)">${e(opt)}</button>`).join('')}
+          </div>
+          <div class="card">
+            <span class="badge">REEL-SKRIPT (CA. 30 SEKUNDEN)</span>
+            <p id="skript" style="font-style:italic;">${e(d.seite8.reel_skript)}</p>
+            <button class="btn" onclick="copyText()">Skript kopieren</button>
+          </div>
+          <div class="card">
+            <span class="badge">INSTAGRAM-KARUSSELL (5 FOLIEN)</span>
+            <ul>${d.seite8.karussell.map(k => `<li>${e(k)}</li>`).join('')}</ul>
+          </div>
+        </section>
+      `;
+    }
+
+    function render(d) {
+      try { renderRaw(d); } catch (_) { renderRaw(START_AUSGABE); }
+      restoreState();
+    }
+
+    // Wird beim APK-Build automatisch auf die Online-Adresse der news.json gesetzt
+    const NEWS_URL = 'news.json';
+    let lastLoad = 0, lastRaw = '';
+
+    function loadNews() {
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), 8000);
+      fetch(NEWS_URL + '?v=' + Date.now(), { signal: ctl.signal, cache: 'no-store' })
+        .then(r => r.ok ? r.json() : Promise.reject())
+        .then(data => {
+          if (!data || !data.seite1 || !data.meta) throw 0;
+          document.getElementById('offline-banner').style.display = 'none';
+          lastLoad = Date.now();
+          const raw = JSON.stringify(data);
+          if (raw === lastRaw) return;
+          lastRaw = raw;
+          try { localStorage.setItem('kurier_offline', raw); } catch (_) {}
+          render(data);
+        })
+        .catch(() => {
+          if (lastRaw) { document.getElementById('offline-banner').style.display = 'block'; return; }
+          let saved = null;
+          try { saved = JSON.parse(localStorage.getItem('kurier_offline')); } catch (_) {}
+          if (saved) { document.getElementById('offline-banner').style.display = 'block'; render(saved); }
+          else render(START_AUSGABE);
+        })
+        .finally(() => clearTimeout(timer));
+    }
+
+    loadNews();
+    // Immer aktuell: beim Zurückkehren in die App (nach >15 Min) und bei Netz-Rückkehr neu laden
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && Date.now() - lastLoad > 15 * 60 * 1000) loadNews();
+    });
+    addEventListener('online', loadNews);
+  </script>
+</body>
+</html>
