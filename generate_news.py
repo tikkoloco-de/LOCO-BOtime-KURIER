@@ -129,6 +129,9 @@ REGELN:
 - Sachlicher, klarer Ton auf Deutsch. Nur Klartext, kein HTML, kein Markdown. Absätze mit \\n.
 - Satire-Anzeigen (anzeigen): je 1-2 Sätze Werbeparodie auf Technik, Bürokratie oder Alltag, nie auf Parteien oder Personen.
 - Die Satire (seite8) muss erkennbar satirisch sein und darf keine realen Personen verunglimpfen.
+- Das Zitat muss echt und belegt sein; wenn keins vorliegt, lass "text" leer statt zu erfinden.
+- Das Quiz stellt eine Frage, die sich aus dieser Ausgabe beantworten laesst (richtig = Index 0-3).
+- Das Glossar erklaert 3 bis 5 Fachbegriffe, die in der Ausgabe vorkommen.
 - Halte exakt die JSON-Struktur ein, Listen sind wie angegeben lang (seite2: 4 Meldungen, seite3: 3-4 Meldungen).
 
 GRATIS-SPIELE:
@@ -153,6 +156,9 @@ JSON-STRUKTUR:
   "seite6": {{"ps_titel": "...", "ps_text": "...", "nintendo_titel": "...", "nintendo_text": "...", "nintendo_wunschliste": ["...", "..."]}},
   "seite7": {{"schlagzeile": "...", "spitze": "...", "keller": "...", "kommentar": "..."}},
   "seite8": {{"satire_titel": "...", "satire_text": "...", "satire_moral": "...", "karussell": ["Folie 1: ...", "Folie 2: ...", "Folie 3: ...", "Folie 4: ...", "Folie 5: ..."], "reel_skript": "..."}},
+  "zitat": {{"text": "Ein echtes, belegtes Zitat aus einer der Quellen von heute", "her": "Wer es gesagt hat, mit Anlass"}},
+  "quiz": {{"frage": "Eine Frage zum Inhalt dieser Ausgabe", "antworten": ["A", "B", "C", "D"], "richtig": 0, "erklaerung": "Ein Satz, warum die Antwort stimmt"}},
+  "glossar": [{{"begriff": "Fachbegriff aus der Ausgabe", "erklaerung": "In einem Satz erklaert"}}],
   "anzeigen": {{"welt": "...", "ostfriesland": "...", "bundesliga": "..."}}
 }}
 '''
@@ -202,6 +208,15 @@ umfrage = {
                  "PlayStation 5", "Nintendo & Switch 2", "Bundesliga", "Satire & Kommentare"],
 }
 daten["umfrage"] = umfrage
+
+# --- Zitat des Tages, Quiz und Glossar (KI, mit Rueckfall auf Vorhandenes) ---
+for feld, vorgabe in (
+    ("zitat", {"text": "", "her": ""}),
+    ("quiz", {"frage": "", "antworten": [], "richtig": 0, "erklaerung": "", "id": ""}),
+    ("glossar", []),
+):
+    if not daten.get(feld):
+        daten[feld] = alt.get(feld, vorgabe)
 daten["seite5"]["gratis_text"] = (
     "Täglich frisch aus den Stores gelesen – Steam, Epic Games Store und GOG. "
     "Zeiten in deutscher Zeit; „Zum Behalten“ heißt: einmal hinzufügen und dauerhaft in der Bibliothek."
