@@ -67,6 +67,17 @@
     .hero { background: linear-gradient(135deg, rgba(56,189,248,.16), rgba(56,189,248,.02)); }
     .zitat { font-size: 17px; line-height: 1.55; color: #e2e8f0; font-style: italic; margin: 0 0 8px; }
     .zitat-her { font-size: 12px; color: var(--muted); }
+    .deal-list { list-style: none; margin: 6px 0 0; padding: 0; }
+    .app-deal { display: grid; grid-template-columns: 40px 1fr auto; gap: 10px; align-items: center;
+      padding: 9px 0; border-top: 1px solid #1e293b; font-size: 13px; }
+    .app-deal:first-child { border-top: none; }
+    .app-deal img { width: 40px; height: 40px; border-radius: 9px; object-fit: cover; background: #111a2b; }
+    .ad-txt { min-width: 0; }
+    .ad-txt strong { color: #fff; }
+    .ad-meta { color: var(--muted); font-size: 11px; }
+    .ad-preis { text-align: right; font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .ad-preis b { color: #4ade80; }
+    .app-deal .go { grid-column: 3; justify-self: end; }
     .kpi-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 4px; }
     .kpi { background: rgba(255,255,255,.03); border: 1px solid #1e293b; border-radius: 10px; padding: 10px; }
     .kpi b { display: block; font-size: 20px; color: var(--accent); font-variant-numeric: tabular-nums; }
@@ -234,17 +245,15 @@
     <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(2, this)">2. Welt</button>
     <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(3, this)">3. Ostfriesland</button>
     <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(4, this)">4. Technik</button>
-    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(5, this)">5. PC Gaming</button>
-    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(6, this)">6. Gratis-Spiele</button>
-    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(7, this)">7. Konsolen</button>
-    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(8, this)">8. Bundesliga</button>
-    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(9, this)">9. Satire &amp; Studio</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(5, this)">5. Gaming &amp; Gratis</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(6, this)">6. Bundesliga</button>
+    <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(7, this)">7. Satire &amp; Quiz</button>
   </nav>
 
   <div class="toolbar" role="toolbar" aria-label="Werkzeuge">
-    <button class="tbtn" id="btn-suche" onclick="openPage(10)">Suche</button>
-    <button class="tbtn" id="btn-merk" onclick="openPage(11)">★ Gemerkt <span id="merk-count">0</span></button>
-    <button class="tbtn" id="btn-verlauf" onclick="openPage(12)">Verlauf</button>
+    <button class="tbtn" id="btn-suche" onclick="openPage(8)">Suche</button>
+    <button class="tbtn" id="btn-merk" onclick="openPage(9)">★ Gemerkt <span id="merk-count">0</span></button>
+    <button class="tbtn" id="btn-verlauf" onclick="openPage(10)">Verlauf</button>
     <button class="tbtn" id="btn-hell" onclick="tglHell()">Hell</button>
     <button class="tbtn" id="btn-gross" onclick="tglGross()">A+</button>
     <button class="tbtn" onclick="teilen()">↗ Teilen</button>
@@ -429,9 +438,9 @@
       try { localStorage.setItem('kurier_tab', num); } catch (_) {}
       history.replaceState(null, '', '#s' + num);
       window.scrollTo(0, 0);
-      if (num <= 12) verlaufNotieren(num);
+      if (num <= 10) verlaufNotieren(num);
       const feld = document.getElementById('such-feld');
-      if (num === 10 && feld) { feld.value = ''; suchen(''); setTimeout(() => feld.focus(), 150); }
+      if (num === 8 && feld) { feld.value = ''; suchen(''); setTimeout(() => feld.focus(), 150); }
     }
 
     function toast(msg) {
@@ -450,7 +459,7 @@
       let votes = [], tab = parseInt(location.hash.slice(2)) || 0;
       try { votes = JSON.parse(localStorage.getItem('kurier_votes')) || []; if (!tab) tab = parseInt(localStorage.getItem('kurier_tab')) || 1; } catch (_) {}
       document.querySelectorAll('.vote-btn').forEach(b => { if (votes.includes(b.dataset.v)) { b.classList.add('selected'); b.setAttribute('aria-pressed', 'true'); } });
-      openPage(tab >= 1 && tab <= 12 ? tab : 1);
+      openPage(tab >= 1 && tab <= 10 ? tab : 1);
     }
 
     const setHH = () => document.documentElement.style.setProperty('--hh', document.querySelector('header').offsetHeight + 'px');
@@ -460,14 +469,9 @@
     document.addEventListener('touchstart', ev => { tx = ev.touches[0].clientX; ty = ev.touches[0].clientY; }, { passive: true });
     document.addEventListener('touchend', ev => {
       const dx = ev.changedTouches[0].clientX - tx, dy = ev.changedTouches[0].clientY - ty;
-      if (Math.abs(dx) > 70 && Math.abs(dy) < 40) openPage(Math.min(12, Math.max(1, current + (dx < 0 ? 1 : -1))));
+      if (Math.abs(dx) > 70 && Math.abs(dy) < 40) openPage(Math.min(10, Math.max(1, current + (dx < 0 ? 1 : -1))));
     }, { passive: true });
 
-    async function copyText() {
-      const txt = document.getElementById('skript').innerText;
-      try { await navigator.clipboard.writeText(txt); toast('Reel-Skript kopiert'); }
-      catch (_) { toast('Kopieren nicht möglich'); }
-    }
 
     const ad = t => t ? `<div class="card ad"><span class="badge">SATIRE-ANZEIGE</span><p>${e(t)}</p></div>` : '';
 
@@ -487,7 +491,7 @@
         <p class="fi-meta">${chip}${teile.join(' · ') || 'kostenlos'}${link}</p></div></div>`;
     }
 
-    function renderGratis(g) {
+    function gratisInhalt(g) {
       if (!g || typeof g !== 'object') g = {};
       const eingefroren = !g.stand;
       const alle = [].concat(g.steam || [], g.epic || [], g.gog || []);
@@ -532,12 +536,38 @@
         </div>`;
       }
 
+      // ---- Top-Gratis-Apps & Vollversionen (Android + Windows) ----
+      const apps = (g && g.apps) || {};
+      const andr = Array.isArray(apps.android) ? apps.android : [];
+      const wins = Array.isArray(apps.windows) ? apps.windows : [];
+      if (andr.length || wins.length) {
+        const zeile = (a) => {
+          const bild = a.bild ? `<img src="${e(a.bild)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+          const meta = [a.entwickler, a.bewertung ? 'Bewertung ' + a.bewertung : '',
+            a.downloads ? a.downloads + ' Downloads' : '',
+            a.bis ? 'Aktion bis ' + a.bis.replace(/,.*$/, '') : '']
+            .filter(Boolean).map(e).join(' · ');
+          return `<li class="app-deal">${bild}
+            <span class="ad-txt"><strong>${e(a.titel)}</strong><br>
+            <span class="ad-meta">${meta}</span></span>
+            <span class="ad-preis">${a.wert ? `<s>${e(a.wert)}</s> ` : ''}<b>gratis</b></span>
+            <a class="go" href="${e(a.url)}" target="_blank" rel="noopener">Öffnen</a></li>`;
+        };
+        html += `<div class="card" style="border-left:4px solid #38bdf8">
+          <span class="badge" style="color:#38bdf8">GRATIS-APPS &amp; VOLLVERSIONEN · HEUTE</span>
+          <p style="color:var(--muted);font-size:13px;margin-top:-2px">Nur für kurze Zeit kostenlos – Aktion prüfen, bevor du zugreifst.</p>
+          ${andr.length ? `<h3 style="margin-top:12px">Android (Google Play)</h3><ul class="deal-list">${andr.map(zeile).join('')}</ul>` : ''}
+          ${wins.length ? `<h3 style="margin-top:12px">Windows</h3><ul class="deal-list">${wins.map(zeile).join('')}</ul>` : ''}
+          <div class="box"><strong>Hinweis:</strong> Gratis-Aktionen im Play Store laufen oft nur Stunden. Wir zeigen nur Einträge, die zum Zeitpunkt des Abrufs wirklich 0 € kosteten.</div>
+        </div>`;
+      }
+
       html += `<div class="card ad"><span class="badge">KURZ ERKLÄRT</span>
         <p><strong>Zum Behalten</strong> – während der Aktion hinzufügen, danach dauerhaft in der Bibliothek.<br>
         <strong>Gratis-Wochenende</strong> – nur im Zeitraum spielbar, verschwindet danach aus der Bibliothek.<br>
         <strong>Geschenk im Spiel</strong> – Inhalt für ein Spiel, nicht das Spiel selbst.</p></div>`;
 
-      return `<section id="p6" class="page">${html}</section>`;
+      return html;
     }
 
     // ---- Live-Abstimmung (Gist + GitHub-API, kein Server) ----
@@ -718,7 +748,7 @@
       btn.setAttribute('aria-pressed', String(!drin));
       merkZaehler();
       // Merkliste sofort neu zeichnen, damit Anzeige und Zaehler nicht auseinanderlaufen
-      const listeSeite = document.getElementById('p11');
+      const listeSeite = document.getElementById('p9');
       if (listeSeite) listeSeite.outerHTML = renderMerkliste();
     }
     function merkZaehler() {
@@ -806,7 +836,7 @@
     }
     const SEITE_VON_PFAD = pfad => {
       const p = pfad.split('.')[0];
-      const map = { seite1: 1, seite2: 2, seite3: 3, seite4: 4, seite5: 5, gratis: 6, seite6: 7, seite7: 8, seite8: 9, anzeigen: 2, meta: 1, umfrage: 9 };
+      const map = { seite1: 1, seite2: 2, seite3: 3, seite4: 4, seite5: 5, gratis: 5, seite6: 5, seite7: 6, seite8: 7, anzeigen: 2, meta: 1, quiz: 7, glossar: 7 };
       return map[p] || 1;
     };
     const SEITE_NAME = ['Titel', 'Welt', 'Ostfriesland', 'Technik', 'PC Gaming', 'Gratis-Spiele', 'Konsolen', 'Bundesliga', 'Satire'];
@@ -830,7 +860,7 @@
 
     // ---- Karten fuer Suche / Merkliste / Verlauf / Statistik ----
     function renderSuche() {
-      return `<section id="p10" class="page">
+      return `<section id="p8" class="page">
         <div class="card">
           <span class="badge">SUCHE IN DER GANZEN AUSGABE</span>
           <div class="search-box">
@@ -847,7 +877,7 @@
         ? `<ul class="list-plain">` + liste.map(x => `<li><span>${e(x.id)}<br><small style="color:var(--muted)">${e(SEITE_NAME[(x.seite || 1) - 1] || 'Ausgabe')}</small></span>
             <button class="go" onclick="openPage(${x.seite || 1})">Öffnen</button></li>`).join('') + `</ul>`
         : `<p class="leer">Noch nichts gemerkt. Tippe auf ☆ an einer Karte.</p>`;
-      return `<section id="p11" class="page">
+      return `<section id="p9" class="page">
         <div class="card"><span class="badge">GEMERKTE KARTEN</span>
           <p>${liste.length} ${liste.length === 1 ? 'Karte' : 'Karten'} gespeichert – bleibt auf diesem Gerät, auch offline.</p>
           ${inhalt}
@@ -875,7 +905,7 @@
       const anzahl = (g.steam || []).length + (g.epic || []).length + (g.gog || []).length;
       const s = (AKTUELL && AKTUELL.seite1) || {};
       const lesezeit = Math.max(1, Math.round(textVon(AKTUELL || START_AUSGABE).reduce((a, t) => a + t.text.length, 0) / 900));
-      return `<section id="p12" class="page">
+      return `<section id="p10" class="page">
         <div class="card hero">
           <span class="badge">AUSGABE IN ZAHLEN</span>
           <h2>${e((AKTUELL && AKTUELL.meta && AKTUELL.meta.datum) || 'Aktuelle Ausgabe')}</h2>
@@ -908,7 +938,54 @@
       </div>`;
     }
 
+    // ---- Quiz des Tages: mehrere Fragen, eine nach der anderen ----
     const QUIZ_KEY = 'kurier_quiz_';
+
+    function quizFragen(d) {
+      // quiz kann eine einzelne Frage sein oder { fragen: [...] }
+      const q = (d && d.quiz) || {};
+      if (Array.isArray(q.fragen) && q.fragen.length) return q.fragen;
+      if (q.frage) return [q];
+      return [];
+    }
+
+    function quizTageskarte(d) {
+      const fragen = quizFragen(d);
+      if (!fragen.length) {
+        return `<div class="card"><span class="badge">QUIZ DES TAGES</span>
+          <p class="leer">Für heute liegt noch kein Quiz vor. Es entsteht mit der nächsten Ausgabe.</p></div>`;
+      }
+      const id = (d.quiz && d.quiz.id) || 'heute';
+      const richtig = fragen.filter((q, i) => ls(QUIZ_KEY + id + '_' + i, null) === q.richtig).length;
+      const beantwortet = fragen.filter((q, i) => ls(QUIZ_KEY + id + '_' + i, null) !== null).length;
+
+      const karten = fragen.map((q, i) => {
+        const gewaehlt = ls(QUIZ_KEY + id + '_' + i, null);
+        const zeige = gewaehlt !== null;
+        const opts = (q.antworten || []).map((a, j) => {
+          const istRichtig = j === q.richtig;
+          const cls = 'poll-opt' + (zeige && istRichtig ? ' voted' : '');
+          const rechts = zeige && istRichtig ? '<span class="pct">richtig</span>'
+            : (zeige && gewaehlt === j ? '<span class="pct" style="color:#f87171">daneben</span>' : '');
+          return `<button class="${cls}" ${zeige ? 'disabled' : ''} onclick="quizAntworten(${i},${j})">
+            <span class="lbl">${e(a)}</span>${rechts}</button>`;
+        }).join('');
+        const erklaerung = zeige && q.erklaerung ? `<div class="box">${e(q.erklaerung)}</div>` : '';
+        return `<div style="margin-top:14px;padding-top:14px;border-top:1px solid #1e293b">
+          <p class="poll-q"><span style="color:var(--muted)">Frage ${i + 1} von ${fragen.length}:</span><br>${e(q.frage)}</p>
+          ${opts}${erklaerung}</div>`;
+      }).join('');
+
+      return `<div class="card" style="border-left:4px solid #fbbf24">
+        <span class="badge" style="color:#fbbf24">QUIZ DES TAGES · ${fragen.length} FRAGEN</span>
+        <div class="poll-meta" style="margin:0 0 4px">
+          <span>${beantwortet} von ${fragen.length} beantwortet</span>
+          <span>${richtig} richtig</span>
+        </div>
+        ${karten}
+      </div>`;
+    }
+
     function renderQuiz(d) {
       const q = (d && d.quiz) || {};
       if (!q.frage || !Array.isArray(q.antworten) || !q.antworten.length) return '';
@@ -930,11 +1007,15 @@
         ${aufloesung}
       </div>`;
     }
-    function quizAntworten(i) {
-      const q = (AKTUELL && AKTUELL.quiz) || {};
-      lsSet(QUIZ_KEY + (q.id || 'heute'), i);
-      render(AKTUELL || START_AUSGABE);
-      toast(i === q.richtig ? 'Richtig!' : 'Knapp daneben – die Auflösung steht dabei');
+    function quizAntworten(frageNr, antwort) {
+      const d = AKTUELL || START_AUSGABE;
+      const fragen = quizFragen(d);
+      const q = fragen[frageNr];
+      if (!q) return;
+      const id = (d.quiz && d.quiz.id) || 'heute';
+      lsSet(QUIZ_KEY + id + '_' + frageNr, antwort);
+      render(d);
+      toast(antwort === q.richtig ? 'Richtig!' : 'Knapp daneben – die Auflösung steht dabei');
     }
 
     function renderGlossar(d) {
@@ -1024,7 +1105,7 @@
 
         <section id="p5" class="page">
           <div class="card">
-            <span class="badge">GAMING · PC, STEAM & HARDWARE</span>
+            <span class="badge">GAMING · PC, STEAM &amp; HARDWARE</span>
             <h2>${e(d.seite5.sale_titel)}</h2>
             <p>${e(d.seite5.sale_text)}</p>
             <h3>Unsere fünf Regeln für den Sale</h3>
@@ -1038,9 +1119,6 @@
           </div>
         </section>
 
-        ${renderGratis(d.gratis)}
-
-        <section id="p7" class="page">
           <div class="card">
             <span class="badge">PLAYSTATION 5</span>
             <h2>${e(d.seite6.ps_titel)}</h2>
@@ -1053,9 +1131,10 @@
             <h3>Unsere Nintendo-Wunschliste</h3>
             <ul>${d.seite6.nintendo_wunschliste.map(w => `<li>${e(w)}</li>`).join('')}</ul>
           </div>
+          ${gratisInhalt(d.gratis)}
         </section>
 
-        <section id="p8" class="page">
+        <section id="p6" class="page">
           <div class="card">
             <span class="badge">1. BUNDESLIGA · SAISON 2026/27</span>
             <h2>${e(d.seite7.schlagzeile)}</h2>
@@ -1072,25 +1151,15 @@
           ${ad(d.anzeigen?.bundesliga)}
         </section>
 
-        <section id="p9" class="page">
+        <section id="p7" class="page">
+          ${quizTageskarte(d)}
           <div class="card">
             <span class="badge">SATIRE · KEINE TATSACHENMELDUNG</span>
             <h2>${e(d.seite8.satire_titel)}</h2>
             <p>${e(d.seite8.satire_text)}</p>
             <div class="box"><strong>Die Moral:</strong> ${e(d.seite8.satire_moral)}</div>
           </div>
-          ${pollCard(d)}
-          ${renderQuiz(d)}
           ${renderGlossar(d)}
-          <div class="card">
-            <span class="badge">REEL-SKRIPT (CA. 30 SEKUNDEN)</span>
-            <p id="skript" style="font-style:italic;">${e(d.seite8.reel_skript)}</p>
-            <button class="btn" onclick="copyText()">Skript kopieren</button>
-          </div>
-          <div class="card">
-            <span class="badge">INSTAGRAM-KARUSSELL (5 FOLIEN)</span>
-            <ul>${d.seite8.karussell.map(k => `<li>${e(k)}</li>`).join('')}</ul>
-          </div>
         </section>
         ${renderSuche()}
         ${renderMerkliste()}
@@ -1102,7 +1171,6 @@
       AKTUELL = d;
       try { renderRaw(d); } catch (ex) { renderRaw(START_AUSGABE); }
       restoreState();
-      pollStart();
       merkenMarkieren();
       settingsAnwenden();
       stundenMerken(d);
