@@ -397,5 +397,18 @@
       "https://steamdb.com/de/tools/free-games/gog",
       "store.steampowered.com/search (100 % Rabatt)"
     ]
+  },
+  "umfrage": {
+    "id": "woche-2026-KW51",
+    "frage": "Was interessiert euch diese Woche am meisten?",
+    "optionen": [
+      "Deutschland & Welt",
+      "Ostfriesland",
+      "PC Gaming & Hardware",
+      "PlayStation 5",
+      "Nintendo & Switch 2",
+      "Bundesliga",
+      "Satire & Kommentare"
+    ]
   }
 }
