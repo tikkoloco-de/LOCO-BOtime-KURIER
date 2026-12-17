@@ -96,6 +96,13 @@
     .toast-row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
     .toast-row .btn { width: auto; flex: 1 1 auto; margin-top: 0; padding: 10px 14px; font-size: 13px; }
     .btn.ghost { background: #1e293b; color: var(--text); border: 1px solid #334155; }
+    /* Artikelbilder und Quellen */
+    .artikel-bild { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 10px; margin: 0 0 12px; background: #0f172a; display: block; }
+    .quelle { display: flex; gap: 8px; align-items: center; font-size: 11px; color: var(--muted); margin-top: 10px; padding-top: 10px; border-top: 1px solid #1e293b; }
+    .quelle a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .lesezeit { font-size: 11px; color: var(--muted); }
+    .artikel p { margin-bottom: 12px; }
+    body.hell .artikel-bild { background: #e2e8f0; }
     footer { text-align: center; padding: 20px 16px; font-size: 12px; color: var(--muted); border-top: 1px solid #1e293b; margin-top: 20px; }
       body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); -webkit-text-size-adjust: 100%; }
     header { padding-top: calc(16px + env(safe-area-inset-top)); }
@@ -820,14 +827,39 @@
       </div>`;
     }
 
+    // ---- Meldung mit Bild, Quelle und Lesezeit ----
+    function bildUrl(b) {
+      if (!b) return '';
+      if (/^https?:\/\//.test(b)) return b;
+      return '';
+    }
+    function meldung(a, badge, zusatz) {
+      const bild = bildUrl(a.bild);
+      const lese = Math.max(1, Math.round(String(a.text || '').length / 900));
+      const absaetze = String(a.text || '').split(/\n{2,}|<br\s*\/?>/).filter(x => x.trim())
+        .map(p => `<p>${e(p)}</p>`).join('');
+      const quelle = a.quelle || a.link
+        ? `<div class="quelle"><span>Quelle: ${e(a.quelle || 'Originalmeldung')}</span>${a.link ? `<a href="${e(a.link)}" target="_blank" rel="noopener">Zum Artikel →</a>` : ''}<span class="lesezeit" style="margin-left:auto">${lese} Min</span></div>`
+        : `<div class="quelle"><span class="lesezeit">${lese} Min Lesezeit</span></div>`;
+      return `<div class="card artikel">
+        <span class="badge">${badge}</span>
+        ${bild ? `<img class="artikel-bild" src="${e(bild)}" alt="" loading="lazy" onerror="this.remove()">` : ''}
+        <h2>${e(a.titel)}</h2>
+        ${absaetze}
+        ${zusatz ? `<div class="box">${zusatz}</div>` : ''}
+        ${quelle}
+      </div>`;
+    }
+
     function renderRaw(d) {
       document.getElementById('meta-datum').innerText = d.meta.datum +
         (d.meta.stand ? ' · Stand ' + d.meta.stand + ' Uhr' : '');
       document.getElementById('meta-kw').innerText = d.meta.kw;
       document.getElementById('app-content').innerHTML = `
         <section id="p1" class="page active">
-          <div class="card hero">
+          <div class="card hero artikel">
             <span class="badge">SEITE 1 · TITELSEITE</span>
+            ${bildUrl(d.seite1.bild) ? `<img class="artikel-bild" src="${e(d.seite1.bild)}" alt="" loading="lazy" onerror="this.remove()">` : ''}
             <h2>${e(d.seite1.schlagzeile)}</h2>
             <h3>${e(d.seite1.untertitel)}</h3>
             <p>${e(d.seite1.text)}</p>
@@ -846,12 +878,12 @@
         </section>
 
         <section id="p2" class="page">
-          ${d.seite2.map(a => `<div class="card"><span class="badge">DEUTSCHLAND & WELT</span><h2>${e(a.titel)}</h2><p>${e(a.text)}</p><div class="box">${e(a.einordnung)}</div></div>`).join('')}
+          ${d.seite2.map(a => meldung(a, 'DEUTSCHLAND & WELT', a.einordnung ? e(a.einordnung) : '')).join('')}
           ${ad(d.anzeigen?.welt)}
         </section>
 
         <section id="p3" class="page">
-          ${d.seite3.map(o => `<div class="card"><span class="badge">OSTFRIESLAND · ${e(o.ort)}</span><h2>${e(o.titel)}</h2><p>${e(o.text)}</p><div class="box">${e(o.tipp)}</div></div>`).join('')}
+          ${d.seite3.map(o => meldung(o, 'OSTFRIESLAND · ' + e(o.ort || 'Region'), o.tipp ? e(o.tipp) : '')).join('')}
           ${ad(d.anzeigen?.ostfriesland)}
         </section>
 
