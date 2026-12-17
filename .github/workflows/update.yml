@@ -1,8 +1,8 @@
 name: Tagesausgabe generieren
 on:
   schedule:
-    - cron: '0 5 * * *'   # 05:00 UTC = 06:00/07:00 Uhr deutscher Zeit
-    - cron: '0 17 * * *'  # 18:00/19:00 Uhr deutscher Zeit – fängt neue Gratis-Aktionen des Tages ein
+    # Jede volle Stunde (UTC = deutsche Zeit minus 1 bzw. 2 Stunden, der Inhalt ist derselbe)
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -49,15 +49,16 @@ jobs:
         run: |
           DATEI=$(ls reels/*.mp4 | tail -1)
           TAG=reel-$(date +%Y-%m-%d)
+          # Stundenstand mithalten: gleiches Tag-Release, Datei wird ersetzt
           gh release create "$TAG" "$DATEI" \
-            --title "Reel $(date +%d.%m.%Y)" \
-            --notes "Taegliches Kurzvideo aus der Ausgabe. Karussell-Bilder im Repo unter karussell/." \
+            --title "Reel $(date +%d.%m.%Y) – Stand $(date +%H:%M) Uhr" \
+            --notes "Stuendlich neu erzeugt: Kurzvideo und Karussell-Bilder aus der aktuellen Ausgabe. Karussell: karussell/ im Repo." \
             || gh release upload "$TAG" "$DATEI" --clobber
       - run: |
           git config user.name "Kurier-Bot"
           git config user.email "bot@locokurier.de"
           git add news.json karussell || true
           git diff --cached --quiet && exit 0
-          git commit -m "Tagesausgabe aktualisiert"
+          git commit -m "Ausgabe aktualisiert $(date -u +%H:%M) UTC"
           git pull --rebase
           git push
