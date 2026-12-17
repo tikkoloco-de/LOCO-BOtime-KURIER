@@ -35,6 +35,20 @@
     .btn { background: var(--accent); color: #0b111e; border: none; width: 100%; padding: 12px; border-radius: 10px; font-weight: 700; margin-top: 8px; cursor: pointer; font-size: 14px; }
     .vote-btn { background: #1e293b; color: #fff; border: 1px solid #334155; width: 100%; padding: 10px; border-radius: 8px; text-align: left; margin-bottom: 8px; cursor: pointer; font-size: 13px; }
     .vote-btn.selected { border-color: var(--accent); background: rgba(56, 189, 248, 0.15); }
+    /* Live-Abstimmung */
+    .poll-q { font-size: 16px; font-weight: 700; color: #fff; margin: 0 0 12px; }
+    .poll-opt { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px;
+      background: #1e293b; color: #fff; border: 1px solid #334155; border-radius: 8px; padding: 10px 12px;
+      margin-bottom: 8px; cursor: pointer; font-size: 13px; text-align: left; overflow: hidden; }
+    .poll-opt .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: rgba(56, 189, 248, .22); transition: width .5s ease; }
+    .poll-opt .lbl { position: relative; flex: 1 1 auto; }
+    .poll-opt .pct { position: relative; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--accent); }
+    .poll-opt.voted { border-color: var(--accent); }
+    .poll-opt.voted .lbl::after { content: " \2713"; color: var(--accent); }
+    .poll-meta { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 6px; }
+    .poll-hinweis { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+    .live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #4ade80; margin-right: 6px; animation: pulse 1.6s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .25 } }
     footer { text-align: center; padding: 20px 16px; font-size: 12px; color: var(--muted); border-top: 1px solid #1e293b; margin-top: 20px; }
       body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); -webkit-text-size-adjust: 100%; }
     header { padding-top: calc(16px + env(safe-area-inset-top)); }
@@ -326,6 +340,136 @@
       return `<section id="p6" class="page">${html}</section>`;
     }
 
+    // ---- Live-Abstimmung (Gist + GitHub-API, kein Server) ----
+    // Wird beim Veröffentlichen automatisch gesetzt; leer = Demo-Modus auf dem Gerät
+    const POLL = {
+      gist: '',            // Gist-ID
+      token: '',           // fein abgestuftes Token mit Scope "gist"
+      datei: 'umfrage.json',
+      intervall: 60000     // jede Minute nachladen
+    };
+    const POLL_KEY = 'kurier_poll_';
+    let pollDaten = null, pollTimer = null, pollFehler = false;
+
+    function pollConfig(d) {
+      const c = (d && d.umfrage) || {};
+      return {
+        frage: c.frage || 'Was interessiert euch diese Woche am meisten?',
+        optionen: (c.optionen && c.optionen.length) ? c.optionen :
+          ['Deutschland & Welt', 'Ostfriesland', 'PC Gaming & Hardware', 'PlayStation 5', 'Nintendo & Switch 2', 'Bundesliga', 'Satire & Kommentare'],
+        id: c.id || 'woche-' + ((d && d.meta && d.meta.kw) || '').replace(/\s+/g, '')
+      };
+    }
+
+    function pollGelesen(id) { try { return JSON.parse(localStorage.getItem(POLL_KEY + id)) || {}; } catch (_) { return {}; } }
+    function pollMerken(id, stimme) { try { const s = pollGelesen(id); s[stimme] = 1; localStorage.setItem(POLL_KEY + id, JSON.stringify(s)); } catch (_) {} }
+
+    // Prozente: echte Stimmen aus dem Gist + eigene Stimme, die noch nicht gezaehlt ist
+    function pollRechnen(cfg) {
+      const base = (pollDaten && pollDaten.optionen) ? pollDaten.optionen : cfg.optionen;
+      const echte = (pollDaten && pollDaten.stimmen) || {};
+      const meine = pollGelesen(cfg.id);
+      const zaehler = {};
+      base.forEach(o => { zaehler[o] = Number(echte[o] || 0); });
+      Object.keys(meine).forEach(o => { if (o in zaehler) zaehler[o] += 1; });
+      const gesamt = Object.values(zaehler).reduce((a, b) => a + b, 0);
+      return {
+        gesamt,
+        optionen: base.map(o => ({ option: o, stimmen: zaehler[o], prozent: gesamt ? Math.round(zaehler[o] * 100 / gesamt) : 0 })),
+        meine
+      };
+    }
+
+    function pollCard(d) {
+      const cfg = pollConfig(d);
+      window.__pollCfg = cfg;
+      return `<div class="card" id="poll-card">
+        <span class="badge"><span class="live-dot"></span>LIVE-ABSTIMMUNG</span>
+        <p class="poll-q">${e(cfg.frage)}</p>
+        <div id="poll-opts"></div>
+        <div class="poll-meta"><span id="poll-gesamt">–</span><span id="poll-stand">–</span></div>
+        <p class="poll-hinweis" id="poll-hinweis"></p>
+      </div>`;
+    }
+
+    function pollZeichnen() {
+      const cfg = window.__pollCfg; if (!cfg) return;
+      const box = document.getElementById('poll-opts'); if (!box) return;
+      const erg = pollRechnen(cfg);
+      box.innerHTML = erg.optionen.map(o => `
+        <button class="poll-opt ${erg.meine[o.option] ? 'voted' : ''}" data-v="${e(o.option)}"
+                aria-pressed="${erg.meine[o.option] ? 'true' : 'false'}" onclick="pollStimme(this.dataset.v)">
+          <span class="bar" style="width:${o.prozent}%"></span>
+          <span class="lbl">${e(o.option)}</span>
+          <span class="pct">${o.prozent} %</span>
+        </button>`).join('');
+      const gesamt = document.getElementById('poll-gesamt');
+      const stand = document.getElementById('poll-stand');
+      if (gesamt) gesamt.textContent = erg.gesamt === 1 ? '1 Stimme' : erg.gesamt + ' Stimmen';
+      if (stand) stand.textContent = pollDaten && pollDaten.aktualisiert ? 'Stand ' + pollDaten.aktualisiert : 'wird geladen …';
+      const hinweis = document.getElementById('poll-hinweis');
+      if (hinweis) {
+        hinweis.textContent = pollFehler
+          ? 'Gerade keine Verbindung – deine Stimme zählt auf diesem Gerät und wird nachgereicht.'
+          : (erg.meine && Object.keys(erg.meine).length ? 'Danke! Deine Stimme ist gezaehlt.' : 'Tippe auf eine Antwort – die Prozente laufen live mit.');
+      }
+    }
+
+    async function pollLaden() {
+      const cfg = window.__pollCfg; if (!cfg) return;
+      if (!POLL.gist) { pollFehler = false; pollZeichnen(); return; }
+      try {
+        const r = await fetch('https://api.github.com/gists/' + POLL.gist + '?t=' + Date.now(), { cache: 'no-store' });
+        if (!r.ok) throw 0;
+        const j = await r.json();
+        const inhalt = j.files && j.files[POLL.datei] && j.files[POLL.datei].content;
+        const data = inhalt ? JSON.parse(inhalt) : {};
+        pollDaten = { stimmen: data.stimmen || {}, optionen: data.optionen || cfg.optionen, aktualisiert: data.aktualisiert || '' };
+        pollFehler = false;
+      } catch (_) { pollFehler = true; }
+      pollZeichnen();
+    }
+
+    async function pollStimme(opt) {
+      const cfg = window.__pollCfg; if (!cfg) return;
+      pollMerken(cfg.id, opt);
+      pollZeichnen();
+      if (!POLL.gist) { toast('Stimme gezaehlt (Demo auf diesem Gerät)'); return; }
+      try {
+        // Aktuellen Stand holen, Stimme drauf, zurückschreiben
+        const r = await fetch('https://api.github.com/gists/' + POLL.gist + '?t=' + Date.now(), { cache: 'no-store' });
+        const j = await r.json();
+        const datei = (j.files && j.files[POLL.datei]) || {};
+        const data = datei.content ? JSON.parse(datei.content) : { stimmen: {} };
+        data.stimmen = data.stimmen || {};
+        data.stimmen[opt] = Number(data.stimmen[opt] || 0) + 1;
+        data.aktualisiert = new Date().toLocaleString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+        const neu = JSON.stringify(data, null, 2);
+        const body = { files: {} };
+        body.files[POLL.datei] = datei.truncated ? { content: neu } : { content: neu };
+        const w = await fetch('https://api.github.com/gists/' + POLL.gist, {
+          method: 'PATCH',
+          headers: { 'Authorization': 'Bearer ' + POLL.token, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' },
+          body: JSON.stringify(body)
+        });
+        if (!w.ok) throw 0;
+        pollDaten = { stimmen: data.stimmen, optionen: data.optionen || cfg.optionen, aktualisiert: data.aktualisiert };
+        pollFehler = false;
+        pollZeichnen();
+        toast('Stimme gezaehlt');
+      } catch (_) {
+        pollFehler = true;
+        pollZeichnen();
+        toast('Stimme auf dem Gerät gespeichert – Server nicht erreichbar');
+      }
+    }
+
+    function pollStart() {
+      pollLaden();
+      clearInterval(pollTimer);
+      pollTimer = setInterval(() => { if (!document.hidden) pollLaden(); }, POLL.intervall);
+    }
+
     function renderRaw(d) {
       document.getElementById('meta-datum').innerText = d.meta.datum +
         (d.meta.stand ? ' · Stand ' + d.meta.stand + ' Uhr' : '');
@@ -428,11 +572,7 @@
             <p>${e(d.seite8.satire_text)}</p>
             <div class="box"><strong>Die Moral:</strong> ${e(d.seite8.satire_moral)}</div>
           </div>
-          <div class="card">
-            <span class="badge">COMMUNITY-ABSTIMMUNG</span>
-            <h3>Was interessiert euch am meisten?</h3>
-            ${["Deutschland & Welt", "Ostfriesland", "PC Gaming & Hardware", "PlayStation 5", "Nintendo & Switch 2", "Bundesliga", "Satire & Kommentare"].map(opt => `<button class="vote-btn" data-v="${e(opt)}" aria-pressed="false" onclick="toggleVote(this)">${e(opt)}</button>`).join('')}
-          </div>
+          ${pollCard(d)}
           <div class="card">
             <span class="badge">REEL-SKRIPT (CA. 30 SEKUNDEN)</span>
             <p id="skript" style="font-style:italic;">${e(d.seite8.reel_skript)}</p>
@@ -449,6 +589,7 @@
     function render(d) {
       try { renderRaw(d); } catch (_) { renderRaw(START_AUSGABE); }
       restoreState();
+      pollStart();
     }
 
     // Wird beim APK-Build automatisch auf die Online-Adresse der news.json gesetzt
