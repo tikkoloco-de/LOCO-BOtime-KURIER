@@ -5,6 +5,7 @@ import requests, feedparser
 from google import genai
 from google.genai import types
 
+import lokal_norden
 import steam_deals
 
 TAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
@@ -163,6 +164,24 @@ if f2p:
                         ", ".join(f"{s['name']} ({s['spieler']})" for s in f2p[:10]))
 gratis_text = "\n".join(gratis_block)
 
+# --- Norden & Norddeich: echte Lokalmeldungen direkt vom NDR ---
+try:
+    norden_meldungen = lokal_norden.hole_norden_norddeich(4)
+except Exception as ex:
+    print("Norden/Norddeich nicht ladbar:", ex)
+    norden_meldungen = []
+if norden_meldungen:
+    print(f"Norden/Norddeich: {len(norden_meldungen)} Meldungen gefunden")
+    norden_block = ["LOKAL NORDEN & NORDDEICH (fertig recherchiert, direkt verwenden):"]
+    for m in norden_meldungen:
+        norden_block.append(f'- [{m["ort"]}] {m["titel"]} ({m["datum"]})\n  {m["text"][:900]}')
+        if m.get("bild"):
+            norden_block.append(f'  [BILD: {m["bild"]}]')
+    norden_text = "\n".join(norden_block)
+else:
+    norden_text = ("LOKAL NORDEN & NORDDEICH: Heute liegt keine eigene Meldung vor. "
+                   "Schreibe dazu offen, dass es keine neue Meldung gibt, und erfinde nichts.")
+
 prompt = f'''
 Erstelle die heutige Ausgabe von 'LOCO BOtime KURIER' ({heute}, KW {kw}) als reines JSON.
 
@@ -183,7 +202,9 @@ REGELN:
 - Erfinde keine Details: Was nicht in den Quellen steht, gehoert nicht in den Text. Einordnung ("einordnung", "tipp",
   "kommentar") ist erlaubt und erkenntlich als Einschaetzung formuliert.
 - Halte exakt die JSON-Struktur ein, Listen sind wie angegeben lang (seite2: 4 Meldungen, seite3: 4-5 Meldungen).
-- Seite 3 (Ostfriesland): mindestens zwei Meldungen mit Bezug zu NORDEN und NORDDEICH, wenn die Quellen dazu etwas hergeben
+- Seite 3 (Ostfriesland): Baue die Meldungen aus dem Block LOKAL NORDEN & NORDDEICH zuerst ein (Ortsname als "ort",
+  Titel, Text ausfuehrlich, Bild-Adresse in "bild", Quelle "NDR" und "link" uebernehmen). Danach ergaenze weitere
+  Meldungen aus dem NDR-Feed. Mindestens zwei Meldungen mit Bezug zu NORDEN oder NORDDEICH, wenn die Quellen das hergeben
   (Faehre nach Norderney/Juist, Hafen, Strand, Tourismuszahlen, Sperrungen, Bauarbeiten, Veranstaltungen). Als "ort" dann
   "Norden" bzw. "Norddeich" schreiben. Gibt es nichts Belastbares, schreibe das offen statt zu erfinden.
 
@@ -192,6 +213,8 @@ GRATIS-SPIELE:
 
 QUELLEN:
 {chr(10).join(gesammelt)}
+
+{norden_text}
 
 BUNDESLIGA TOP 4: {json.dumps(tabelle[:4], ensure_ascii=False)}
 BUNDESLIGA LETZTE 3: {json.dumps(tabelle[-3:], ensure_ascii=False)}
@@ -275,6 +298,20 @@ def bild_fuer(titel):
         if kk and (kk in t or t in kk):
             return v
     return ""
+
+# Lokalmeldungen aus Norden/Norddeich sicher in Seite 3 unterbringen
+if norden_meldungen:
+    vorhanden = {str(a.get("link", "")) for a in (daten.get("seite3") or []) if isinstance(a, dict)}
+    ergaenzt = []
+    for m in norden_meldungen:
+        if m["link"] in vorhanden:
+            continue
+        ergaenzt.append({
+            "ort": m["ort"], "titel": m["titel"], "text": m["text"],
+            "tipp": "", "quelle": "NDR", "link": m["link"], "bild": m.get("bild", ""),
+        })
+    daten["seite3"] = (ergaenzt + (daten.get("seite3") or []))[:6]
+    print(f"Seite 3: {len(ergaenzt)} Lokalmeldungen aus Norden/Norddeich ergaenzt")
 
 for abschnitt in ("seite2", "seite3"):
     for a in daten.get(abschnitt) or []:
