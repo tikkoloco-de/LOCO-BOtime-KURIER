@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: World of Warships – Starterpaket: Ishizuchi (statt 21,78 €)",
-    "stand": "17.12.2026 19:19"
+    "stand": "17.12.2026 19:20"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "17.12.2026 19:19",
+      "stand": "17.12.2026 19:20",
       "steam": [
         {
           "titel": "World of Warships – Starterpaket: Ishizuchi",
@@ -139,52 +139,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.045.512",
+          "spieler": "1.048.206",
           "hoch": "1.178.163"
         },
         {
           "name": "Dota 2",
-          "spieler": "731.503",
+          "spieler": "727.519",
           "hoch": "769.697"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "506.974",
+          "spieler": "507.683",
           "hoch": "544.095"
         },
         {
           "name": "ROB RUN",
-          "spieler": "352.479",
+          "spieler": "355.221",
           "hoch": "380.925"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "287.155",
+          "spieler": "277.451",
           "hoch": "824.845"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "197.909",
+          "spieler": "198.003",
           "hoch": "211.267"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "115.265",
+          "spieler": "114.808",
           "hoch": "115.821"
         },
         {
           "name": "AION 2",
-          "spieler": "93.004",
+          "spieler": "94.016",
           "hoch": "101.271"
         },
         {
           "name": "War Thunder",
-          "spieler": "83.611",
+          "spieler": "83.380",
           "hoch": "97.588"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "71.746",
+          "spieler": "70.029",
           "hoch": "191.504"
         }
       ],
@@ -392,7 +392,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "17.12.2026 19:19",
+    "stand": "17.12.2026 19:20",
     "steam": [
       {
         "titel": "World of Warships – Starterpaket: Ishizuchi",
@@ -431,52 +431,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.045.512",
+        "spieler": "1.048.206",
         "hoch": "1.178.163"
       },
       {
         "name": "Dota 2",
-        "spieler": "731.503",
+        "spieler": "727.519",
         "hoch": "769.697"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "506.974",
+        "spieler": "507.683",
         "hoch": "544.095"
       },
       {
         "name": "ROB RUN",
-        "spieler": "352.479",
+        "spieler": "355.221",
         "hoch": "380.925"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "287.155",
+        "spieler": "277.451",
         "hoch": "824.845"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "197.909",
+        "spieler": "198.003",
         "hoch": "211.267"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "115.265",
+        "spieler": "114.808",
         "hoch": "115.821"
       },
       {
         "name": "AION 2",
-        "spieler": "93.004",
+        "spieler": "94.016",
         "hoch": "101.271"
       },
       {
         "name": "War Thunder",
-        "spieler": "83.611",
+        "spieler": "83.380",
         "hoch": "97.588"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "71.746",
+        "spieler": "70.029",
         "hoch": "191.504"
       }
     ],
