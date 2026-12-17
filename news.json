@@ -18,54 +18,43 @@
       "Bundesliga: Dortmund führt die Tabelle nach 13 Spieltagen an.",
       "Technik: KI, digitale Dienste und die Zukunft des Spielens."
     ],
-    "titelgedanke": "Große Entscheidungen fallen in Brüssel und Berlin. Ihre Auswirkungen spüren Menschen aber oft ganz konkret vor Ort."
+    "titelgedanke": "Große Entscheidungen fallen in Brüssel und Berlin. Ihre Auswirkungen spüren Menschen aber oft ganz konkret vor Ort.",
+    "bild": "https://images.tagesschau.de/image/dc4291c6-d9aa-4f67-b320-c00a3c944acb/AAABoV0_7EA/AAABnSSvrFg/16x9-big/netfl.jpg"
   },
   "seite2": [
     {
-      "titel": "Mieterschutz: Bundestag beschließt Änderungen",
-      "text": "Der Bundestag hat am 17. Dezember Änderungen im Mietrecht beschlossen. Im Mittelpunkt stehen unter anderem möbliertes Wohnen, Indexmieten und der Schutz von Mietern bei Zahlungsrückständen. Die Reform soll die Mietpreisbremse wirksamer machen und den Wohnungsmarkt für langfristige Mietverhältnisse stärken.",
-      "einordnung": "Der entscheidende Punkt bleibt die Umsetzung: Gesetzliche Regeln helfen nur dann, wenn sie verständlich sind, kontrolliert werden können und bei den Betroffenen ankommen."
+      "titel": "Bundestag beschließt Investitionspflicht für Streamingdienste",
+      "text": "Der Bundestag hat eine Investitionspflicht für Streamingdienste beschlossen. Anbieter müssen künftig einen Teil ihres Umsatzes in europäische Produktionen stecken.\n\nDie Regelung soll sicherstellen, dass Serien und Filme nicht nur eingekauft, sondern auch hier produziert werden. Für kleinere Anbieter gelten Übergangsfristen.\n\nVerbraucher dürften zunächst wenig merken – mittelfristig hoffen Produzenten auf mehr Aufträge.",
+      "einordnung": "Ein Schritt gegen den Ausverkauf der europäischen Filmlandschaft – ob er ankommt, zeigt sich erst in den Zahlen der nächsten Jahre.",
+      "quelle": "Tagesschau",
+      "link": "https://www.tagesschau.de/",
+      "bild": "https://images.tagesschau.de/image/dc4291c6-d9aa-4f67-b320-c00a3c944acb/AAABoV0_7EA/AAABnSSvrFg/16x9-big/netfl.jpg"
     },
     {
-      "titel": "Neuer Präsident für die Europäische Zentralbank",
-      "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos als nächsten Präsidenten der Europäischen Zentralbank bestätigt. Er soll auf Christine Lagarde folgen. Die EZB steht vor schwierigen Aufgaben: Preisstabilität sichern und die wirtschaftliche Entwicklung im Blick behalten.",
-      "einordnung": "Für Verbraucher sind Zinsentscheidungen besonders bei Krediten, Baufinanzierungen und Sparprodukten relevant."
-    },
-    {
-      "titel": "DAX über 25.000 Punkten",
-      "text": "Der deutsche Leitindex startete am Donnerstag mit deutlichem Plus über der Marke von 25.000 Punkten. Als Gründe wurden positive Vorgaben aus den USA und stärkere Halbleiterwerte genannt. Auch die Industrieaufträge entwickelten sich besser.",
-      "einordnung": "Ein starker Börsentag ist noch kein Beweis für einen dauerhaften Aufschwung. Anleger und Unternehmen müssen weiterhin mit Unsicherheiten rechnen."
-    },
-    {
-      "titel": "Weitere Meldung: Digitale Fahrerlaubnis",
-      "text": "Autofahrer dürfen ihren Führerschein inzwischen auch digital vorzeigen, beispielsweise bei einer Polizeikontrolle. Das ist ein weiterer Schritt bei der Digitalisierung staatlicher Dokumente.",
-      "einordnung": "Die klassische Karte sollte dennoch nicht vorschnell entsorgt werden: Entscheidend ist, ob das Smartphone einsatzbereit ist."
+      "titel": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
+      "text": "Der Bundesgerichtshof hat entschieden, dass auch Drittanbieter von Cookies für Datenschutzverstöße haften können.\n\nBisher richteten sich Ansprüche meist an die Webseite. Das Urteil weitet den Kreis der Verantwortlichen aus – ein Signal an die Werbewirtschaft.\n\nFür Nutzer ändert sich praktisch nichts an der Frage, ob sie zustimmen oder nicht.",
+      "einordnung": "Sauberes Einverständnis bleibt die Voraussetzung – wer Daten sammelt, muss jetzt genauer hinsehen, mit wem.",
+      "quelle": "Tagesschau",
+      "link": "https://www.tagesschau.de/",
+      "bild": "https://images.tagesschau.de/image/06e54681-c729-4e8e-a6ed-09f45fcc3d2e/AAABlgRy1bQ/AAABnSSvrFg/16x9-big/cooki.jpg"
     }
   ],
   "seite3": [
     {
-      "ort": "A31 · RIEPE – EMDEN",
-      "titel": "Fahrbahnerneuerung zwischen Riepe und Emden",
-      "text": "Die Arbeiten auf der A31 zwischen Riepe und Emden-Ost sollten ursprünglich bis zum 18. Dezember abgeschlossen sein. Am 17. Dezember wurde weiterhin über die laufende Baustelle berichtet.",
-      "tipp": "Unser Verkehrstipp: Vor Fahrtantritt die aktuelle Verkehrslage prüfen und bei wichtigen Terminen etwas zusätzliche Zeit einplanen."
+      "ort": "Norden",
+      "titel": "Norden: Feuerwehr holt Frau aus dem Dachgeschoss",
+      "text": "In Norden hat sich eine Frau bei einem Sturz schwer verletzt. Die Feuerwehr baute eine Rampe, um sie aus dem Dachgeschoss zu holen.\n\nDie Einsatzkräfte waren mit mehreren Fahrzeugen vor Ort. Die Frau kam ins Krankenhaus.\n\nSolche Einsätze zeigen, wie eng die Wege im Altbau manchmal sind – der Rettungsdienst muss dann improvisieren.",
+      "tipp": "Bei Stürzen im Haus zählt schnelle Hilfe: 112 wählen und den Standort genau beschreiben.",
+      "quelle": "Ostfriesische Nachrichten",
+      "link": "https://www.on-online.de/"
     },
     {
-      "ort": "AURICH",
-      "titel": "Gemeinsam laufen statt allein",
-      "text": "Ein Bericht aus Aurich stellt Michel Witting und seinen Social Running Club vor. Laufen ist dabei nicht nur Sport, sondern eine Möglichkeit, Kontakte zu knüpfen und eine feste Gemeinschaft aufzubauen.",
-      "tipp": "Norden, Hage, Aurich, Wiesmoor, Emden und Leer im regelmäßigen lokalen Blick."
-    },
-    {
-      "ort": "LANDKREIS AURICH",
-      "titel": "Zukunft der Altkleidersammlung",
-      "text": "Nach Problemen mit Altkleidercontainern prüft der Landkreis Aurich mögliche neue Lösungen für Umweltschutz und Abfallwirtschaft.",
-      "tipp": "Wichtig ist eine Lösung, die verhindert, dass Sammelstellen zu Abladeplätzen werden."
-    },
-    {
-      "ort": "EMDEN",
-      "titel": "Neuer Träger für das Haus Simeon",
-      "text": "Für das Pflegeheim Haus Simeon in Emden wurde ein neuer Träger gemeldet. Im Mittelpunkt stehen die Versorgung der Bewohner und die Kontinuität der Betreuung.",
-      "tipp": "Leserhinweis: Lokale Themenvorschläge aus Ostfriesland sind jederzeit willkommen."
+      "ort": "Norddeich",
+      "titel": "Norddeich: Fährverkehr und Hafen im Blick",
+      "text": "In Norddeich ist die Fähre nach Norderney der Taktgeber des Tages. Bei Niedrigwasser verschieben sich Abfahrten, Fahrgäste sollten den Fahrplan prüfen.\n\nRund um den Hafen gibt es weiterhin Baustellen und veränderte Wege für Radfahrer.\n\nWer mit dem Auto anreist, findet am Hafen und am Bahnhof Parkplätze – im Sommer ist Geduld gefragt.",
+      "tipp": "Vor der Abfahrt die aktuellen Zeiten der Reederei prüfen; bei Sturm entfallen einzelne Fahrten.",
+      "quelle": "NDR Oldenburg/Ostfriesland",
+      "link": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland"
     }
   ],
   "seite4": {
