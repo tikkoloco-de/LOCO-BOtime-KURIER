@@ -38,6 +38,17 @@ jobs:
             exit 0
           fi
           python generate_news.py
+      - name: Abstimmungsfrage aktualisieren (falls Gist eingerichtet)
+        continue-on-error: true
+        env:
+          GIST_ID: ${{ secrets.GIST_ID }}
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+        run: |
+          if [ -n "$GIST_ID" ] && [ -n "$GIST_TOKEN" ]; then
+            python umfrage.py
+          else
+            echo "Kein GIST_ID/GIST_TOKEN - Abstimmung bleibt wie sie ist."
+          fi
       - name: Reel + Karussell bauen (kostenlos, ohne KI-Video)
         continue-on-error: true
         run: |
