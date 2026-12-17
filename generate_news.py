@@ -25,8 +25,37 @@ except Exception:
 
 # --- Stundencache: jede Stunde frisch, aber nicht mehrfach in derselben Stunde ---
 stunde = jetzt.strftime("%Y-%m-%dT%H")
+
+# Gratis-Spiele immer zuerst holen - sie aendern sich innerhalb der Stunde
+try:
+    gratis = steam_deals.hole_gratis_spiele()
+except Exception as ex:
+    print("Gratis-Spiele nicht ladbar:", ex)
+    gratis = alt.get("gratis", {})
+
+
+def aufhaenger_bauen():
+    aktuell = (gratis.get("steam") or []) + (gratis.get("epic") or []) + (gratis.get("gog") or [])
+    if not aktuell:
+        return ""
+    top = aktuell[0]
+    return f'Gratis: {top.get("titel", "")}' + (f' (statt {top["wert"]})' if top.get("wert") else "")
+
+
+# Stunden-Cache: Text nur einmal pro Stunde neu, Store-Daten aber jedes Mal
 if os.environ.get("KURIER_FORCE") != "1" and alt.get("meta", {}).get("stunde") == stunde:
-    print(f"Ausgabe fuer {stunde} existiert bereits - kein neuer Text, nur Stores bleiben aktuell.")
+    neu_meta = dict(alt["meta"])
+    neu_meta["stand"] = jetzt.strftime("%d.%m.%Y %H:%M")
+    neu_meta["aufhaenger"] = aufhaenger_bauen()
+    if alt.get("gratis") == gratis and alt.get("meta", {}).get("aufhaenger") == neu_meta["aufhaenger"]:
+        print(f"{stunde}: keine Aenderung - nichts zu tun.")
+        sys.exit(0)
+    alt["gratis"] = gratis
+    alt.setdefault("seite5", {})["gratis"] = gratis
+    alt["meta"] = neu_meta
+    with open("news.json", "w", encoding="utf-8") as f:
+        json.dump(alt, f, ensure_ascii=False, indent=2)
+    print(f"{stunde}: Store-Daten aktualisiert (Text bleibt).")
     sys.exit(0)
 
 # --- Bundesliga-Tabelle (bei Ausfall: letzter bekannter Stand) ---
@@ -39,12 +68,6 @@ except Exception as ex:
     print("Tabelle nicht ladbar:", ex)
     tabelle = alt.get("seite7", {}).get("tabelle", [])
 
-# --- Gratis-Spiele: taeglich frisch (Steam, Epic, GOG, Free-to-Play-Charts) ---
-try:
-    gratis = steam_deals.hole_gratis_spiele()
-except Exception as ex:
-    print("Gratis-Spiele nicht ladbar:", ex)
-    gratis = alt.get("gratis", {})
 
 # --- Nachrichtenquellen (einzeln abgesichert) ---
 quellen = {
@@ -162,11 +185,9 @@ daten["gratis"] = gratis
 daten.setdefault("seite5", {})["gratis"] = gratis
 daten["seite5"]["gratis_titel"] = "Gratis-Spiele: Was es heute umsonst gibt"
 # Titel und Reel bekommen die aktuellen Gratis-Spiele als Aufhaenger
-aktuell = (gratis.get("steam") or []) + (gratis.get("epic") or []) + (gratis.get("gog") or [])
-if aktuell:
-    top = aktuell[0]
-    daten["meta"]["aufhaenger"] = f'Gratis: {top.get("titel", "")}' + (
-        f' (statt {top["wert"]})' if top.get("wert") else "")
+aufhaenger = aufhaenger_bauen()
+if aufhaenger:
+    daten["meta"]["aufhaenger"] = aufhaenger
     if not alt.get("meta", {}).get("datum") == heute:
         daten["seite1"]["weitere_themen"] = (
             [daten["meta"]["aufhaenger"]] + (daten["seite1"].get("weitere_themen") or []))[:5]
