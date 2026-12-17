@@ -2,7 +2,9 @@
   "meta": {
     "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
     "kw": "KW 51",
-    "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt."
+    "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
+    "aufhaenger": "Gratis: World of Warships – Starterpaket: Ishizuchi (statt 21,78 €)",
+    "stand": "17.12.2026 19:19"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -96,7 +98,103 @@
     ],
     "updates_titel": "Dezember bringt Updates statt Spieleflut",
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
-    "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert."
+    "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
+    "gratis": {
+      "stand": "17.12.2026 19:19",
+      "steam": [
+        {
+          "titel": "World of Warships – Starterpaket: Ishizuchi",
+          "typ": "Zum Behalten",
+          "wert": "21,78 €",
+          "url": "https://store.steampowered.com/app/844890",
+          "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
+          "bis": "11.12. 01:00",
+          "bis_iso": "2026-12-11T00:00:00"
+        }
+      ],
+      "epic": [
+        {
+          "titel": "My Time at Sandrock",
+          "typ": "Geschenk im Spiel",
+          "wert": "",
+          "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
+          "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
+          "bis": "18.12. 17:00",
+          "bis_iso": "2026-12-18T16:00:00+00:00"
+        }
+      ],
+      "gog": [],
+      "naechste": [
+        {
+          "titel": "Mystery-Spiel",
+          "typ": "Zum Behalten",
+          "wert": "",
+          "url": "https://store.epicgames.com/p/[]?lang=de",
+          "bild": "",
+          "ab": "18.12. 17:00",
+          "ab_iso": "2026-12-18T16:00:00+00:00",
+          "store": "Epic Games Store"
+        }
+      ],
+      "f2p": [
+        {
+          "name": "Counter-Strike 2",
+          "spieler": "1.045.512",
+          "hoch": "1.178.163"
+        },
+        {
+          "name": "Dota 2",
+          "spieler": "731.503",
+          "hoch": "769.697"
+        },
+        {
+          "name": "Path of Exile 2",
+          "spieler": "506.974",
+          "hoch": "544.095"
+        },
+        {
+          "name": "ROB RUN",
+          "spieler": "352.479",
+          "hoch": "380.925"
+        },
+        {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "287.155",
+          "hoch": "824.845"
+        },
+        {
+          "name": "Bongo Cat",
+          "spieler": "197.909",
+          "hoch": "211.267"
+        },
+        {
+          "name": "Team Fortress 2",
+          "spieler": "115.265",
+          "hoch": "115.821"
+        },
+        {
+          "name": "AION 2",
+          "spieler": "93.004",
+          "hoch": "101.271"
+        },
+        {
+          "name": "War Thunder",
+          "spieler": "83.611",
+          "hoch": "97.588"
+        },
+        {
+          "name": "Apex Legends™",
+          "spieler": "71.746",
+          "hoch": "191.504"
+        }
+      ],
+      "quellen": [
+        "https://steamdb.com/de/tools/free-games/steam",
+        "https://steamdb.com/de/tools/free-games/epic",
+        "https://steamdb.com/de/tools/free-games/gog",
+        "store.steampowered.com/search (100 % Rabatt)"
+      ]
+    }
   },
   "seite6": {
     "ps_titel": "PlayStation 5: Astro Bot verstärkt den Spielekatalog",
@@ -294,7 +392,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "17.12.2026 18:55",
+    "stand": "17.12.2026 19:19",
     "steam": [
       {
         "titel": "World of Warships – Starterpaket: Ishizuchi",
@@ -302,17 +400,8 @@
         "wert": "21,78 €",
         "url": "https://store.steampowered.com/app/844890",
         "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
-        "bis": "",
-        "bis_iso": ""
-      },
-      {
-        "titel": "ARK: Survival Ascended",
-        "typ": "Gratis-Wochenende",
-        "wert": "44,99 €",
-        "url": "https://store.steampowered.com/app/2399830",
-        "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/157abe35b22e96ea4ecea8eb723fb923ea198715/capsule_616x353.jpg?t=1797457053",
-        "bis": "17.12. 19:00",
-        "bis_iso": "2026-12-17T18:00:00+00:00"
+        "bis": "11.12. 01:00",
+        "bis_iso": "2026-12-11T00:00:00"
       }
     ],
     "epic": [
@@ -342,52 +431,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.042.200",
+        "spieler": "1.045.512",
         "hoch": "1.178.163"
       },
       {
         "name": "Dota 2",
-        "spieler": "735.879",
+        "spieler": "731.503",
         "hoch": "769.697"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "502.018",
+        "spieler": "506.974",
         "hoch": "544.095"
       },
       {
         "name": "ROB RUN",
-        "spieler": "347.894",
+        "spieler": "352.479",
         "hoch": "380.925"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "303.185",
+        "spieler": "287.155",
         "hoch": "824.845"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "198.566",
+        "spieler": "197.909",
         "hoch": "211.267"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "115.082",
+        "spieler": "115.265",
         "hoch": "115.821"
       },
       {
         "name": "AION 2",
-        "spieler": "92.760",
+        "spieler": "93.004",
         "hoch": "101.271"
       },
       {
         "name": "War Thunder",
-        "spieler": "83.999",
+        "spieler": "83.611",
         "hoch": "97.588"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "74.600",
+        "spieler": "71.746",
         "hoch": "191.504"
       }
     ],
