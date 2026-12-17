@@ -44,12 +44,20 @@ generate_news.py  ──> news.json  ──> App (index.html)
   Steam-Store-Suche nach 100 % Rabatt). Fällt eine Quelle aus, bleibt der Rest der Ausgabe intakt.
 - Die Gratis-Spiele in `news.json` sind **echte Store-Daten**, nicht vom Modell erfunden.
 
-### Zeitplan
+### Zeitplan – jede Stunde
 
-`.github/workflows/update.yml` erzeugt die Ausgabe zweimal täglich:
-**05:00 UTC** (06:00/07:00 Uhr deutscher Zeit) und **17:00 UTC** (18:00/19:00 Uhr),
-damit neue Gratis-Aktionen des Tages mitkommen. Auch manuell startbar
-(*Actions → „Tagesausgabe generieren“ → Run workflow*).
+`.github/workflows/update.yml` läuft **jede volle Stunde** (`0 * * * *`, UTC):
+
+1. Gratis-Spiele aus Steam, Epic und GOG frisch holen
+2. Ausgabe erzeugen (der redaktionelle Text höchstens einmal pro Stunde, der Rest der Stunde
+   wird nur die Store-Liste aufgefrischt – `refresh_stores.py`)
+3. Reel + 5 Karussell-Bilder bauen (`make_video.py`)
+4. Release `reel-JJJJ-MM-TT` mit `JJJJ-MM-TT-HH.mp4` aktualisieren
+
+Ohne `GEMINI_API_KEY` läuft alles trotzdem: Text bleibt, Store-Daten und Video werden
+stündlich erneuert. Auch manuell startbar (*Actions → „Tagesausgabe generieren“ → Run workflow*).
+GitHub Actions ist im öffentlichen Repo kostenlos; rechnet man Pausen der Runner ein,
+entstehen realistisch 20–24 Videos pro Tag.
 
 ---
 
