@@ -192,6 +192,16 @@ if aufhaenger:
         daten["seite1"]["weitere_themen"] = (
             [daten["meta"]["aufhaenger"]] + (daten["seite1"].get("weitere_themen") or []))[:5]
 print("Gratis-Aufhaenger:", daten["meta"].get("aufhaenger", "-"))
+
+# --- Live-Abstimmung: Frage und Optionen fuer die App ---
+umfrage = {
+    "id": "woche-" + jetzt.strftime("%G-KW%V"),
+    "frage": (alt.get("umfrage") or {}).get("frage")
+             or "Was interessiert euch diese Woche am meisten?",
+    "optionen": ["Deutschland & Welt", "Ostfriesland", "PC Gaming & Hardware",
+                 "PlayStation 5", "Nintendo & Switch 2", "Bundesliga", "Satire & Kommentare"],
+}
+daten["umfrage"] = umfrage
 daten["seite5"]["gratis_text"] = (
     "Täglich frisch aus den Stores gelesen – Steam, Epic Games Store und GOG. "
     "Zeiten in deutscher Zeit; „Zum Behalten“ heißt: einmal hinzufügen und dauerhaft in der Bibliothek."
