@@ -23,6 +23,19 @@ if aktuell:
         f'Gratis: {top.get("titel", "")}' + (f' (statt {top["wert"]})' if top.get("wert") else ""))
 daten.setdefault("meta", {})["stand"] = gratis.get("stand", "")
 
+# Abstimmungsfrage fuer die App (Optionen bleiben, Frage aus der Vorlage)
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+jetzt = datetime.now(ZoneInfo("Europe/Berlin"))
+daten["umfrage"] = {
+    "id": "woche-" + jetzt.strftime("%G-KW%V"),
+    "frage": (daten.get("umfrage") or {}).get("frage")
+             or "Was interessiert euch diese Woche am meisten?",
+    "optionen": ["Deutschland & Welt", "Ostfriesland", "PC Gaming & Hardware",
+                 "PlayStation 5", "Nintendo & Switch 2", "Bundesliga", "Satire & Kommentare"],
+}
+
 with open("news.json", "w", encoding="utf-8") as f:
     json.dump(daten, f, ensure_ascii=False, indent=2)
 
