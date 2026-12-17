@@ -49,6 +49,53 @@
     .poll-hinweis { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
     .live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #4ade80; margin-right: 6px; animation: pulse 1.6s infinite; }
     @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .25 } }
+    /* ---- Ausbau: Werkzeugleiste, Karten-Aktionen, Lesezeichen, Verlauf ---- */
+    .toolbar { display: flex; gap: 6px; padding: 8px 16px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid #1e293b; background: var(--bg); position: sticky; top: calc(var(--hh, 61px) + var(--th, 44px)); z-index: 14; }
+    .toolbar::-webkit-scrollbar { display: none; }
+    .tbtn { background: var(--card); color: var(--muted); border: 1px solid #1e293b; border-radius: 8px; padding: 7px 11px; font-size: 12px; font-weight: 600; white-space: nowrap; cursor: pointer; min-height: 34px; }
+    .tbtn:hover { color: var(--text); border-color: #334155; }
+    .tbtn.on { color: var(--accent); border-color: var(--accent); }
+    .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .card-head .badge { flex: 1 1 auto; }
+    .mark { background: none; border: none; color: #475569; font-size: 18px; line-height: 1; cursor: pointer; padding: 2px 4px; min-height: 28px; }
+    .mark.on { color: #fbbf24; }
+    .stars { display: flex; gap: 2px; margin-top: 10px; align-items: center; }
+    .stars button { background: none; border: none; color: #475569; font-size: 20px; cursor: pointer; padding: 0 2px; line-height: 1; min-height: 32px; }
+    .stars button.on { color: #fbbf24; }
+    .stars .note { font-size: 11px; color: var(--muted); margin-left: 6px; }
+    .progress { position: sticky; top: 0; left: 0; height: 3px; background: var(--accent); width: 0; z-index: 30; transition: width .15s linear; }
+    .hero { background: linear-gradient(135deg, rgba(56,189,248,.16), rgba(56,189,248,.02)); }
+    .zitat { font-size: 17px; line-height: 1.55; color: #e2e8f0; font-style: italic; margin: 0 0 8px; }
+    .zitat-her { font-size: 12px; color: var(--muted); }
+    .kpi-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 4px; }
+    .kpi { background: rgba(255,255,255,.03); border: 1px solid #1e293b; border-radius: 10px; padding: 10px; }
+    .kpi b { display: block; font-size: 20px; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .kpi span { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .list-plain { list-style: none; padding: 0; margin: 0; }
+    .list-plain li { display: flex; gap: 10px; align-items: flex-start; padding: 9px 0; border-bottom: 1px solid #1e293b; font-size: 14px; }
+    .list-plain li:last-child { border-bottom: 0; }
+    .list-plain .go { margin-left: auto; background: #1e293b; color: var(--accent); border: none; border-radius: 6px; padding: 4px 9px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .leer { color: var(--muted); font-size: 13px; text-align: center; padding: 18px 8px; }
+    .search-box { display: flex; gap: 8px; margin-bottom: 12px; }
+    .search-box input { flex: 1 1 auto; background: #0f172a; color: var(--text); border: 1px solid #334155; border-radius: 8px; padding: 11px 12px; font-size: 14px; min-height: 42px; }
+    .search-box input::placeholder { color: #64748b; }
+    mark.treffer { background: rgba(251,191,36,.25); color: #fde68a; border-radius: 3px; padding: 0 2px; }
+    .stunden { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 8px; }
+    .stunden span { font-size: 10px; padding: 3px 6px; border-radius: 5px; background: #1e293b; color: #64748b; }
+    .stunden span.gut { background: rgba(74,222,128,.18); color: #86efac; }
+    body.gross { font-size: 17px; }
+    body.gross p, body.gross li { font-size: 17px; }
+    body.hell { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #64748b; }
+    body.hell p, body.hell li, body.hell h2, body.hell h3, body.hell .poll-q { color: #1e293b; }
+    body.hell .card { border-color: #e2e8f0; }
+    body.hell .tbtn, body.hell .tab-btn { background: #eef2f7; color: #475569; }
+    body.hell .tab-btn.active { background: #0284c7; color: #fff; }
+    body.hell header, body.hell .tabs, body.hell .toolbar { background: #f8fafc; }
+    body.hell .poll-opt, body.hell .vote-btn, body.hell .list-plain .go { background: #eef2f7; color: #1e293b; }
+    body.hell footer { color: #64748b; }
+    .toast-row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+    .toast-row .btn { width: auto; flex: 1 1 auto; margin-top: 0; padding: 10px 14px; font-size: 13px; }
+    .btn.ghost { background: #1e293b; color: var(--text); border: 1px solid #334155; }
     footer { text-align: center; padding: 20px 16px; font-size: 12px; color: var(--muted); border-top: 1px solid #1e293b; margin-top: 20px; }
       body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); -webkit-text-size-adjust: 100%; }
     header { padding-top: calc(16px + env(safe-area-inset-top)); }
@@ -93,6 +140,7 @@
 </head>
 <body>
 
+  <div id="progress" class="progress"></div>
   <div id="offline-banner" class="offline-bar">Offline-Modus · Gespeicherte Ausgabe wird angezeigt</div>
 
   <header>
@@ -114,6 +162,15 @@
     <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(8, this)">8. Bundesliga</button>
     <button role="tab" aria-selected="false" class="tab-btn" onclick="openPage(9, this)">9. Satire &amp; Studio</button>
   </nav>
+
+  <div class="toolbar" role="toolbar" aria-label="Werkzeuge">
+    <button class="tbtn" id="btn-suche" onclick="openPage(10)">🔍 Suche</button>
+    <button class="tbtn" id="btn-merk" onclick="openPage(11)">★ Gemerkt <span id="merk-count">0</span></button>
+    <button class="tbtn" id="btn-verlauf" onclick="openPage(12)">🕘 Verlauf</button>
+    <button class="tbtn" id="btn-hell" onclick="tglHell()">☀️ Hell</button>
+    <button class="tbtn" id="btn-gross" onclick="tglGross()">A+</button>
+    <button class="tbtn" onclick="teilen()">↗ Teilen</button>
+  </div>
 
   <main id="app-content"></main>
 
@@ -245,6 +302,9 @@
       try { localStorage.setItem('kurier_tab', num); } catch (_) {}
       history.replaceState(null, '', '#s' + num);
       window.scrollTo(0, 0);
+      if (num <= 12) verlaufNotieren(num);
+      const feld = document.getElementById('such-feld');
+      if (num === 10 && feld) { feld.value = ''; suchen(''); setTimeout(() => feld.focus(), 150); }
     }
 
     function toast(msg) {
@@ -263,7 +323,7 @@
       let votes = [], tab = parseInt(location.hash.slice(2)) || 0;
       try { votes = JSON.parse(localStorage.getItem('kurier_votes')) || []; if (!tab) tab = parseInt(localStorage.getItem('kurier_tab')) || 1; } catch (_) {}
       document.querySelectorAll('.vote-btn').forEach(b => { if (votes.includes(b.dataset.v)) { b.classList.add('selected'); b.setAttribute('aria-pressed', 'true'); } });
-      openPage(tab >= 1 && tab <= 9 ? tab : 1);
+      openPage(tab >= 1 && tab <= 12 ? tab : 1);
     }
 
     const setHH = () => document.documentElement.style.setProperty('--hh', document.querySelector('header').offsetHeight + 'px');
@@ -303,10 +363,22 @@
     function renderGratis(g) {
       if (!g || typeof g !== 'object') g = {};
       const eingefroren = !g.stand;
+      const alle = [].concat(g.steam || [], g.epic || [], g.gog || []);
+      const behalten = alle.filter(x => (x.typ || '').toLowerCase().includes('behalten')).length;
+      const wertSumme = alle.reduce((a, x) => {
+        const m = String(x.wert || '').replace(/\./g, '').replace(',', '.').match(/([0-9.]+)/);
+        return a + (m ? parseFloat(m[1]) : 0);
+      }, 0);
       let html = `<div class="card">
-        <span class="badge">GRATIS-SPIELE · TÄGLICH AKTUELL</span>
+        <span class="badge">GRATIS-SPIELE · STÜNDLICH AKTUELL</span>
         <h2>Was es heute umsonst gibt</h2>
-        <p>Direkt aus den Stores gelesen${g.stand ? ' – Stand ' + e(g.stand) + ' Uhr' : ''}. Alle Zeiten in deutscher Zeit.</p>`;
+        <p>Direkt aus den Stores gelesen${g.stand ? ' – Stand ' + e(g.stand) + ' Uhr' : ''}. Alle Zeiten in deutscher Zeit.</p>
+        ${alle.length ? `<div class="kpi-row">
+          <div class="kpi"><b>${alle.length}</b><span>Aktionen</span></div>
+          <div class="kpi"><b>${wertSumme ? wertSumme.toFixed(2).replace('.', ',') + ' €' : '–'}</b><span>Gesamtwert</span></div>
+          <div class="kpi"><b>${behalten}</b><span>zum Behalten</span></div>
+          <div class="kpi"><b>${(g.f2p || []).length}</b><span>Dauerhaft gratis</span></div>
+        </div>` : ''}`;
       let leer = true;
       STORES.forEach(([key, name]) => {
         const list = Array.isArray(g[key]) ? g[key] : [];
@@ -317,7 +389,8 @@
       if (leer) html += `<p style="color:var(--muted)">Gerade läuft in keinem der drei Stores eine Aktion. Die Liste aktualisiert sich mit der nächsten Ausgabe.</p>`;
       html += `</div>`;
 
-      const next = Array.isArray(g.naechste) ? g.naechste : [];
+      const next = (Array.isArray(g.naechste) ? g.naechste : [])
+        .filter(n => n && n.url && !n.url.includes('[]'));
       if (next.length) {
         html += `<div class="card"><span class="badge">ALS NÄCHSTES</span>` +
           next.map(s => freeItem(s)).join('') + `</div>`;
@@ -432,6 +505,14 @@
 
     async function pollStimme(opt) {
       const cfg = window.__pollCfg; if (!cfg) return;
+      // nochmal antippen = Stimme zuruecknehmen (nur auf diesem Geraet)
+      const meine = pollGelesen(cfg.id);
+      if (meine[opt]) {
+        delete meine[opt];
+        try { localStorage.setItem(POLL_KEY + cfg.id, JSON.stringify(meine)); } catch (_) {}
+        pollZeichnen(); toast('Stimme zurückgenommen'); return;
+      }
+      if (Object.keys(meine).length) { toast('Pro Ausgabe zählt eine Stimme – erst zurücknehmen, dann neu wählen'); return; }
       pollMerken(cfg.id, opt);
       pollZeichnen();
       if (!POLL.gist) { toast('Stimme gezaehlt (Demo auf diesem Gerät)'); return; }
@@ -470,19 +551,293 @@
       pollTimer = setInterval(() => { if (!document.hidden) pollLaden(); }, POLL.intervall);
     }
 
+    // ================= Ausbau: Einstellungen, Merkliste, Verlauf, Suche, Teilen =================
+    const SET_KEY = 'kurier_settings', MERK_KEY = 'kurier_merkliste', VERL_KEY = 'kurier_verlauf';
+    let SETTINGS = { hell: false, gross: false };
+    let AKTUELL = null;
+
+    function ls(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch (_) { return fallback; } }
+    function lsSet(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (_) {} }
+
+    function settingsAnwenden() {
+      SETTINGS = Object.assign({ hell: false, gross: false }, ls(SET_KEY, {}));
+      document.body.classList.toggle('hell', !!SETTINGS.hell);
+      document.body.classList.toggle('gross', !!SETTINGS.gross);
+      const h = document.getElementById('btn-hell'), g = document.getElementById('btn-gross');
+      if (h) { h.classList.toggle('on', !!SETTINGS.hell); h.textContent = SETTINGS.hell ? '🌙 Dunkel' : '☀️ Hell'; }
+      if (g) g.classList.toggle('on', !!SETTINGS.gross);
+    }
+    function tglHell() { SETTINGS.hell = !SETTINGS.hell; lsSet(SET_KEY, SETTINGS); settingsAnwenden(); toast(SETTINGS.hell ? 'Helles Design' : 'Dunkles Design'); }
+    function tglGross() { SETTINGS.gross = !SETTINGS.gross; lsSet(SET_KEY, SETTINGS); settingsAnwenden(); toast(SETTINGS.gross ? 'Große Schrift' : 'Normale Schrift'); }
+
+    // ---- Merkliste: jede Karte mit eigenem Schlüssel ----
+    function merkId(karte) { return (karte.querySelector('h2, h3') || {}).textContent?.trim().slice(0, 120) || 'Karte'; }
+    function merkListe() { return ls(MERK_KEY, []); }
+    function istGemerkt(id) { return merkListe().some(x => x.id === id); }
+    function merkToggle(btn) {
+      const karte = btn.closest('.card'); if (!karte) return;
+      const titel = merkId(karte);
+      const seite = current;
+      let liste = merkListe();
+      const drin = liste.find(x => x.id === titel);
+      if (drin) { liste = liste.filter(x => x.id !== titel); toast('Aus der Merkliste entfernt'); }
+      else {
+        liste.unshift({ id: titel, seite, zeit: new Date().toISOString() });
+        toast('Gemerkt – unter ★ Gemerkt zu finden');
+      }
+      lsSet(MERK_KEY, liste.slice(0, 200));
+      btn.classList.toggle('on', !drin);
+      btn.textContent = drin ? '☆' : '★';
+      btn.setAttribute('aria-pressed', String(!drin));
+      merkZaehler();
+      // Merkliste sofort neu zeichnen, damit Anzeige und Zaehler nicht auseinanderlaufen
+      const listeSeite = document.getElementById('p11');
+      if (listeSeite) listeSeite.outerHTML = renderMerkliste();
+    }
+    function merkZaehler() {
+      const n = merkListe().length;
+      const el = document.getElementById('merk-count');
+      if (el) el.textContent = n ? n : '';
+    }
+    function merkenMarkieren() {
+      document.querySelectorAll('.card').forEach(karte => {
+        if (karte.querySelector('.mark')) return;
+        const kopf = karte.querySelector('.badge');
+        if (!kopf) return;
+        const id = merkId(karte);
+        const b = document.createElement('button');
+        b.className = 'mark' + (istGemerkt(id) ? ' on' : '');
+        b.type = 'button';
+        b.title = 'Merken';
+        b.setAttribute('aria-label', 'Karte merken');
+        b.setAttribute('aria-pressed', String(istGemerkt(id)));
+        b.textContent = istGemerkt(id) ? '★' : '☆';
+        b.onclick = () => merkToggle(b);
+        (kopf.closest('.card-head') || karte).prepend(b);
+        if (!kopf.closest('.card-head')) {
+          const wrap = document.createElement('div');
+          wrap.className = 'card-head';
+          karte.insertBefore(wrap, karte.firstChild);
+          wrap.appendChild(b);
+          wrap.appendChild(kopf);
+        }
+      });
+      merkZaehler();
+    }
+
+    // ---- Verlauf der gelesenen Seiten ----
+    function verlaufNotieren(num) {
+      const namen = ['Titel', 'Welt', 'Ostfriesland', 'Technik', 'PC Gaming', 'Gratis-Spiele',
+                     'Konsolen', 'Bundesliga', 'Satire', 'Suche', 'Gemerkt', 'Verlauf'];
+      if (num > 12) return;
+      let v = ls(VERL_KEY, []);
+      v = v.filter(x => x.n !== num);
+      v.unshift({ n: num, name: namen[num - 1] || ('Seite ' + num), zeit: new Date().toISOString() });
+      lsSet(VERL_KEY, v.slice(0, 40));
+    }
+
+    // ---- Teilen ----
+    async function teilen() {
+      const text = AKTUELL && AKTUELL.seite1 ? AKTUELL.seite1.schlagzeile : 'LOCO BOtime KURIER';
+      const url = location.href.split('#')[0];
+      const ganz = text + ' – ' + url;
+      if (navigator.share) {
+        try { await navigator.share({ title: 'LOCO BOtime KURIER', text, url }); return; } catch (_) {}
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try { await navigator.clipboard.writeText(ganz); toast('Link kopiert'); return; } catch (_) {}
+      }
+      try {
+        const f = document.createElement('textarea');
+        f.value = ganz; f.style.position = 'fixed'; f.style.opacity = '0';
+        document.body.appendChild(f); f.select();
+        const ok = document.execCommand && document.execCommand('copy');
+        f.remove();
+        if (ok) { toast('Link kopiert'); return; }
+      } catch (_) {}
+      // letzter Weg: Feld zum Markieren anbieten
+      const feld = document.createElement('textarea');
+      feld.value = ganz;
+      feld.style.cssText = 'position:fixed;left:8px;right:8px;bottom:70px;z-index:60;padding:10px;border-radius:10px;border:2px solid #38bdf8;background:#0f172a;color:#fff;font-size:13px;height:64px;';
+      document.body.appendChild(feld);
+      feld.select();
+      toast('Text markiert – mit Strg+C kopieren');
+      setTimeout(() => feld.remove(), 6000);
+    }
+
+    // ---- Suche ueber die ganze Ausgabe ----
+    function textVon(d) {
+      const teile = [];
+      const lauf = (v, pfad) => {
+        if (v == null) return;
+        if (typeof v === 'string' || typeof v === 'number') { teile.push({ pfad, text: String(v) }); return; }
+        if (Array.isArray(v)) { v.forEach((x, i) => lauf(x, pfad + '.' + i)); return; }
+        if (typeof v === 'object') { Object.keys(v).forEach(k => lauf(v[k], pfad ? pfad + '.' + k : k)); }
+      };
+      lauf(d, '');
+      return teile;
+    }
+    const SEITE_VON_PFAD = pfad => {
+      const p = pfad.split('.')[0];
+      const map = { seite1: 1, seite2: 2, seite3: 3, seite4: 4, seite5: 5, gratis: 6, seite6: 7, seite7: 8, seite8: 9, anzeigen: 2, meta: 1, umfrage: 9 };
+      return map[p] || 1;
+    };
+    const SEITE_NAME = ['Titel', 'Welt', 'Ostfriesland', 'Technik', 'PC Gaming', 'Gratis-Spiele', 'Konsolen', 'Bundesliga', 'Satire'];
+
+    function suchen(q) {
+      const box = document.getElementById('such-treffer'); if (!box) return;
+      q = (q || '').trim();
+      if (q.length < 2) { box.innerHTML = '<p class="leer">Mindestens zwei Zeichen eingeben – gesucht wird in der ganzen Ausgabe.</p>'; return; }
+      const nadel = q.toLowerCase();
+      const treffer = textVon(AKTUELL || START_AUSGABE).filter(t => t.text.toLowerCase().includes(nadel)).slice(0, 40);
+      if (!treffer.length) { box.innerHTML = '<p class="leer">Nichts gefunden. Andere Schreibweise probieren?</p>'; return; }
+      const muster = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const markiere = txt => e(txt).replace(muster, '<mark class="treffer">$1</mark>');
+      box.innerHTML = '<ul class="list-plain">' + treffer.map(t => {
+        const seite = SEITE_VON_PFAD(t.pfad);
+        const kurz = t.text.length > 170 ? t.text.slice(0, 170) + ' …' : t.text;
+        return `<li><span>${markiere(kurz)}<br><small style="color:var(--muted)">${e(SEITE_NAME[seite - 1] || 'Ausgabe')}</small></span>
+          <button class="go" onclick="openPage(${seite})">Öffnen</button></li>`;
+      }).join('') + '</ul>';
+    }
+
+    // ---- Karten fuer Suche / Merkliste / Verlauf / Statistik ----
+    function renderSuche() {
+      return `<section id="p10" class="page">
+        <div class="card">
+          <span class="badge">SUCHE IN DER GANZEN AUSGABE</span>
+          <div class="search-box">
+            <input id="such-feld" type="search" placeholder="z. B. Ostfriesland, Steam, Dortmund …" oninput="suchen(this.value)" autocomplete="off">
+          </div>
+          <div id="such-treffer"><p class="leer">Mindestens zwei Zeichen eingeben.</p></div>
+        </div>
+      </section>`;
+    }
+
+    function renderMerkliste() {
+      const liste = merkListe();
+      const inhalt = liste.length
+        ? `<ul class="list-plain">` + liste.map(x => `<li><span>${e(x.id)}<br><small style="color:var(--muted)">${e(SEITE_NAME[(x.seite || 1) - 1] || 'Ausgabe')}</small></span>
+            <button class="go" onclick="openPage(${x.seite || 1})">Öffnen</button></li>`).join('') + `</ul>`
+        : `<p class="leer">Noch nichts gemerkt. Tippe auf ☆ an einer Karte.</p>`;
+      return `<section id="p11" class="page">
+        <div class="card"><span class="badge">GEMERKTE KARTEN</span>
+          <p>${liste.length} ${liste.length === 1 ? 'Karte' : 'Karten'} gespeichert – bleibt auf diesem Gerät, auch offline.</p>
+          ${inhalt}
+          ${liste.length ? `<button class="btn ghost" onclick="merkLeeren()">Merkliste leeren</button>` : ''}
+        </div>
+      </section>`;
+    }
+    function merkLeeren() {
+      if (!confirm('Alle gemerkten Karten entfernen?')) return;
+      lsSet(MERK_KEY, []); render(AKTUELL || START_AUSGABE); toast('Merkliste geleert');
+    }
+
+    function renderVerlauf() {
+      const v = ls(VERL_KEY, []);
+      if (!(window.__stunden || []).length) {
+        const st = (AKTUELL && AKTUELL.meta && AKTUELL.meta.stand) || 'diese Ausgabe';
+        window.__stunden = [{ label: st, gut: true }];
+      }
+      const zeilen = v.length
+        ? `<ul class="list-plain">` + v.map(x => `<li><span>${e(x.name)}<br><small style="color:var(--muted)">${new Date(x.zeit).toLocaleString('de-DE', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</small></span>
+            <button class="go" onclick="openPage(${x.n})">Öffnen</button></li>`).join('') + `</ul>`
+        : `<p class="leer">Noch keine Seiten gelesen.</p>`;
+      const quelle = AKTUELL || START_AUSGABE;
+      const g = quelle.gratis || {};
+      const anzahl = (g.steam || []).length + (g.epic || []).length + (g.gog || []).length;
+      const s = (AKTUELL && AKTUELL.seite1) || {};
+      const lesezeit = Math.max(1, Math.round(textVon(AKTUELL || START_AUSGABE).reduce((a, t) => a + t.text.length, 0) / 900));
+      return `<section id="p12" class="page">
+        <div class="card hero">
+          <span class="badge">AUSGABE IN ZAHLEN</span>
+          <h2>${e((AKTUELL && AKTUELL.meta && AKTUELL.meta.datum) || 'Aktuelle Ausgabe')}</h2>
+          <div class="kpi-row">
+            <div class="kpi"><b>${anzahl}</b><span>Gratis-Aktionen</span></div>
+            <div class="kpi"><b>${lesezeit} Min</b><span>Lesezeit</span></div>
+            <div class="kpi"><b>${textVon(AKTUELL || START_AUSGABE).length}</b><span>Textstellen</span></div>
+            <div class="kpi"><b>${merkListe().length}</b><span>gemerkt</span></div>
+          </div>
+        </div>
+        <div class="card"><span class="badge">ZULETZT GELESEN</span>${zeilen}</div>
+        <div class="card"><span class="badge">STUNDENLAUF</span>
+          <p>Die Ausgabe erneuert sich jede volle Stunde. Die letzten Stände:</p>
+          <div class="stunden">${(window.__stunden || []).map(h => `<span class="${h.gut ? 'gut' : ''}">${e(h.label)}</span>`).join('') || '<span>–</span>'}</div>
+          <div class="toast-row">
+            <button class="btn" onclick="loadNews(true)">Jetzt aktualisieren</button>
+          </div>
+        </div>
+      </section>`;
+    }
+
+    // ---- Zitat des Tages, Quiz, Glossar ----
+    function zitatKarte(d) {
+      const z = (d && d.zitat) || {};
+      if (!z.text) return '';
+      return `<div class="card">
+        <span class="badge">ZITAT DES TAGES</span>
+        <p class="zitat">„${e(z.text)}“</p>
+        <p class="zitat-her">${e(z.her || '')}</p>
+      </div>`;
+    }
+
+    const QUIZ_KEY = 'kurier_quiz_';
+    function renderQuiz(d) {
+      const q = (d && d.quiz) || {};
+      if (!q.frage || !Array.isArray(q.antworten) || !q.antworten.length) return '';
+      const key = QUIZ_KEY + (q.id || 'heute');
+      const gewaehlt = ls(key, null);
+      const opt = q.antworten.map((a, i) => {
+        const richtig = i === q.richtig;
+        const zeige = gewaehlt !== null;
+        const cls = zeige && richtig ? 'poll-opt voted' : (zeige && gewaehlt === i ? 'poll-opt' : 'poll-opt');
+        return `<button class="${cls}" ${zeige ? 'disabled' : ''} onclick="quizAntworten(${i})">
+          <span class="lbl">${e(a)}</span>${zeige && richtig ? '<span class="pct">richtig</span>' : (zeige && gewaehlt === i ? '<span class="pct" style="color:#f87171">daneben</span>' : '')}
+        </button>`;
+      }).join('');
+      const aufloesung = gewaehlt !== null && q.erklaerung ? `<div class="box">${e(q.erklaerung)}</div>` : '';
+      return `<div class="card">
+        <span class="badge">QUIZ DES TAGES</span>
+        <p class="poll-q">${e(q.frage)}</p>
+        ${opt}
+        ${aufloesung}
+      </div>`;
+    }
+    function quizAntworten(i) {
+      const q = (AKTUELL && AKTUELL.quiz) || {};
+      lsSet(QUIZ_KEY + (q.id || 'heute'), i);
+      render(AKTUELL || START_AUSGABE);
+      toast(i === q.richtig ? 'Richtig!' : 'Knapp daneben – die Auflösung steht dabei');
+    }
+
+    function renderGlossar(d) {
+      const g = (d && d.glossar) || [];
+      if (!g.length) return '';
+      return `<div class="card">
+        <span class="badge">GLOSSAR · KURZ ERKLÄRT</span>
+        <h3 style="margin-top:0">Begriffe aus dieser Ausgabe</h3>
+        <ul class="list-plain">${g.map(x => `<li><span><strong style="color:#fff">${e(x.begriff)}</strong><br>${e(x.erklaerung)}</span></li>`).join('')}</ul>
+      </div>`;
+    }
+
     function renderRaw(d) {
       document.getElementById('meta-datum').innerText = d.meta.datum +
         (d.meta.stand ? ' · Stand ' + d.meta.stand + ' Uhr' : '');
       document.getElementById('meta-kw').innerText = d.meta.kw;
       document.getElementById('app-content').innerHTML = `
         <section id="p1" class="page active">
-          <div class="card">
+          <div class="card hero">
             <span class="badge">SEITE 1 · TITELSEITE</span>
             <h2>${e(d.seite1.schlagzeile)}</h2>
             <h3>${e(d.seite1.untertitel)}</h3>
             <p>${e(d.seite1.text)}</p>
             <div class="box"><strong>Was bedeutet das für Deutschland?</strong><br>${e(d.seite1.deutschland_bezug)}</div>
+            <div class="kpi-row">
+              <div class="kpi"><b>${(d.gratis?.steam || []).length + (d.gratis?.epic || []).length + (d.gratis?.gog || []).length}</b><span>Gratis-Spiele</span></div>
+              <div class="kpi"><b>${e(d.meta.stand || 'heute')}</b><span>Stand</span></div>
+            </div>
           </div>
+          ${zitatKarte(d)}
           <div class="card">
             <span class="badge">WEITERE THEMEN DIESER AUSGABE</span>
             <ul>${d.seite1.weitere_themen.map(t => `<li>${e(t)}</li>`).join('')}</ul>
@@ -573,6 +928,8 @@
             <div class="box"><strong>Die Moral:</strong> ${e(d.seite8.satire_moral)}</div>
           </div>
           ${pollCard(d)}
+          ${renderQuiz(d)}
+          ${renderGlossar(d)}
           <div class="card">
             <span class="badge">REEL-SKRIPT (CA. 30 SEKUNDEN)</span>
             <p id="skript" style="font-style:italic;">${e(d.seite8.reel_skript)}</p>
@@ -583,20 +940,44 @@
             <ul>${d.seite8.karussell.map(k => `<li>${e(k)}</li>`).join('')}</ul>
           </div>
         </section>
+        ${renderSuche()}
+        ${renderMerkliste()}
+        ${renderVerlauf()}
       `;
     }
 
     function render(d) {
-      try { renderRaw(d); } catch (_) { renderRaw(START_AUSGABE); }
+      AKTUELL = d;
+      try { renderRaw(d); } catch (ex) { renderRaw(START_AUSGABE); }
       restoreState();
       pollStart();
+      merkenMarkieren();
+      settingsAnwenden();
+      stundenMerken(d);
+    }
+
+    // Stundenlauf sichtbar machen: welcher Stand wurde wann gesehen
+    function stundenMerken(d) {
+      const st = (d && d.meta && d.meta.stand) || '';
+      let liste = ls('kurier_stunden', []);
+      if (st && !liste.some(x => x.label === st)) {
+        liste.unshift({ label: st, gut: true, zeit: Date.now() });
+        lsSet('kurier_stunden', liste.slice(0, 12));
+      }
+      if (!liste.length) {
+        // erster Start: aktuellen Stand eintragen, damit der Block nicht leer wirkt
+        liste = [{ label: st || 'Aktuelle Ausgabe', gut: true, zeit: Date.now() }];
+        lsSet('kurier_stunden', liste);
+      }
+      window.__stunden = liste;
     }
 
     // Wird beim APK-Build automatisch auf die Online-Adresse der news.json gesetzt
     const NEWS_URL = 'news.json';
     let lastLoad = 0, lastRaw = '';
 
-    function loadNews() {
+    function loadNews(force) {
+      if (force === true) lastRaw = '';
       const ctl = new AbortController();
       const timer = setTimeout(() => ctl.abort(), 8000);
       fetch(NEWS_URL + '?v=' + Date.now(), { signal: ctl.signal, cache: 'no-store' })
@@ -610,6 +991,7 @@
           lastRaw = raw;
           try { localStorage.setItem('kurier_offline', raw); } catch (_) {}
           render(data);
+          if (force === true) toast('Ausgabe aktualisiert');
         })
         .catch(() => {
           if (lastRaw) { document.getElementById('offline-banner').style.display = 'block'; return; }
@@ -620,6 +1002,14 @@
         })
         .finally(() => clearTimeout(timer));
     }
+
+    // Lesefortschritt
+    addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const p = h.scrollHeight - h.clientHeight;
+      const el = document.getElementById('progress');
+      if (el) el.style.width = (p > 0 ? Math.min(100, (h.scrollTop / p) * 100) : 0) + '%';
+    }, { passive: true });
 
     loadNews();
     // Immer aktuell: beim Zurückkehren in die App (nach >15 Min) und bei Netz-Rückkehr neu laden
