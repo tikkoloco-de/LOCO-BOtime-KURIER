@@ -72,9 +72,49 @@ except Exception as ex:
 # --- Nachrichtenquellen (einzeln abgesichert) ---
 quellen = {
     "Welt": ["https://www.deutschlandfunk.de/nachrichten-100.rss", "https://www.tagesschau.de/xml/rss2/"],
-    "Ostfriesland": ["https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/index-rss.xml"],
+    "Ostfriesland": [
+        "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/index-rss.xml",
+        # Norden und Norddeich: Lokales aus der Region
+        "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/norden/index-rss.xml",
+        "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/aurich/index-rss.xml",
+    ],
+    "Norden & Norddeich": [
+        # Faehre, Hafen, Tourismuszahlen - direkt von der Quelle
+        "https://www.norderney.de/rss.xml",
+        "https://www.ostfriesland.travel/rss.xml",
+    ],
     "Gaming": ["https://www.pcgamer.com/rss/", "https://blog.playstation.com/feed/"],
 }
+def _bild(eintrag):
+    """Erstes Bild aus dem Feed-Eintrag (media, enclosure oder img im HTML)."""
+    for feld in ("media_content", "media_thumbnail", "links"):
+        for m in eintrag.get(feld, []) or []:
+            u = m.get("url") or m.get("href") or ""
+            if u and re.search(r"\.(jpe?g|png|webp)(\?|$)", u, re.I):
+                return u
+    html = ""
+    if eintrag.get("content"):
+        html = eintrag["content"][0].get("value", "")
+    html += eintrag.get("summary", "") or ""
+    m = re.search(r'<img[^>]+src="([^"]+)"', html)
+    return m.group(1) if m else ""
+
+
+def _auszug(eintrag, laenge=900):
+    """Moeglichst viel echter Text aus dem Eintrag - Grundlage fuer ausfuehrliche Meldungen."""
+    teile = []
+    if eintrag.get("content"):
+        teile.append(eintrag["content"][0].get("value", ""))
+    teile.append(eintrag.get("summary", "") or "")
+    teile.append(eintrag.get("description", "") or "")
+    text = " ".join(teile)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = (text.replace("&amp;", "&").replace("&nbsp;", " ").replace("&quot;", '"')
+                .replace("&#39;", "'").replace("&lt;", "<").replace("&gt;", ">"))
+    return " ".join(text.split())[:laenge]
+
+
+bilder = {}          # titel -> bild-url, damit die App echte Bilder zeigen kann
 gesammelt = []
 for kat, urls in quellen.items():
     gesammelt.append(f"\n--- {kat} ---")
@@ -82,9 +122,12 @@ for kat, urls in quellen.items():
         try:
             r = requests.get(u, timeout=15, headers=HEADERS)
             r.raise_for_status()
-            for e in feedparser.parse(r.content).entries[:5]:
-                text = re.sub(r"<[^>]+>", " ", e.get("summary", ""))
-                gesammelt.append(f"- {e.title}: {' '.join(text.split())[:250]}")
+            for e in feedparser.parse(r.content).entries[:6]:
+                auszug = _auszug(e)
+                bild = _bild(e)
+                if bild and e.title:
+                    bilder[e.title.strip()[:120]] = bild
+                gesammelt.append(f"- {e.title}: {auszug}" + (f" [BILD: {bild}]" if bild else ""))
         except Exception as ex:
             print("Feed fehlgeschlagen:", u, ex)
 
@@ -132,7 +175,17 @@ REGELN:
 - Das Zitat muss echt und belegt sein; wenn keins vorliegt, lass "text" leer statt zu erfinden.
 - Das Quiz stellt eine Frage, die sich aus dieser Ausgabe beantworten laesst (richtig = Index 0-3).
 - Das Glossar erklaert 3 bis 5 Fachbegriffe, die in der Ausgabe vorkommen.
-- Halte exakt die JSON-Struktur ein, Listen sind wie angegeben lang (seite2: 4 Meldungen, seite3: 3-4 Meldungen).
+- AUSFUEHRLICHKEIT: seite2 hat 4 Meldungen mit je 3-5 Absaetzen (mind. 900 Zeichen). seite3 hat 4-5 Meldungen
+  mit je 2-3 Absaetzen (mind. 600 Zeichen). Jede Meldung nennt in "quelle" den Namen der Quelle (z. B. "Tagesschau",
+  "NDR Oldenburg/Ostfriesland") und in "link" die Adresse des Artikels, sofern sie in den Quellen steht.
+- Bilder: Setze in "bild" die Bild-Adresse aus den Quellen, die in der eckigen Klammer hinter der Meldung steht
+  (Format [BILD: https://...]). Nur echte Adressen aus den Quellen, nie erfundene. Gibt es kein Bild, lass "bild" leer.
+- Erfinde keine Details: Was nicht in den Quellen steht, gehoert nicht in den Text. Einordnung ("einordnung", "tipp",
+  "kommentar") ist erlaubt und erkenntlich als Einschaetzung formuliert.
+- Halte exakt die JSON-Struktur ein, Listen sind wie angegeben lang (seite2: 4 Meldungen, seite3: 4-5 Meldungen).
+- Seite 3 (Ostfriesland): mindestens zwei Meldungen mit Bezug zu NORDEN und NORDDEICH, wenn die Quellen dazu etwas hergeben
+  (Faehre nach Norderney/Juist, Hafen, Strand, Tourismuszahlen, Sperrungen, Bauarbeiten, Veranstaltungen). Als "ort" dann
+  "Norden" bzw. "Norddeich" schreiben. Gibt es nichts Belastbares, schreibe das offen statt zu erfinden.
 
 GRATIS-SPIELE:
 {gratis_text}
@@ -149,8 +202,8 @@ JSON-STRUKTUR:
     "schlagzeile": "...", "untertitel": "...", "text": "...", "deutschland_bezug": "...",
     "weitere_themen": ["...", "...", "...", "...", "..."], "titelgedanke": "..."
   }},
-  "seite2": [{{"titel": "...", "text": "...", "einordnung": "..."}}],
-  "seite3": [{{"ort": "Ostfriesland", "titel": "...", "text": "...", "tipp": "..."}}],
+  "seite2": [{{"titel": "...", "text": "... (3-5 Absaetze, \\n\\n zwischen den Absaetzen)", "einordnung": "...", "quelle": "Tagesschau", "link": "https://...", "bild": "https://..."}}],
+  "seite3": [{{"ort": "Norden", "titel": "...", "text": "... (2-3 Absaetze)", "tipp": "...", "quelle": "NDR", "link": "https://...", "bild": "https://..."}}],
   "seite4": {{"ki_titel": "...", "ki_text": "...", "ki_tipps": ["...", "..."], "pc_check": ["...", "..."]}},
   "seite5": {{"sale_titel": "...", "sale_text": "...", "sale_regeln": ["...", "..."], "updates_titel": "...", "updates_text": "...", "fazit": "..."}},
   "seite6": {{"ps_titel": "...", "ps_text": "...", "nintendo_titel": "...", "nintendo_text": "...", "nintendo_wunschliste": ["...", "..."]}},
@@ -208,6 +261,28 @@ umfrage = {
                  "PlayStation 5", "Nintendo & Switch 2", "Bundesliga", "Satire & Kommentare"],
 }
 daten["umfrage"] = umfrage
+
+# Echte Bilder aus den Feeds mitgeben (Titel -> Adresse), damit die App sie zeigen kann
+daten["bilder"] = {k: v for k, v in bilder.items() if v}
+
+# Fehlt bei einer Meldung das Bild, das passende aus den Feeds nachtragen (Titel-Abgleich)
+def bild_fuer(titel):
+    t = " ".join(str(titel or "").lower().split())
+    if not t:
+        return ""
+    for k, v in daten["bilder"].items():
+        kk = " ".join(k.lower().split())
+        if kk and (kk in t or t in kk):
+            return v
+    return ""
+
+for abschnitt in ("seite2", "seite3"):
+    for a in daten.get(abschnitt) or []:
+        if isinstance(a, dict) and not a.get("bild"):
+            a["bild"] = bild_fuer(a.get("titel"))
+if isinstance(daten.get("seite1"), dict) and not daten["seite1"].get("bild"):
+    daten["seite1"]["bild"] = bild_fuer(daten["seite1"].get("schlagzeile"))
+print("Bilder aus den Quellen:", len(daten["bilder"]))
 
 # --- Zitat des Tages, Quiz und Glossar (KI, mit Rueckfall auf Vorhandenes) ---
 for feld, vorgabe in (
