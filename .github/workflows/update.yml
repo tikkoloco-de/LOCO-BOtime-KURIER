@@ -29,10 +29,20 @@ jobs:
       - name: Ausgabe erzeugen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KURIER_FORCE: '1'   # Text darf pro Stunde neu entstehen, nicht nur einmal taeglich
         run: |
+          [ -f news.json ] || cp news-vorlage.json news.json
           if [ -z "$GEMINI_API_KEY" ]; then
-            echo "Kein GEMINI_API_KEY gesetzt – Text bleibt stehen, Reel wird trotzdem gebaut."
-            [ -f news.json ] || cp news-vorlage.json news.json
+            echo "Kein GEMINI_API_KEY gesetzt – Store-Daten trotzdem aktualisieren."
+            python -c "
+import json, steam_deals
+d = json.load(open('news.json', encoding='utf-8'))
+g = steam_deals.hole_gratis_spiele()
+d['gratis'] = g
+d.setdefault('seite5', {})['gratis'] = g
+json.dump(d, open('news.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+print('Gratis-Aktionen:', sum(len(g.get(k) or []) for k in ('steam', 'epic', 'gog')))
+"
             exit 0
           fi
           python generate_news.py
