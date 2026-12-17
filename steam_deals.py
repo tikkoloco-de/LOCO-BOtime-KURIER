@@ -94,6 +94,9 @@ def _parse_offer_page(html):
             # SteamDB zeigt bei "Als Naechstes" oft das Artwork der laufenden Aktion
             if ist_naechste or "[]" in url:
                 bild = ""
+            # Platzhalter-Adressen wie .../p/[] sind keine gueltigen Store-Links
+            if not url or "[]" in url or url.rstrip("/").endswith("/p"):
+                url = ""
             eintrag = {"titel": titel, "typ": typ, "wert": wert, "url": url, "bild": bild}
             if ist_naechste:
                 eintrag["ab"], eintrag["ab_iso"] = anzeige, iso
