@@ -551,7 +551,11 @@
     // ACHTUNG: "listType=search" im iframe liefert seit 2025 den YouTube-Fehler 153
     // (der Player verlangt ein echtes Video oder eine echte Playlist).
     // Deshalb: echte Video-Kennungen ueber die kostenlose Piped-API holen.
-    const KINO_VIDEO = 'https://www.youtube-nocookie.com/embed/';
+    // Fehler 153: Der eingebettete Player verweigert die Einbettung, wenn die App von
+    // localhost/file kommt (so laeuft die APK). Deshalb KEIN iframe mehr: Video und Shorts
+    // werden in der YouTube-App geoeffnet. Dort laeuft immer alles.
+    const KINO_VIDEO = 'https://www.youtube.com/watch?v=';
+    const YT_WATCH = 'https://www.youtube.com/watch?v=';
     const KINO_YT_SUCHE = 'https://www.youtube.com/results?search_query=';
     const PIPED = ['https://api.piped.private.coffee', 'https://pipedapi.adminforge.de'];
     // Themen, die nach "kostenlos" klingen. Alles andere wird gesperrt.
@@ -2097,18 +2101,25 @@
                  onerror="if(!this.dataset.alt){this.dataset.alt='1';this.src='https://img.youtube.com/vi/${v.id}/mqdefault.jpg';}else{this.remove();}">
             ${v.dauer ? `<span class="sk-dauer">${Math.floor(v.dauer / 60)}:${String(v.dauer % 60).padStart(2, '0')}</span>` : ''}
             <span class="sk-titel">${e(v.titel.replace(/#\w+/g, '').trim().slice(0, 60))}</span>
+            <span class="sk-yt" role="img" aria-label="in YouTube öffnen">&#9654;</span>
           </button>`).join('') + `</div></div>`;
     }
 
     function shortAbspielen(videoId, btn) {
       const titel = (btn && btn.querySelector('.sk-titel')?.textContent) || 'Short';
-      kinoSetzen(`<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>
+      const url = YT_WATCH + videoId + '&listType=none';
+      kinoSetzen(`<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoShorts()">Zurück zur Übersicht</button>
         <div class="shorts-buehne">
-          <iframe class="shorts-player" src="https://www.youtube-nocookie.com/embed/${e(videoId)}?rel=0&playsinline=1"
-                  title="${e(titel)}" allow="encrypted-media; picture-in-picture; fullscreen"
-                  allowfullscreen></iframe>
-        </div>
-        <p class="kino-hinweis" style="text-align:center">${e(titel)}</p>`);
+          <div class="yt-karte hoch">
+            <img src="https://i.ytimg.com/vi/${e(videoId)}/hqdefault.jpg" alt=""
+                 onerror="if(!this.dataset.alt){this.dataset.alt='1';this.src='https://img.youtube.com/vi/${e(videoId)}/hqdefault.jpg';}">
+            <div class="yt-text">
+              <h4>${e(titel)}</h4>
+              <p class="kino-hinweis">Kurzvideos laufen in der YouTube-App – dort ohne Fehler 153.</p>
+              <a class="yt-los" href="${e(url)}" target="_blank" rel="noopener">Short in YouTube öffnen</a>
+            </div>
+          </div>
+        </div>`);
     }
 
     function kinoShorts() {
@@ -2161,12 +2172,20 @@
     }
 
     // Player: echtes Video per Kennung. Suche oeffnet YouTube, wenn nichts geladen werden kann.
+    // Kein iframe: Karte mit Titel, Bild und Knopf "In YouTube oeffnen"
     function kinoVideoPlayer(videoId, titel) {
+      const url = YT_WATCH + videoId;
       return `<div class="kino-gruppe">
-        <iframe class="kino-suche-bild" src="${KINO_VIDEO}${e(videoId)}?rel=0"
-                title="${e(titel)}" allow="encrypted-media; picture-in-picture; fullscreen"
-                allowfullscreen></iframe>
-        <p class="kino-hinweis">${e(titel)}</p>
+        <div class="yt-karte">
+          <img src="https://i.ytimg.com/vi/${e(videoId)}/hqdefault.jpg" alt=""
+               onerror="if(!this.dataset.alt){this.dataset.alt='1';this.src='https://img.youtube.com/vi/${e(videoId)}/hqdefault.jpg';}">
+          <div class="yt-text">
+            <h4>${e(titel)}</h4>
+            <p class="kino-hinweis">Wiedergabe in der YouTube-App. Eingebettete Player zeigen
+            in der App den Fehler 153 – dort läuft es ohne.</p>
+            <a class="yt-los" href="${e(url)}" target="_blank" rel="noopener">In YouTube öffnen</a>
+          </div>
+        </div>
       </div>`;
     }
 
@@ -2193,6 +2212,7 @@
                  onerror="if(!this.dataset.alt){this.dataset.alt='1';this.src='https://img.youtube.com/vi/${v.id}/mqdefault.jpg';}else{this.remove();}">
             <span class="kk-titel">${e(v.titel.slice(0, 80))}</span>
             <span class="kk-kanal">${e(v.kanal)}</span>
+            <span class="kk-yt">In YouTube &#8599;</span>
           </button>`).join('') + `</div></div>`;
     }
 
