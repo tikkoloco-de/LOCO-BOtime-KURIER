@@ -8,7 +8,7 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0b111e",
+  "background_color": "#0d1420",
   "theme_color": "#0b111e",
   "categories": [
     "news"
