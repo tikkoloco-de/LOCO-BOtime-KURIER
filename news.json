@@ -1,672 +1,939 @@
 {
-  "meta": {
-    "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
-    "kw": "KW 51",
-    "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
-    "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "18.12.2026 01:25"
-  },
-  "seite1": {
-    "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
-    "untertitel": "Zwei große Wirtschaftsräume rücken enger zusammen",
-    "text": "Nach rund zwei Jahrzehnten Verhandlungen haben die Europäische Union und Indien ein Handelsabkommen unterzeichnet. Es soll den Austausch von Waren und Dienstleistungen erleichtern und eine der größten Freihandelszonen der Welt schaffen.<br><br>Für Unternehmen eröffnet das neue Möglichkeiten. Gleichzeitig wird entscheidend sein, wie die Vereinbarungen in der Praxis umgesetzt werden – und welche Branchen besonders profitieren.",
-    "deutschland_bezug": "Deutschland ist stark vom internationalen Handel abhängig. Neue Absatzmärkte können Unternehmen helfen, ihre Geschäfte breiter aufzustellen. Für Verbraucher stellt sich dagegen die Frage, ob mehr Wettbewerb tatsächlich zu günstigeren Produkten führt.",
-    "weitere_themen": [
-      "Mieterschutz: Bundestag beschließt Änderungen am Mietrecht.",
-      "Ostfriesland: A31-Baustelle zwischen Riepe und Emden bleibt ein Thema.",
-      "Gaming: Steam-Wintersale startet am 17. Dezember.",
-      "Bundesliga: Dortmund führt die Tabelle nach 13 Spieltagen an.",
-      "Technik: KI, digitale Dienste und die Zukunft des Spielens."
-    ],
-    "titelgedanke": "Große Entscheidungen fallen in Brüssel und Berlin. Ihre Auswirkungen spüren Menschen aber oft ganz konkret vor Ort."
-  },
-  "seite2": [
-    {
-      "titel": "Mieterschutz: Bundestag beschließt Änderungen",
-      "text": "Der Bundestag hat am 17. Dezember Änderungen im Mietrecht beschlossen. Im Mittelpunkt stehen unter anderem möbliertes Wohnen, Indexmieten und der Schutz von Mietern bei Zahlungsrückständen. Die Reform soll die Mietpreisbremse wirksamer machen und den Wohnungsmarkt für langfristige Mietverhältnisse stärken.",
-      "einordnung": "Der entscheidende Punkt bleibt die Umsetzung: Gesetzliche Regeln helfen nur dann, wenn sie verständlich sind, kontrolliert werden können und bei den Betroffenen ankommen."
-    },
-    {
-      "titel": "Neuer Präsident für die Europäische Zentralbank",
-      "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos als nächsten Präsidenten der Europäischen Zentralbank bestätigt. Er soll auf Christine Lagarde folgen. Die EZB steht vor schwierigen Aufgaben: Preisstabilität sichern und die wirtschaftliche Entwicklung im Blick behalten.",
-      "einordnung": "Für Verbraucher sind Zinsentscheidungen besonders bei Krediten, Baufinanzierungen und Sparprodukten relevant."
-    },
-    {
-      "titel": "DAX über 25.000 Punkten",
-      "text": "Der deutsche Leitindex startete am Donnerstag mit deutlichem Plus über der Marke von 25.000 Punkten. Als Gründe wurden positive Vorgaben aus den USA und stärkere Halbleiterwerte genannt. Auch die Industrieaufträge entwickelten sich besser.",
-      "einordnung": "Ein starker Börsentag ist noch kein Beweis für einen dauerhaften Aufschwung. Anleger und Unternehmen müssen weiterhin mit Unsicherheiten rechnen."
-    },
-    {
-      "titel": "Weitere Meldung: Digitale Fahrerlaubnis",
-      "text": "Autofahrer dürfen ihren Führerschein inzwischen auch digital vorzeigen, beispielsweise bei einer Polizeikontrolle. Das ist ein weiterer Schritt bei der Digitalisierung staatlicher Dokumente.",
-      "einordnung": "Die klassische Karte sollte dennoch nicht vorschnell entsorgt werden: Entscheidend ist, ob das Smartphone einsatzbereit ist."
-    }
+ "meta": {
+  "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
+  "kw": "KW 51",
+  "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt."
+ },
+ "seite1": {
+  "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
+  "untertitel": "Zwei große Wirtschaftsräume rücken enger zusammen",
+  "text": "Nach rund zwei Jahrzehnten Verhandlungen haben die Europäische Union und Indien ein Handelsabkommen unterzeichnet. Es soll den Austausch von Waren und Dienstleistungen erleichtern und eine der größten Freihandelszonen der Welt schaffen.<br><br>Für Unternehmen eröffnet das neue Möglichkeiten. Gleichzeitig wird entscheidend sein, wie die Vereinbarungen in der Praxis umgesetzt werden – und welche Branchen besonders profitieren.",
+  "deutschland_bezug": "Deutschland ist stark vom internationalen Handel abhängig. Neue Absatzmärkte können Unternehmen helfen, ihre Geschäfte breiter aufzustellen. Für Verbraucher stellt sich dagegen die Frage, ob mehr Wettbewerb tatsächlich zu günstigeren Produkten führt.",
+  "weitere_themen": [
+   "Mieterschutz: Bundestag beschließt Änderungen am Mietrecht.",
+   "Ostfriesland: A31-Baustelle zwischen Riepe und Emden bleibt ein Thema.",
+   "Gaming: Steam-Wintersale startet am 17. Dezember.",
+   "Bundesliga: Dortmund führt die Tabelle nach 13 Spieltagen an.",
+   "Technik: KI, digitale Dienste und die Zukunft des Spielens."
   ],
-  "seite3": [
-    {
-      "ort": "A31 · RIEPE – EMDEN",
-      "titel": "Fahrbahnerneuerung zwischen Riepe und Emden",
-      "text": "Die Arbeiten auf der A31 zwischen Riepe und Emden-Ost sollten ursprünglich bis zum 18. Dezember abgeschlossen sein. Am 17. Dezember wurde weiterhin über die laufende Baustelle berichtet.",
-      "tipp": "Unser Verkehrstipp: Vor Fahrtantritt die aktuelle Verkehrslage prüfen und bei wichtigen Terminen etwas zusätzliche Zeit einplanen."
-    },
-    {
-      "ort": "AURICH",
-      "titel": "Gemeinsam laufen statt allein",
-      "text": "Ein Bericht aus Aurich stellt Michel Witting und seinen Social Running Club vor. Laufen ist dabei nicht nur Sport, sondern eine Möglichkeit, Kontakte zu knüpfen und eine feste Gemeinschaft aufzubauen.",
-      "tipp": "Norden, Hage, Aurich, Wiesmoor, Emden und Leer im regelmäßigen lokalen Blick."
-    },
-    {
-      "ort": "LANDKREIS AURICH",
-      "titel": "Zukunft der Altkleidersammlung",
-      "text": "Nach Problemen mit Altkleidercontainern prüft der Landkreis Aurich mögliche neue Lösungen für Umweltschutz und Abfallwirtschaft.",
-      "tipp": "Wichtig ist eine Lösung, die verhindert, dass Sammelstellen zu Abladeplätzen werden."
-    },
-    {
-      "ort": "EMDEN",
-      "titel": "Neuer Träger für das Haus Simeon",
-      "text": "Für das Pflegeheim Haus Simeon in Emden wurde ein neuer Träger gemeldet. Im Mittelpunkt stehen die Versorgung der Bewohner und die Kontinuität der Betreuung.",
-      "tipp": "Leserhinweis: Lokale Themenvorschläge aus Ostfriesland sind jederzeit willkommen."
-    }
+  "titelgedanke": "Große Entscheidungen fallen in Brüssel und Berlin. Ihre Auswirkungen spüren Menschen aber oft ganz konkret vor Ort."
+ },
+ "seite2": [
+  {
+   "titel": "Nvidia-Skandal: US-Handelsminister weist Vorwürfe zurück",
+   "text": "Im Skandal um illegale Exporte von KI-Chips des US-Konzerns Nvidia nach China hat US-Handelsminister Howard Lutnick die Vorwürfe gegen sich zurückgewiesen. Er habe sich an alle Regeln gehalten, sagte Lutnick vor einem Ausschuss des Kongresses.\n\nHintergrund sind Berichte, wonach Chips aus der aktuellen Generation in großem Umfang über Zwischenhändler nach China gelangt sein sollen – obwohl strenge Ausfuhrbeschränkungen gelten. Die Regierung hatte den Handel mit bestimmten Rechenbeschleunigern zuvor deutlich eingeschränkt.\n\nSein Kabinettskollege Bessent hatte zuvor bereits Lutnicks Ministerium dafür kritisiert, nicht früh genug eingegriffen zu haben. Zwischen den Ressorts ist damit ein offener Streit darüber entbrannt, wer die Verantwortung für die Kontrollen trägt.\n\nFür Deutschland ist der Fall vor allem wirtschaftlich interessant: Nvidia-Chips stecken in vielen Rechenzentren, die für KI-Modelle gebraucht werden. Verschiebungen in den Lieferketten wirken sich deshalb auch auf europäische Unternehmen aus.\n\nFachleute verweisen darauf, dass Ausfuhrkontrollen schwer durchzusetzen sind, wenn Bauteile über mehrere Länder weitergereicht werden. Kontrolliert wird am Ende der letzte Verkauf – nicht der Weg dorthin.\n\nOb der Kongress Konsequenzen zieht, ist offen. Denkbar sind strengere Meldewege und eine engere Zusammenarbeit der beteiligten Behörden. Konkrete Beschlüsse gibt es bislang nicht.\n\nFür Verbraucherinnen und Verbraucher hat der Streit zunächst keine direkten Folgen. Mittelbar hängt aber davon ab, wie schnell und zu welchem Preis KI-Dienste verfügbar bleiben, die auf diesen Chips laufen.\n\nKlar ist bislang nur: Die Vorwürfe stehen im Raum, bestätigt sind sie nicht. Bis unabhängige Prüfungen vorliegen, bleibt es bei unterschiedlichen Darstellungen der Beteiligten.",
+   "einordnung": "Der entscheidende Punkt bleibt die Umsetzung: Gesetzliche Regeln helfen nur dann, wenn sie verständlich sind, kontrolliert werden können und bei den Betroffenen ankommen."
+  },
+  {
+   "titel": "Neuer Präsident für die Europäische Zentralbank",
+   "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos als nächsten Präsidenten der Europäischen Zentralbank bestätigt. Er soll auf Christine Lagarde folgen. Die EZB steht vor schwierigen Aufgaben: Preisstabilität sichern und die wirtschaftliche Entwicklung im Blick behalten.",
+   "einordnung": "Für Verbraucher sind Zinsentscheidungen besonders bei Krediten, Baufinanzierungen und Sparprodukten relevant."
+  },
+  {
+   "titel": "DAX über 25.000 Punkten",
+   "text": "Der deutsche Leitindex startete am Donnerstag mit deutlichem Plus über der Marke von 25.000 Punkten. Als Gründe wurden positive Vorgaben aus den USA und stärkere Halbleiterwerte genannt. Auch die Industrieaufträge entwickelten sich besser.",
+   "einordnung": "Ein starker Börsentag ist noch kein Beweis für einen dauerhaften Aufschwung. Anleger und Unternehmen müssen weiterhin mit Unsicherheiten rechnen."
+  },
+  {
+   "titel": "Weitere Meldung: Digitale Fahrerlaubnis",
+   "text": "Autofahrer dürfen ihren Führerschein inzwischen auch digital vorzeigen, beispielsweise bei einer Polizeikontrolle. Das ist ein weiterer Schritt bei der Digitalisierung staatlicher Dokumente.",
+   "einordnung": "Die klassische Karte sollte dennoch nicht vorschnell entsorgt werden: Entscheidend ist, ob das Smartphone einsatzbereit ist."
+  }
+ ],
+ "seite3": [
+  {
+   "ort": "A31 · RIEPE – EMDEN",
+   "titel": "Fahrbahnerneuerung zwischen Riepe und Emden",
+   "text": "Die Arbeiten auf der A31 zwischen Riepe und Emden-Ost sollten ursprünglich bis zum 18. Dezember abgeschlossen sein. Am 17. Dezember wurde weiterhin über die laufende Baustelle berichtet.",
+   "tipp": "Unser Verkehrstipp: Vor Fahrtantritt die aktuelle Verkehrslage prüfen und bei wichtigen Terminen etwas zusätzliche Zeit einplanen."
+  },
+  {
+   "ort": "AURICH",
+   "titel": "Gemeinsam laufen statt allein",
+   "text": "Ein Bericht aus Aurich stellt Michel Witting und seinen Social Running Club vor. Laufen ist dabei nicht nur Sport, sondern eine Möglichkeit, Kontakte zu knüpfen und eine feste Gemeinschaft aufzubauen.",
+   "tipp": "Norden, Hage, Aurich, Wiesmoor, Emden und Leer im regelmäßigen lokalen Blick."
+  },
+  {
+   "ort": "LANDKREIS AURICH",
+   "titel": "Zukunft der Altkleidersammlung",
+   "text": "Nach Problemen mit Altkleidercontainern prüft der Landkreis Aurich mögliche neue Lösungen für Umweltschutz und Abfallwirtschaft.",
+   "tipp": "Wichtig ist eine Lösung, die verhindert, dass Sammelstellen zu Abladeplätzen werden."
+  },
+  {
+   "ort": "EMDEN",
+   "titel": "Neuer Träger für das Haus Simeon",
+   "text": "Für das Pflegeheim Haus Simeon in Emden wurde ein neuer Träger gemeldet. Im Mittelpunkt stehen die Versorgung der Bewohner und die Kontinuität der Betreuung.",
+   "tipp": "Leserhinweis: Lokale Themenvorschläge aus Ostfriesland sind jederzeit willkommen."
+  }
+ ],
+ "seite4": {
+  "ki_titel": "Künstliche Intelligenz: Fortschritt braucht Regeln",
+  "ki_text": "Künstliche Intelligenz verändert die digitale Welt. In den USA muss Google wegen KI-Funktionen in Suchmaschinen für Schulen eine milliardenschwere Strafe zahlen. Der Fall zeigt, wie sensibel der Einsatz von KI im Bildungsbereich ist.",
+  "ki_tipps": [
+   "Persönliche Daten nicht unüberlegt in KI-Dienste eingeben.",
+   "Wichtige Informationen anhand verlässlicher Quellen überprüfen.",
+   "KI-Ergebnisse nicht automatisch als Wahrheit übernehmen.",
+   "Bei Bildern, Texten und Videos auf Urheberrechte achten.",
+   "KI als Werkzeug einsetzen – nicht als Ersatz für eigenes Denken."
   ],
-  "seite4": {
-    "ki_titel": "Künstliche Intelligenz: Fortschritt braucht Regeln",
-    "ki_text": "Künstliche Intelligenz verändert die digitale Welt. In den USA muss Google wegen KI-Funktionen in Suchmaschinen für Schulen eine milliardenschwere Strafe zahlen. Der Fall zeigt, wie sensibel der Einsatz von KI im Bildungsbereich ist.",
-    "ki_tipps": [
-      "Persönliche Daten nicht unüberlegt in KI-Dienste eingeben.",
-      "Wichtige Informationen anhand verlässlicher Quellen überprüfen.",
-      "KI-Ergebnisse nicht automatisch als Wahrheit übernehmen.",
-      "Bei Bildern, Texten und Videos auf Urheberrechte achten.",
-      "KI als Werkzeug einsetzen – nicht als Ersatz für eigenes Denken."
-    ],
-    "pc_check": [
-      "Grafikkarte: Besonders wichtig für hohe Auflösungen und anspruchsvolle Effekte.",
-      "Prozessor: Entscheidend für Simulationen, Strategiespiele und hohe Bildraten.",
-      "Arbeitsspeicher: Genügend RAM verhindert Engpässe beim Spielen und Multitasking.",
-      "SSD: Verkürzt Ladezeiten und macht das System im Alltag angenehmer.",
-      "Netzteil & Kühlung: Qualität und Reserven sind wichtiger als ein auffälliges Gehäuse."
-    ]
-  },
-  "seite5": {
-    "sale_titel": "Steam-Wintersale: Die große Versuchung zum Jahresende",
-    "sale_text": "Der Steam-Wintersale beginnt am 17. Dezember und läuft bis zum 4. Januar. Für PC-Spieler ist das die Gelegenheit, die Wunschliste zu prüfen – doch Rabatte sind nicht automatisch gute Käufe.",
-    "sale_regeln": [
-      "Vorher eine Wunschliste anlegen.",
-      "Frühere Preise vergleichen.",
-      "Nicht nur wegen eines großen Rabatt-Prozents kaufen.",
-      "Systemanforderungen und Bewertungen prüfen.",
-      "Das eigene Spiele-Backlog nicht vergessen."
-    ],
-    "updates_titel": "Dezember bringt Updates statt Spieleflut",
-    "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
-    "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
-    "gratis": {
-      "stand": "18.12.2026 01:25",
-      "steam": [
-        {
-          "titel": "The Holiday Express",
-          "typ": "Zum Behalten",
-          "wert": "6,99 €",
-          "url": "https://store.steampowered.com/app/222621",
-          "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_616x353.jpg?t=1796406978",
-          "bis": "",
-          "bis_iso": ""
-        },
-        {
-          "titel": "Train Sim World® 7: Metrolink Holiday Train Pack",
-          "typ": "Zum Behalten",
-          "wert": "5,99 €",
-          "url": "https://store.steampowered.com/app/4680240",
-          "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/8e0c4dc03593e2f82e058c43b8bbce17f00b7aea/capsule_616x353.jpg?t=1797532564",
-          "bis": "",
-          "bis_iso": ""
-        },
-        {
-          "titel": "World of Warships – Starterpaket: Ishizuchi",
-          "typ": "Zum Behalten",
-          "wert": "21,78 €",
-          "url": "https://store.steampowered.com/app/844890",
-          "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
-          "bis": "17.12. 01:00",
-          "bis_iso": "2026-12-17T00:00:00"
-        }
-      ],
-      "epic": [
-        {
-          "titel": "My Time at Sandrock",
-          "typ": "Geschenk im Spiel",
-          "wert": "",
-          "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
-          "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
-          "bis": "18.12. 17:00",
-          "bis_iso": "2026-12-18T16:00:00+00:00"
-        }
-      ],
-      "gog": [],
-      "naechste": [
-        {
-          "titel": "Mystery-Spiel",
-          "typ": "Zum Behalten",
-          "wert": "",
-          "url": "",
-          "bild": "",
-          "ab": "18.12. 17:00",
-          "ab_iso": "2026-12-18T16:00:00+00:00",
-          "store": "Epic Games Store"
-        }
-      ],
-      "f2p": [
-        {
-          "name": "Counter-Strike 2",
-          "spieler": "583.550",
-          "hoch": "1.178.163"
-        },
-        {
-          "name": "Path of Exile 2",
-          "spieler": "395.750",
-          "hoch": "524.868"
-        },
-        {
-          "name": "Dota 2",
-          "spieler": "355.686",
-          "hoch": "769.697"
-        },
-        {
-          "name": "ROB RUN",
-          "spieler": "268.573",
-          "hoch": "368.985"
-        },
-        {
-          "name": "Bongo Cat",
-          "spieler": "179.985",
-          "hoch": "211.267"
-        },
-        {
-          "name": "Team Fortress 2",
-          "spieler": "108.305",
-          "hoch": "119.528"
-        },
-        {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "90.524",
-          "hoch": "824.845"
-        },
-        {
-          "name": "AION 2",
-          "spieler": "71.534",
-          "hoch": "95.113"
-        },
-        {
-          "name": "Tom Clancy's Rainbow Six Siege",
-          "spieler": "70.904",
-          "hoch": "78.314"
-        },
-        {
-          "name": "Warframe",
-          "spieler": "62.979",
-          "hoch": "85.094"
-        }
-      ],
-      "quellen": [
-        "https://steamdb.com/de/tools/free-games/steam",
-        "https://steamdb.com/de/tools/free-games/epic",
-        "https://steamdb.com/de/tools/free-games/gog",
-        "store.steampowered.com/search (100 % Rabatt)"
-      ]
-    }
-  },
-  "seite6": {
-    "ps_titel": "PlayStation 5: Astro Bot verstärkt den Spielekatalog",
-    "ps_text": "Sony meldet für den Dezember-Zugang zum PlayStation-Plus-Spielekatalog unter anderem Astro Bot, Mass Effect Legendary Edition und Dynasty Warriors: Origins. Zudem hat Capcom Mega Man: Dual Override für den 23. April 2027 (PS5/PS4) angekündigt.",
-    "nintendo_titel": "Nintendo: Die Community bleibt neugierig",
-    "nintendo_text": "Für diese Ausgabe liegt keine belastbare aktuelle Nintendo-Ankündigung vom 17. Dezember vor. Deshalb verzichten wir bewusst auf erfundene Direct-Termine oder unbestätigte Leaks.",
-    "nintendo_wunschliste": [
-      "Mehr Informationen zu kommenden Switch-2-Spielen.",
-      "Neue Abenteuer mit Mario und Zelda.",
-      "Langfristige Unterstützung für Pokémon.",
-      "Klare Kommunikation zu Updates und Abwärtskompatibilität."
-    ]
-  },
-  "seite7": {
-    "schlagzeile": "Dortmund führt – Bayern bleibt in Schlagdistanz",
-    "spitze": "Dortmund hat sich mit 30 Punkten eine gute Ausgangslage erarbeitet. Leverkusen (28) und Freiburg (27) folgen knapp dahinter, Bayern liegt auf Rang vier (26).",
-    "keller": "Auf den letzten Plätzen wird es für Schalke (10), Union Berlin (7) und Schlusslicht Borussia Mönchengladbach (6) zunehmend kritisch.",
-    "kommentar": "Eine Tabelle nach 13 Spieltagen ist noch keine Saisonentscheidung. Aber sie zeigt, wer konstant arbeitet und wer sich schon früh mit Problemen beschäftigen muss.",
-    "tabelle": [
-      [
-        1,
-        "Borussia Dortmund",
-        13,
-        30,
-        "9-3-1",
-        "23:11",
-        "+12"
-      ],
-      [
-        2,
-        "Bayer 04 Leverkusen",
-        13,
-        28,
-        "9-1-3",
-        "32:19",
-        "+13"
-      ],
-      [
-        3,
-        "SC Freiburg",
-        13,
-        27,
-        "8-3-2",
-        "28:14",
-        "+14"
-      ],
-      [
-        4,
-        "FC Bayern München",
-        13,
-        26,
-        "7-5-1",
-        "32:13",
-        "+19"
-      ],
-      [
-        5,
-        "RB Leipzig",
-        13,
-        22,
-        "7-1-5",
-        "36:23",
-        "+13"
-      ],
-      [
-        6,
-        "Eintracht Frankfurt",
-        13,
-        20,
-        "5-5-3",
-        "22:25",
-        "-3"
-      ],
-      [
-        7,
-        "SV Werder Bremen",
-        13,
-        19,
-        "5-4-4",
-        "25:23",
-        "+2"
-      ],
-      [
-        8,
-        "SV Elversberg",
-        13,
-        19,
-        "6-1-6",
-        "26:27",
-        "-1"
-      ],
-      [
-        9,
-        "FC Augsburg",
-        13,
-        18,
-        "5-3-5",
-        "31:25",
-        "+6"
-      ],
-      [
-        10,
-        "VfB Stuttgart",
-        13,
-        17,
-        "5-2-6",
-        "21:23",
-        "-2"
-      ],
-      [
-        11,
-        "1. FC Köln",
-        13,
-        16,
-        "4-4-5",
-        "20:18",
-        "+2"
-      ],
-      [
-        12,
-        "1. FSV Mainz 05",
-        13,
-        16,
-        "5-1-7",
-        "25:28",
-        "-3"
-      ],
-      [
-        13,
-        "TSG 1899 Hoffenheim",
-        13,
-        16,
-        "5-1-7",
-        "20:24",
-        "-4"
-      ],
-      [
-        14,
-        "Hamburger SV",
-        13,
-        16,
-        "5-1-7",
-        "13:28",
-        "-15"
-      ],
-      [
-        15,
-        "SC Paderborn 07",
-        13,
-        13,
-        "3-4-6",
-        "17:21",
-        "-4"
-      ],
-      [
-        16,
-        "FC Schalke 04",
-        13,
-        10,
-        "2-4-7",
-        "9:21",
-        "-12"
-      ],
-      [
-        17,
-        "1. FC Union Berlin",
-        13,
-        7,
-        "1-4-8",
-        "11:32",
-        "-21"
-      ],
-      [
-        18,
-        "Borussia Mönchengladbach",
-        13,
-        6,
-        "1-3-9",
-        "18:34",
-        "-16"
-      ]
-    ]
-  },
-  "seite8": {
-    "satire_titel": "Der ganz normale Dezember-Wahnsinn",
-    "satire_text": "Es ist Dezember. Die Straßen werden voller, die Einkaufslisten länger und die Zeit bis Weihnachten kürzer. Und irgendwo sitzt jemand vor dem PC, öffnet Steam und denkt: „Nur mal kurz schauen.“ Zwei Stunden später sind sieben Spiele auf der Wunschliste, drei im Warenkorb und das eigentliche Spiel ist immer noch nicht gestartet.",
-    "satire_moral": "Nicht jede digitale Versuchung muss angenommen werden. Manchmal ist der beste Fortschritt, einfach den Rechner auszuschalten.",
-    "karussell": [
-      "Folie 1: LOCO BOtime KURIER – Die Ausgabe vom 17. Dezember 2026.",
-      "Folie 2: EU und Indien unterzeichnen Handelsabkommen – ein großer Schritt für den internationalen Handel.",
-      "Folie 3: Bundestag beschließt Änderungen beim Mieterschutz.",
-      "Folie 4: Ostfriesland im Blick – A31-Baustelle zwischen Riepe und Emden bleibt Thema.",
-      "Folie 5: Bundesliga: Dortmund steht nach 13 Spieltagen an der Spitze."
-    ],
-    "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
-  },
-  "gratis": {
-    "stand": "18.12.2026 01:25",
-    "steam": [
-      {
-        "titel": "The Holiday Express",
-        "typ": "Zum Behalten",
-        "wert": "6,99 €",
-        "url": "https://store.steampowered.com/app/222621",
-        "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_616x353.jpg?t=1796406978",
-        "bis": "",
-        "bis_iso": ""
-      },
-      {
-        "titel": "Train Sim World® 7: Metrolink Holiday Train Pack",
-        "typ": "Zum Behalten",
-        "wert": "5,99 €",
-        "url": "https://store.steampowered.com/app/4680240",
-        "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/8e0c4dc03593e2f82e058c43b8bbce17f00b7aea/capsule_616x353.jpg?t=1797532564",
-        "bis": "",
-        "bis_iso": ""
-      },
-      {
-        "titel": "World of Warships – Starterpaket: Ishizuchi",
-        "typ": "Zum Behalten",
-        "wert": "21,78 €",
-        "url": "https://store.steampowered.com/app/844890",
-        "bild": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/bea37d053c5716cab58320a3ac18ffcebfea9ba0/capsule_616x353.jpg?t=1794565828",
-        "bis": "17.12. 01:00",
-        "bis_iso": "2026-12-17T00:00:00"
-      }
-    ],
-    "epic": [
-      {
-        "titel": "My Time at Sandrock",
-        "typ": "Geschenk im Spiel",
-        "wert": "",
-        "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
-        "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
-        "bis": "18.12. 17:00",
-        "bis_iso": "2026-12-18T16:00:00+00:00"
-      }
-    ],
-    "gog": [],
-    "naechste": [
-      {
-        "titel": "Mystery-Spiel",
-        "typ": "Zum Behalten",
-        "wert": "",
-        "url": "",
-        "bild": "",
-        "ab": "18.12. 17:00",
-        "ab_iso": "2026-12-18T16:00:00+00:00",
-        "store": "Epic Games Store"
-      }
-    ],
-    "f2p": [
-      {
-        "name": "Counter-Strike 2",
-        "spieler": "583.550",
-        "hoch": "1.178.163"
-      },
-      {
-        "name": "Path of Exile 2",
-        "spieler": "395.750",
-        "hoch": "524.868"
-      },
-      {
-        "name": "Dota 2",
-        "spieler": "355.686",
-        "hoch": "769.697"
-      },
-      {
-        "name": "ROB RUN",
-        "spieler": "268.573",
-        "hoch": "368.985"
-      },
-      {
-        "name": "Bongo Cat",
-        "spieler": "179.985",
-        "hoch": "211.267"
-      },
-      {
-        "name": "Team Fortress 2",
-        "spieler": "108.305",
-        "hoch": "119.528"
-      },
-      {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "90.524",
-        "hoch": "824.845"
-      },
-      {
-        "name": "AION 2",
-        "spieler": "71.534",
-        "hoch": "95.113"
-      },
-      {
-        "name": "Tom Clancy's Rainbow Six Siege",
-        "spieler": "70.904",
-        "hoch": "78.314"
-      },
-      {
-        "name": "Warframe",
-        "spieler": "62.979",
-        "hoch": "85.094"
-      }
-    ],
-    "quellen": [
-      "https://steamdb.com/de/tools/free-games/steam",
-      "https://steamdb.com/de/tools/free-games/epic",
-      "https://steamdb.com/de/tools/free-games/gog",
-      "store.steampowered.com/search (100 % Rabatt)"
-    ]
-  },
-  "umfrage": {
-    "id": "woche-2026-KW51",
-    "frage": "Was interessiert euch diese Woche am meisten?",
-    "optionen": [
-      "Deutschland & Welt",
-      "Ostfriesland",
-      "PC Gaming & Hardware",
-      "PlayStation 5",
-      "Nintendo & Switch 2",
-      "Bundesliga",
-      "Satire & Kommentare"
-    ]
-  },
-  "zitat": {
-    "text": "Erst informieren, dann mitreden.",
-    "her": "Leitsatz des LOCO BOtime KURIER"
-  },
-  "quiz": {
-    "id": "2026-12-17",
-    "fragen": [
-      {
-        "frage": "Welches Land unterzeichnete am 17. Dezember ein großes Handelsabkommen mit der EU?",
-        "antworten": [
-          "Indien",
-          "Brasilien",
-          "Kanada",
-          "Japan"
-        ],
-        "richtig": 0,
-        "erklaerung": "Die EU und Indien haben das Abkommen unterzeichnet – ein großer Schritt für den internationalen Handel."
-      },
-      {
-        "frage": "Wie viele Punkte hat Borussia Dortmund nach 13 Spieltagen?",
-        "antworten": [
-          "26",
-          "28",
-          "30",
-          "32"
-        ],
-        "richtig": 2,
-        "erklaerung": "Dortmund führt die Tabelle mit 30 Punkten an, vor Leverkusen (28) und Freiburg (27)."
-      },
-      {
-        "frage": "Welcher Seeort liegt direkt am Fährhafen nach Norderney?",
-        "antworten": [
-          "Norddeich",
-          "Greetsiel",
-          "Dornumersiel",
-          "Neuharlingersiel"
-        ],
-        "richtig": 0,
-        "erklaerung": "Von Norddeich aus fährt die Fähre nach Norderney und Juist."
-      },
-      {
-        "frage": "Welche Straße ist zwischen Riepe und Emden ein Dauerthema?",
-        "antworten": [
-          "A1",
-          "A31",
-          "B72",
-          "B210"
-        ],
-        "richtig": 1,
-        "erklaerung": "Die A31-Baustelle zwischen Riepe und Emden beschäftigt die Region seit Monaten."
-      },
-      {
-        "frage": "Welche Konsole bekommt im Dezember 'Astro Bot' in den Spielekatalog?",
-        "antworten": [
-          "PlayStation 5",
-          "Nintendo Switch 2",
-          "Xbox Series X",
-          "Steam Deck"
-        ],
-        "richtig": 0,
-        "erklaerung": "Sony hat Astro Bot für den PlayStation-Plus-Katalog im Dezember bestätigt."
-      },
-      {
-        "frage": "Was bedeutet 'Gratis-Wochenende' bei Steam?",
-        "antworten": [
-          "Spiel dauerhaft behalten",
-          "Nur im Zeitraum spielbar",
-          "Nur Demo",
-          "Nur für Abonnenten"
-        ],
-        "richtig": 1,
-        "erklaerung": "Gratis-Wochenenden erlauben das Spielen nur im Aktionszeitraum – danach verschwindet der Titel."
-      },
-      {
-        "frage": "Welches Wettermodell nutzt die Wetterbox der App?",
-        "antworten": [
-          "GFS",
-          "ICON des DWD",
-          "ECMWF",
-          "Met Office"
-        ],
-        "richtig": 1,
-        "erklaerung": "Open-Meteo liefert die Daten des DWD-ICON-Modells – kostenlos und ohne Schlüssel."
-      },
-      {
-        "frage": "Wie viele Gratis-Spiele listet die aktuelle Ausgabe?",
-        "antworten": [
-          "1",
-          "2",
-          "3",
-          "5"
-        ],
-        "richtig": 2,
-        "erklaerung": "World of Warships, ARK: Survival Ascended und My Time at Sandrock – zusammen 66,77 € Wert."
-      },
-      {
-        "frage": "Welcher Sender gehört NICHT zu den NDR-Programmen in der App?",
-        "antworten": [
-          "NDR 1 Oldenburg",
-          "NDR 2 NDS",
-          "NDR Info",
-          "Technobase.FM"
-        ],
-        "richtig": 3,
-        "erklaerung": "Technobase.FM ist ein eigenständiger Webradio-Sender, kein NDR-Programm."
-      },
-      {
-        "frage": "Wo steht der LOCO BOTime KURIER mit seiner Berichterstattung?",
-        "antworten": [
-          "Nur Berlin",
-          "Norden und Ostfriesland",
-          "Nur Hamburg",
-          "Nur München"
-        ],
-        "richtig": 1,
-        "erklaerung": "Der Schwerpunkt liegt auf Norden, Norddeich und ganz Ostfriesland."
-      }
-    ]
-  },
-  "glossar": [
-    {
-      "begriff": "Freihandelszone",
-      "erklaerung": "Ein Gebiet, in dem Waren ohne Zölle gehandelt werden."
-    },
-    {
-      "begriff": "Mieterschutz",
-      "erklaerung": "Regeln, die Mieter vor zu schnellen Erhöhungen und Kündigungen schützen."
-    },
-    {
-      "begriff": "Free-to-Play",
-      "erklaerung": "Spiele, die dauerhaft nichts kosten; finanziert wird über Extras im Spiel."
-    }
+  "pc_check": [
+   "Grafikkarte: Besonders wichtig für hohe Auflösungen und anspruchsvolle Effekte.",
+   "Prozessor: Entscheidend für Simulationen, Strategiespiele und hohe Bildraten.",
+   "Arbeitsspeicher: Genügend RAM verhindert Engpässe beim Spielen und Multitasking.",
+   "SSD: Verkürzt Ladezeiten und macht das System im Alltag angenehmer.",
+   "Netzteil & Kühlung: Qualität und Reserven sind wichtiger als ein auffälliges Gehäuse."
   ]
+ },
+ "seite5": {
+  "sale_titel": "Steam-Wintersale: Die große Versuchung zum Jahresende",
+  "sale_text": "Der Steam-Wintersale beginnt am 17. Dezember und läuft bis zum 4. Januar. Für PC-Spieler ist das die Gelegenheit, die Wunschliste zu prüfen – doch Rabatte sind nicht automatisch gute Käufe.",
+  "sale_regeln": [
+   "Vorher eine Wunschliste anlegen.",
+   "Frühere Preise vergleichen.",
+   "Nicht nur wegen eines großen Rabatt-Prozents kaufen.",
+   "Systemanforderungen und Bewertungen prüfen.",
+   "Das eigene Spiele-Backlog nicht vergessen."
+  ],
+  "updates_titel": "Dezember bringt Updates statt Spieleflut",
+  "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
+  "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
+  "gratis": {
+   "stand": "18.12.2026 01:00",
+   "steam": [
+    {
+     "titel": "The Holiday Express",
+     "typ": "Zum Behalten",
+     "wert": "6,99 €",
+     "url": "https://store.steampowered.com/app/222621",
+     "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
+     "bis": "",
+     "bis_iso": "",
+     "screens": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/ss_74d707a1cbbd6ab91550482987607a39dc025f6c.1920x1080.jpg?t=1796406978",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/ss_6da431dc796fe37b1893f53d1a467f84973eae14.1920x1080.jpg?t=1796406978",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/ss_278e53afce12ec04bf113913c111d3ff6ef18c0c.1920x1080.jpg?t=1796406978"
+     ]
+    },
+    {
+     "titel": "Train Sim World® 7: Metrolink Holiday Train Pack",
+     "typ": "Zum Behalten",
+     "wert": "5,99 €",
+     "url": "https://store.steampowered.com/app/4680240",
+     "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
+     "bis": "",
+     "bis_iso": "",
+     "screens": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/57e4bd3dd363fd3a5658582c154e0d4f64c1ac9a/ss_57e4bd3dd363fd3a5658582c154e0d4f64c1ac9a.1920x1080.jpg?t=1797532564",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/cec48085700636290bd2ba6ea999b9f9382d4f0e/ss_cec48085700636290bd2ba6ea999b9f9382d4f0e.1920x1080.jpg?t=1797532564",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/2692308720e9cac5f17ccbbe9cff1e9577a3ac0d/ss_2692308720e9cac5f17ccbbe9cff1e9577a3ac0d.1920x1080.jpg?t=1797532564"
+     ]
+    },
+    {
+     "titel": "World of Warships – Starterpaket: Ishizuchi",
+     "typ": "Zum Behalten",
+     "wert": "21,78 €",
+     "url": "https://store.steampowered.com/app/844890",
+     "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
+     "bis": "17.12. 00:00",
+     "bis_iso": "2026-12-17T00:00:00",
+     "screens": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c615264c8059fd6c771f9323c03e0a8f4423f16a/ss_c615264c8059fd6c771f9323c03e0a8f4423f16a.1920x1080.jpg?t=1794565828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d/ss_5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d.1920x1080.jpg?t=1794565828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/aafd9a9042b0d1d53d3da55ce24865f75e577ec6/ss_aafd9a9042b0d1d53d3da55ce24865f75e577ec6.1920x1080.jpg?t=1794565828"
+     ]
+    }
+   ],
+   "epic": [
+    {
+     "titel": "My Time at Sandrock",
+     "typ": "Geschenk im Spiel",
+     "wert": "",
+     "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
+     "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
+     "bis": "18.12. 17:00",
+     "bis_iso": "2026-12-18T16:00:00+00:00"
+    }
+   ],
+   "gog": [],
+   "naechste": [
+    {
+     "titel": "Mystery-Spiel",
+     "typ": "Zum Behalten",
+     "wert": "",
+     "url": "",
+     "bild": "",
+     "ab": "18.12. 17:00",
+     "ab_iso": "2026-12-18T16:00:00+00:00",
+     "store": "Epic Games Store"
+    }
+   ],
+   "f2p": [
+    {
+     "name": "Counter-Strike 2",
+     "spieler": "626.728",
+     "hoch": "1.178.163"
+    },
+    {
+     "name": "Path of Exile 2",
+     "spieler": "413.347",
+     "hoch": "524.868"
+    },
+    {
+     "name": "Dota 2",
+     "spieler": "360.713",
+     "hoch": "769.697"
+    },
+    {
+     "name": "ROB RUN",
+     "spieler": "284.544",
+     "hoch": "368.985"
+    },
+    {
+     "name": "Bongo Cat",
+     "spieler": "180.661",
+     "hoch": "211.267"
+    },
+    {
+     "name": "Team Fortress 2",
+     "spieler": "109.718",
+     "hoch": "119.528"
+    },
+    {
+     "name": "PUBG: BATTLEGROUNDS",
+     "spieler": "96.843",
+     "hoch": "824.845"
+    },
+    {
+     "name": "AION 2",
+     "spieler": "73.061",
+     "hoch": "95.113"
+    },
+    {
+     "name": "Tom Clancy's Rainbow Six Siege",
+     "spieler": "70.792",
+     "hoch": "78.314"
+    },
+    {
+     "name": "Marvel Rivals",
+     "spieler": "61.434",
+     "hoch": "69.753"
+    }
+   ],
+   "quellen": [
+    "https://steamdb.com/de/tools/free-games/steam",
+    "https://steamdb.com/de/tools/free-games/epic",
+    "https://steamdb.com/de/tools/free-games/gog",
+    "store.steampowered.com/search (100 % Rabatt)"
+   ]
+  }
+ },
+ "seite6": {
+  "ps_titel": "PlayStation 5: Astro Bot verstärkt den Spielekatalog",
+  "ps_text": "Sony meldet für den Dezember-Zugang zum PlayStation-Plus-Spielekatalog unter anderem Astro Bot, Mass Effect Legendary Edition und Dynasty Warriors: Origins. Zudem hat Capcom Mega Man: Dual Override für den 23. April 2027 (PS5/PS4) angekündigt.",
+  "nintendo_titel": "Nintendo: Die Community bleibt neugierig",
+  "nintendo_text": "Für diese Ausgabe liegt keine belastbare aktuelle Nintendo-Ankündigung vom 17. Dezember vor. Deshalb verzichten wir bewusst auf erfundene Direct-Termine oder unbestätigte Leaks.",
+  "nintendo_wunschliste": [
+   "Mehr Informationen zu kommenden Switch-2-Spielen.",
+   "Neue Abenteuer mit Mario und Zelda.",
+   "Langfristige Unterstützung für Pokémon.",
+   "Klare Kommunikation zu Updates und Abwärtskompatibilität."
+  ]
+ },
+ "seite7": {
+  "schlagzeile": "Dortmund führt – Bayern bleibt in Schlagdistanz",
+  "spitze": "Dortmund hat sich mit 30 Punkten eine gute Ausgangslage erarbeitet. Leverkusen (28) und Freiburg (27) folgen knapp dahinter, Bayern liegt auf Rang vier (26).",
+  "keller": "Auf den letzten Plätzen wird es für Schalke (10), Union Berlin (7) und Schlusslicht Borussia Mönchengladbach (6) zunehmend kritisch.",
+  "kommentar": "Eine Tabelle nach 13 Spieltagen ist noch keine Saisonentscheidung. Aber sie zeigt, wer konstant arbeitet und wer sich schon früh mit Problemen beschäftigen muss.",
+  "tabelle": [
+   [
+    1,
+    "Borussia Dortmund",
+    13,
+    30,
+    "9-3-1",
+    "23:11",
+    "+12"
+   ],
+   [
+    2,
+    "Bayer 04 Leverkusen",
+    13,
+    28,
+    "9-1-3",
+    "32:19",
+    "+13"
+   ],
+   [
+    3,
+    "SC Freiburg",
+    13,
+    27,
+    "8-3-2",
+    "28:14",
+    "+14"
+   ],
+   [
+    4,
+    "FC Bayern München",
+    13,
+    26,
+    "7-5-1",
+    "32:13",
+    "+19"
+   ],
+   [
+    5,
+    "RB Leipzig",
+    13,
+    22,
+    "7-1-5",
+    "36:23",
+    "+13"
+   ],
+   [
+    6,
+    "Eintracht Frankfurt",
+    13,
+    20,
+    "5-5-3",
+    "22:25",
+    "-3"
+   ],
+   [
+    7,
+    "SV Werder Bremen",
+    13,
+    19,
+    "5-4-4",
+    "25:23",
+    "+2"
+   ],
+   [
+    8,
+    "SV Elversberg",
+    13,
+    19,
+    "6-1-6",
+    "26:27",
+    "-1"
+   ],
+   [
+    9,
+    "FC Augsburg",
+    13,
+    18,
+    "5-3-5",
+    "31:25",
+    "+6"
+   ],
+   [
+    10,
+    "VfB Stuttgart",
+    13,
+    17,
+    "5-2-6",
+    "21:23",
+    "-2"
+   ],
+   [
+    11,
+    "1. FC Köln",
+    13,
+    16,
+    "4-4-5",
+    "20:18",
+    "+2"
+   ],
+   [
+    12,
+    "1. FSV Mainz 05",
+    13,
+    16,
+    "5-1-7",
+    "25:28",
+    "-3"
+   ],
+   [
+    13,
+    "TSG 1899 Hoffenheim",
+    13,
+    16,
+    "5-1-7",
+    "20:24",
+    "-4"
+   ],
+   [
+    14,
+    "Hamburger SV",
+    13,
+    16,
+    "5-1-7",
+    "13:28",
+    "-15"
+   ],
+   [
+    15,
+    "SC Paderborn 07",
+    13,
+    13,
+    "3-4-6",
+    "17:21",
+    "-4"
+   ],
+   [
+    16,
+    "FC Schalke 04",
+    13,
+    10,
+    "2-4-7",
+    "9:21",
+    "-12"
+   ],
+   [
+    17,
+    "1. FC Union Berlin",
+    13,
+    7,
+    "1-4-8",
+    "11:32",
+    "-21"
+   ],
+   [
+    18,
+    "Borussia Mönchengladbach",
+    13,
+    6,
+    "1-3-9",
+    "18:34",
+    "-16"
+   ]
+  ]
+ },
+ "seite8": {
+  "satire_titel": "Der ganz normale Dezember-Wahnsinn",
+  "satire_text": "Es ist Dezember. Die Straßen werden voller, die Einkaufslisten länger und die Zeit bis Weihnachten kürzer. Und irgendwo sitzt jemand vor dem PC, öffnet Steam und denkt: „Nur mal kurz schauen.“ Zwei Stunden später sind sieben Spiele auf der Wunschliste, drei im Warenkorb und das eigentliche Spiel ist immer noch nicht gestartet.",
+  "satire_moral": "Nicht jede digitale Versuchung muss angenommen werden. Manchmal ist der beste Fortschritt, einfach den Rechner auszuschalten.",
+  "karussell": [
+   "Folie 1: LOCO BOtime KURIER – Die Ausgabe vom 17. Dezember 2026.",
+   "Folie 2: EU und Indien unterzeichnen Handelsabkommen – ein großer Schritt für den internationalen Handel.",
+   "Folie 3: Bundestag beschließt Änderungen beim Mieterschutz.",
+   "Folie 4: Ostfriesland im Blick – A31-Baustelle zwischen Riepe und Emden bleibt Thema.",
+   "Folie 5: Bundesliga: Dortmund steht nach 13 Spieltagen an der Spitze."
+  ],
+  "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
+ },
+ "gratis": {
+  "stand": "18.12.2026 01:00",
+  "steam": [
+   {
+    "titel": "The Holiday Express",
+    "typ": "Zum Behalten",
+    "wert": "6,99 €",
+    "url": "https://store.steampowered.com/app/222621",
+    "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
+    "bis": "",
+    "bis_iso": "",
+    "screens": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/ss_74d707a1cbbd6ab91550482987607a39dc025f6c.1920x1080.jpg?t=1796406978",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/ss_6da431dc796fe37b1893f53d1a467f84973eae14.1920x1080.jpg?t=1796406978",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/ss_278e53afce12ec04bf113913c111d3ff6ef18c0c.1920x1080.jpg?t=1796406978"
+    ]
+   },
+   {
+    "titel": "Train Sim World® 7: Metrolink Holiday Train Pack",
+    "typ": "Zum Behalten",
+    "wert": "5,99 €",
+    "url": "https://store.steampowered.com/app/4680240",
+    "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
+    "bis": "",
+    "bis_iso": "",
+    "screens": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/57e4bd3dd363fd3a5658582c154e0d4f64c1ac9a/ss_57e4bd3dd363fd3a5658582c154e0d4f64c1ac9a.1920x1080.jpg?t=1797532564",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/cec48085700636290bd2ba6ea999b9f9382d4f0e/ss_cec48085700636290bd2ba6ea999b9f9382d4f0e.1920x1080.jpg?t=1797532564",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/2692308720e9cac5f17ccbbe9cff1e9577a3ac0d/ss_2692308720e9cac5f17ccbbe9cff1e9577a3ac0d.1920x1080.jpg?t=1797532564"
+    ]
+   },
+   {
+    "titel": "World of Warships – Starterpaket: Ishizuchi",
+    "typ": "Zum Behalten",
+    "wert": "21,78 €",
+    "url": "https://store.steampowered.com/app/844890",
+    "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
+    "bis": "17.12. 00:00",
+    "bis_iso": "2026-12-17T00:00:00",
+    "screens": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c615264c8059fd6c771f9323c03e0a8f4423f16a/ss_c615264c8059fd6c771f9323c03e0a8f4423f16a.1920x1080.jpg?t=1794565828",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d/ss_5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d.1920x1080.jpg?t=1794565828",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/aafd9a9042b0d1d53d3da55ce24865f75e577ec6/ss_aafd9a9042b0d1d53d3da55ce24865f75e577ec6.1920x1080.jpg?t=1794565828"
+    ]
+   }
+  ],
+  "epic": [
+   {
+    "titel": "My Time at Sandrock",
+    "typ": "Geschenk im Spiel",
+    "wert": "",
+    "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
+    "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
+    "bis": "18.12. 17:00",
+    "bis_iso": "2026-12-18T16:00:00+00:00"
+   }
+  ],
+  "gog": [],
+  "naechste": [
+   {
+    "titel": "Mystery-Spiel",
+    "typ": "Zum Behalten",
+    "wert": "",
+    "url": "",
+    "bild": "",
+    "ab": "18.12. 17:00",
+    "ab_iso": "2026-12-18T16:00:00+00:00",
+    "store": "Epic Games Store"
+   }
+  ],
+  "f2p": [
+   {
+    "name": "Counter-Strike 2",
+    "spieler": "626.728",
+    "hoch": "1.178.163"
+   },
+   {
+    "name": "Path of Exile 2",
+    "spieler": "413.347",
+    "hoch": "524.868"
+   },
+   {
+    "name": "Dota 2",
+    "spieler": "360.713",
+    "hoch": "769.697"
+   },
+   {
+    "name": "ROB RUN",
+    "spieler": "284.544",
+    "hoch": "368.985"
+   },
+   {
+    "name": "Bongo Cat",
+    "spieler": "180.661",
+    "hoch": "211.267"
+   },
+   {
+    "name": "Team Fortress 2",
+    "spieler": "109.718",
+    "hoch": "119.528"
+   },
+   {
+    "name": "PUBG: BATTLEGROUNDS",
+    "spieler": "96.843",
+    "hoch": "824.845"
+   },
+   {
+    "name": "AION 2",
+    "spieler": "73.061",
+    "hoch": "95.113"
+   },
+   {
+    "name": "Tom Clancy's Rainbow Six Siege",
+    "spieler": "70.792",
+    "hoch": "78.314"
+   },
+   {
+    "name": "Marvel Rivals",
+    "spieler": "61.434",
+    "hoch": "69.753"
+   }
+  ],
+  "quellen": [
+   "https://steamdb.com/de/tools/free-games/steam",
+   "https://steamdb.com/de/tools/free-games/epic",
+   "https://steamdb.com/de/tools/free-games/gog",
+   "store.steampowered.com/search (100 % Rabatt)"
+  ],
+  "apps": {
+   "stand": "18.12.2026",
+   "android": [
+    {
+     "titel": "Cipher Dashboard Watch Face",
+     "entwickler": "Zaheer Udeen",
+     "wert": "0,49 $",
+     "url": "https://play.google.com/store/apps/details?id=com.zaheer.cipherdashboardwatchface",
+     "bild": "https://lh3.googleusercontent.com/xWVXN4TuT93Ls1F1HcUPbTWoz8uWr3wPFuArcneE1fbQv-nUJSOe5cHJvZFK8J7W770Z6vnh2aRkoV0bZAeOQWK7kK6T24TGoPc9WvroraMbGMsc=s128",
+     "bewertung": "0.0",
+     "downloads": "1K"
+    },
+    {
+     "titel": "Bookmark Manager - URL manager",
+     "entwickler": "Neelam Govind Bhanushali",
+     "wert": "0,99 $",
+     "url": "https://play.google.com/store/apps/details?id=com.bhanu.simplebookmarkmanager",
+     "bild": "https://lh3.googleusercontent.com/fdsZ5NsI7jHrdvwf-G6X7e9iWlIyxs0McrfIJpo4epwRuT8sRj8JmpKm-Z2dJRR0doyuLtHHlIaVZMB7EEQik8TIhVA2TFAwjw=s128",
+     "bewertung": "3.9",
+     "downloads": "50K",
+     "bis": "25.12.26, 00:59"
+    },
+    {
+     "titel": "Offline Password Manager",
+     "entwickler": "Neelam Govind Bhanushali",
+     "wert": "0,99 $",
+     "url": "https://play.google.com/store/apps/details?id=com.bhanu.passwordmanager",
+     "bild": "https://lh3.googleusercontent.com/6KUdHcIoUjViPoVhGlFBDDIZEImpfEZg-is68nQFkF16VQTZ8DyaipPbUs4zk7Y86ui_U5CHoan2I9eexNnYhWtKUUSXLmnZG7OmcJOm5Hx0GbHd=s128",
+     "bewertung": "3.8",
+     "downloads": "10K",
+     "bis": "25.12.26, 00:59"
+    },
+    {
+     "titel": "Shadow Knight: Ninja Fighting",
+     "entwickler": "Fansipan Limited",
+     "wert": "0,99 $",
+     "url": "https://play.google.com/store/apps/details?id=com.fansipan.stickman.shadow.knights.fightinggames",
+     "bild": "https://lh3.googleusercontent.com/MwQkzmDriOlrkqxU8E6cAxByKS-PAsuF5nOP3KdngxfPpKYSa2z6C29_3pDdMUfx5d_uJxVIPMT_tcTLZEe0P9J3No9r-myfxzU=s128",
+     "bewertung": "4.3",
+     "downloads": "10M",
+     "bis": "31.12.26, 00:59"
+    }
+   ],
+   "windows": [
+    {
+     "titel": "SoftOrbits Photo Retoucher Pro 14.10",
+     "wert": "",
+     "url": "https://www.giveawayoftheday.com/softorbits-photo-retoucher-pro-14-10/",
+     "beschreibung": "Enhance your photography experience with SoftOrbits Photo Retoucher PRO, a versatile software designed to bring new life to your black and white photos through both automatic and m",
+     "bild": ""
+    },
+    {
+     "titel": "CHIP verschenkt Premium-Vollversion: Kehren Sie dem Windows-Explorer den Rücken",
+     "wert": "",
+     "url": "https://www.chip.de/news/software/chip-verschenkt-premium-vollversion-kehren-sie-dem-windows-explorer-den-ruecken_eefd313d-9d69-4d07-82c7-39a50c2cadd1.html",
+     "beschreibung": "Zwischenablage, Kopiervorgänge, Fotoverwaltung: Der Windows Explorer lässt in diesen und vielen weiteren Bereichen zu Wünschen übrig. CHIP verschenkt ab heute eine exklusive Vollve",
+     "bild": ""
+    }
+   ]
+  }
+ },
+ "umfrage": {
+  "id": "woche-2026-KW51",
+  "frage": "Was interessiert euch diese Woche am meisten?",
+  "optionen": [
+   "Deutschland & Welt",
+   "Ostfriesland",
+   "PC Gaming & Hardware",
+   "PlayStation 5",
+   "Nintendo & Switch 2",
+   "Bundesliga",
+   "Satire & Kommentare"
+  ]
+ },
+ "zitat": {
+  "text": "Erst informieren, dann mitreden.",
+  "her": "Leitsatz des LOCO BOtime KURIER"
+ },
+ "quiz": {
+  "id": "2026-12-17",
+  "fragen": [
+   {
+    "frage": "Welches Land unterzeichnete am 17. Dezember ein großes Handelsabkommen mit der EU?",
+    "antworten": [
+     "Indien",
+     "Brasilien",
+     "Kanada",
+     "Japan"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die EU und Indien haben das Abkommen unterzeichnet – ein großer Schritt für den internationalen Handel."
+   },
+   {
+    "frage": "Wie viele Punkte hat Borussia Dortmund nach 13 Spieltagen?",
+    "antworten": [
+     "26",
+     "28",
+     "30",
+     "32"
+    ],
+    "richtig": 2,
+    "erklaerung": "Dortmund führt die Tabelle mit 30 Punkten an, vor Leverkusen (28) und Freiburg (27)."
+   },
+   {
+    "frage": "Welcher Seeort liegt direkt am Fährhafen nach Norderney?",
+    "antworten": [
+     "Norddeich",
+     "Greetsiel",
+     "Dornumersiel",
+     "Neuharlingersiel"
+    ],
+    "richtig": 0,
+    "erklaerung": "Von Norddeich aus fährt die Fähre nach Norderney und Juist."
+   },
+   {
+    "frage": "Welche Straße ist zwischen Riepe und Emden ein Dauerthema?",
+    "antworten": [
+     "A1",
+     "A31",
+     "B72",
+     "B210"
+    ],
+    "richtig": 1,
+    "erklaerung": "Die A31-Baustelle zwischen Riepe und Emden beschäftigt die Region seit Monaten."
+   },
+   {
+    "frage": "Welche Konsole bekommt im Dezember 'Astro Bot' in den Spielekatalog?",
+    "antworten": [
+     "PlayStation 5",
+     "Nintendo Switch 2",
+     "Xbox Series X",
+     "Steam Deck"
+    ],
+    "richtig": 0,
+    "erklaerung": "Sony hat Astro Bot für den PlayStation-Plus-Katalog im Dezember bestätigt."
+   },
+   {
+    "frage": "Was bedeutet 'Gratis-Wochenende' bei Steam?",
+    "antworten": [
+     "Spiel dauerhaft behalten",
+     "Nur im Zeitraum spielbar",
+     "Nur Demo",
+     "Nur für Abonnenten"
+    ],
+    "richtig": 1,
+    "erklaerung": "Gratis-Wochenenden erlauben das Spielen nur im Aktionszeitraum – danach verschwindet der Titel."
+   },
+   {
+    "frage": "Welches Wettermodell nutzt die Wetterbox der App?",
+    "antworten": [
+     "GFS",
+     "ICON des DWD",
+     "ECMWF",
+     "Met Office"
+    ],
+    "richtig": 1,
+    "erklaerung": "Open-Meteo liefert die Daten des DWD-ICON-Modells – kostenlos und ohne Schlüssel."
+   },
+   {
+    "frage": "Wie viele Gratis-Spiele listet die aktuelle Ausgabe?",
+    "antworten": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "richtig": 2,
+    "erklaerung": "World of Warships, ARK: Survival Ascended und My Time at Sandrock – zusammen 66,77 € Wert."
+   },
+   {
+    "frage": "Welcher Sender gehört NICHT zu den NDR-Programmen in der App?",
+    "antworten": [
+     "NDR 1 Oldenburg",
+     "NDR 2 NDS",
+     "NDR Info",
+     "Technobase.FM"
+    ],
+    "richtig": 3,
+    "erklaerung": "Technobase.FM ist ein eigenständiger Webradio-Sender, kein NDR-Programm."
+   },
+   {
+    "frage": "Wo steht der LOCO BOTime KURIER mit seiner Berichterstattung?",
+    "antworten": [
+     "Nur Berlin",
+     "Norden und Ostfriesland",
+     "Nur Hamburg",
+     "Nur München"
+    ],
+    "richtig": 1,
+    "erklaerung": "Der Schwerpunkt liegt auf Norden, Norddeich und ganz Ostfriesland."
+   }
+  ]
+ },
+ "glossar": [
+  {
+   "begriff": "Freihandelszone",
+   "erklaerung": "Ein Gebiet, in dem Waren ohne Zölle gehandelt werden."
+  },
+  {
+   "begriff": "Mieterschutz",
+   "erklaerung": "Regeln, die Mieter vor zu schnellen Erhöhungen und Kündigungen schützen."
+  },
+  {
+   "begriff": "Free-to-Play",
+   "erklaerung": "Spiele, die dauerhaft nichts kosten; finanziert wird über Extras im Spiel."
+  }
+ ],
+ "mydealz": [
+  {
+   "titel": "Grand Theft Auto VI (GTA 6) - PlayStation 5 (Code in der Box) + JBL Quantum 360P, Over-Ear Gaming Kopfhörer (PVG 60 €) bei Joybuy",
+   "preis": "104€",
+   "haendler": "Joybuy",
+   "temp": 409,
+   "filter": "tech",
+   "beschreibung": "104€ - Joybuy Das Bundle aus Grand Theft Auto VI (PS5) und dem JBL Quantum 360P Wireless-Headset ist direkt bei Joybuy erhältlich und spart gegenüber dem Einzelkauf spürbar Geld. Nutze einen der folge",
+   "bild": "https://static.mydealz.de/threads/raw/BKOtb/2894463_1/re/300x200/qt/55/2894463_1.jpg",
+   "url": "https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-playstation-5-code-in-der-box-jbl-quantum-360p-over-ear-gaming-kopfhorer-pvg-60-eur-bei-joybuy-2894463",
+   "datum": "Thu, 17 Dec 2026 23:47:01 +0100",
+   "rang": 1
+  },
+  {
+   "titel": "[Penny Kartenwelt] 20% Rabatt auf Google Play Geschenkkarten",
+   "preis": "",
+   "haendler": "",
+   "temp": 127,
+   "filter": "shopping",
+   "beschreibung": "PENNY Bei Penny gibt es nächste Woche 20% Rabatt auf Google Play Geschnekkarten. Der Rabatt gilt im Online-Shop und im Markt. Der Rabatt gilt für die Wertstufen 50€ und 100€.",
+   "bild": "https://static.mydealz.de/threads/raw/1TTYf/2897466_1/re/300x200/qt/55/2897466_1.jpg",
+   "url": "https://www.mydealz.de/deals/penny-kartenwelt-20-rabatt-auf-google-play-guthaben-2897466",
+   "datum": "Fri, 18 Dec 2026 00:02:55 +0100",
+   "rang": 2
+  },
+  {
+   "titel": "[Lidl Adventskalender] TRONIC Batterien AA / AAA (je 12 Stück) – 1+1 gratis bei Lidl",
+   "preis": "gratis",
+   "haendler": "",
+   "temp": 109,
+   "filter": "gratis",
+   "beschreibung": "Lidl Im Lidl Adventskalender gibt es vom 18.12. bis zum 20.12.2026 eine 1+1-Aktion auf TRONIC Batterien. Kauft 2 Packungen und bezahlt nur 1. Die günstigere Packung gibt es gratis dazu. Zur Auswahl st",
+   "bild": "https://static.mydealz.de/threads/raw/xFAza/2897468_1/re/300x200/qt/55/2897468_1.jpg",
+   "url": "https://www.mydealz.de/deals/lidl-adventskalender-tronic-batterien-aa-aaa-je-12-stuck-11-gratis-bei-lidl-2897468",
+   "datum": "Fri, 18 Dec 2026 00:03:52 +0100",
+   "rang": 3
+  },
+  {
+   "titel": "Half-Life ►1,93€ / Half-Life 2 + Episode 1&2 ►1,93€ Complete ►4,06€ / Anthology ►2,65€ / Alyx - Final Hours ►0,73€ | Steam | VR Mod für HL2",
+   "preis": "1,93€",
+   "haendler": "Steam",
+   "temp": 105,
+   "filter": "tech",
+   "beschreibung": "1,93€ - Steam Zeitreise in die Shooter Geschichte zum Mini Preis! Wer die Wurzeln moderner Ego-Shooter erleben will, bekommt jetzt die perfekte Gelegenheit: Auf Steam sind die legendären Valve Klassik",
+   "bild": "https://static.mydealz.de/threads/raw/teQJq/2897461_1/re/300x200/qt/55/2897461_1.jpg",
+   "url": "https://www.mydealz.de/deals/half-life-193eur-half-life-2-episode-12-193eur-complete-406eur-anthology-265eur-alyx-final-hours-073eur-steam-vr-mod-fur-hl2-2897461",
+   "datum": "Fri, 18 Dec 2026 00:00:15 +0100",
+   "rang": 4
+  },
+  {
+   "titel": "[BestSecret] Adidas Ultraboost 5 • Schwarz & Weiß • ab 80,25€ - 81,75€ | Größen im Dealtext",
+   "preis": "80,25€",
+   "haendler": "Best Secret",
+   "temp": 104,
+   "filter": "shopping",
+   "beschreibung": "80,25€ - Best Secret Servus, bei Best Secret bekommt ihr zwei Farben des Adidas Ultraboost 5 für 80€ - 82€. Nutzt dazu einfach den Code SPORT. Schwarz für 80,25€ in den Größen 36 - 42, 46, 46 2/3 sowi",
+   "bild": "https://static.mydealz.de/threads/raw/L3HXt/2897477_1/re/300x200/qt/55/2897477_1.jpg",
+   "url": "https://www.mydealz.de/deals/bestsecret-adidas-ultraboost-5-schwarz-weiss-ab-8025eur-8175eur-2897477",
+   "datum": "Fri, 18 Dec 2026 00:15:28 +0100",
+   "rang": 5
+  },
+  {
+   "titel": "[BestSecret] Nike Zoom Vomero 18 • Laufschuh • 6 Farben • ab 48,74 - 91,50€",
+   "preis": "48,74€",
+   "haendler": "Best Secret",
+   "temp": null,
+   "filter": "shopping",
+   "beschreibung": "48,74€ - Best Secret Servus, bei Best Secret bekommt ihr 6 Farben des Nike Zoom Vomero 18 im Angebot. Leider mit \"Dynamic Pricing\". Los gehts bei 48,74€ bis 91,50€. Die meisten Größen sind preislich d",
+   "bild": "https://static.mydealz.de/threads/raw/iNoba/2897490_1/re/300x200/qt/55/2897490_1.jpg",
+   "url": "https://www.mydealz.de/deals/bestsecret-nike-zoom-vomero-18-laufschuh-6-farben-ab-4874-9150eur-2897490",
+   "datum": "Fri, 18 Dec 2026 00:43:29 +0100",
+   "rang": 6
+  },
+  {
+   "titel": "SanDisk Express micro SD-Karte 256 GB - Joybuy Plus | bspw. für Nintendo Switch 2",
+   "preis": "35,58€",
+   "haendler": "Joybuy",
+   "temp": null,
+   "filter": "tech",
+   "beschreibung": "35,58€ - Joybuy SanDisk Express micro SD-Karte 256 GB bei Joybuy mit Joybuy Plus versandkostenfrei oder auch als Neukunde. Wer den Preis nicht sieht, nutzt den Link über Idealo hier . Produkt-Highligh",
+   "bild": "https://static.mydealz.de/threads/raw/cIuDt/2897489_1/re/300x200/qt/55/2897489_1.jpg",
+   "url": "https://www.mydealz.de/deals/sandisk-express-micro-sd-karte-256-gb-joybuy-plus-2897489",
+   "datum": "Fri, 18 Dec 2026 00:42:31 +0100",
+   "rang": 7
+  },
+  {
+   "titel": "[ Globus App Adventskalender ] 1 Rolle Geschenkpapier mit Weihnachtsmotiv (2 Meter) gratis",
+   "preis": "gratis",
+   "haendler": "",
+   "temp": null,
+   "filter": "gratis",
+   "beschreibung": "Heute gibt es im Globus App Adventskalender Türchen 18: 1 Rolle Geschenkpapier mit Weihnachtsmotiv (2 Meter) gratis",
+   "bild": "https://static.mydealz.de/threads/raw/SXKx7/2897488_1/re/300x200/qt/55/2897488_1.jpg",
+   "url": "https://www.mydealz.de/deals/globus-app-adventskalender-1-rolle-geschenkpapier-mit-weihnachtsmotiv-2-meter-gratis-gultig-von-2897488",
+   "datum": "Fri, 18 Dec 2026 00:38:19 +0100",
+   "rang": 8
+  },
+  {
+   "titel": "[Kaufland Card XTRA] Katjes Fruchtgummis oder Lakritze im 210-g-Beutel bis Samstag",
+   "preis": "0,69€",
+   "haendler": "Kaufland",
+   "temp": null,
+   "filter": "shopping",
+   "beschreibung": "0,69€ - Kaufland Falls ihr Freitag oder Samstag noch bei Kaufland einkauft, schaut mal bei den Süßigkeiten vorbei. Mit der Kaufland Card XTRA bekommt ihr den 210-g-Beutel Katjes für 0,69 €. Ohne Karte",
+   "bild": "https://static.mydealz.de/threads/raw/vrxRV/2897487_1/re/300x200/qt/55/2897487_1.jpg",
+   "url": "https://www.mydealz.de/deals/kaufland-card-xtra-katjes-fruchtgummis-oder-lakritze-im-210-g-beutel-bis-samstag-2897487",
+   "datum": "Fri, 18 Dec 2026 00:36:53 +0100",
+   "rang": 9
+  },
+  {
+   "titel": "Control Resonant - Playstation 5 für 45,98€ (Cdiscount)",
+   "preis": "45,98€",
+   "haendler": "Cdiscount",
+   "temp": null,
+   "filter": "tech",
+   "beschreibung": "45,98€ - Cdiscount Moinsen, bei Cdiscount erhaltet ihr das Spiel Control Resonant - Playstation 5 zum Bestpreis von 45,98€ inkl. Versand. Bezahlen könnt ihr mit Paypal oder Kreditkarte. Mit der Paypal",
+   "bild": "https://static.mydealz.de/threads/raw/S10Av/2897485_1/re/300x200/qt/55/2897485_1.jpg",
+   "url": "https://www.mydealz.de/deals/control-resonant-playstation-5-fur-4598eur-cdiscount-2897485",
+   "datum": "Fri, 18 Dec 2026 00:31:31 +0100",
+   "rang": 10
+  }
+ ],
+ "gezeiten": {
+  "ort": "Norddeich (Westerriede)",
+  "quelle": "norddeich.de, Daten vom BSH",
+  "link": "https://gezeiten.bsh.de/norddeich_westerriede",
+  "tage": {
+   "2026-12-18": [
+    {
+     "zeit": "04:37",
+     "art": "HW"
+    },
+    {
+     "zeit": "11:24",
+     "art": "NW"
+    },
+    {
+     "zeit": "17:24",
+     "art": "HW"
+    },
+    {
+     "zeit": "23:42",
+     "art": "NW"
+    }
+   ],
+   "2026-12-19": [
+    {
+     "zeit": "05:39",
+     "art": "HW"
+    },
+    {
+     "zeit": "12:27",
+     "art": "NW"
+    },
+    {
+     "zeit": "18:28",
+     "art": "HW"
+    }
+   ],
+   "2026-12-20": [
+    {
+     "zeit": "00:54",
+     "art": "NW"
+    },
+    {
+     "zeit": "06:48",
+     "art": "HW"
+    },
+    {
+     "zeit": "13:35",
+     "art": "NW"
+    },
+    {
+     "zeit": "19:34",
+     "art": "HW"
+    }
+   ]
+  }
+ }
 }
