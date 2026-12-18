@@ -8,6 +8,9 @@ from google.genai import types
 import lokal_norden
 import steam_deals
 import gratis_apps
+import mydealz_deals
+import gezeiten
+import artikel_text
 
 TAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
@@ -40,6 +43,16 @@ try:
         gratis["apps"] = apps
 except Exception as ex:
     print("Gratis-Apps nicht ladbar:", type(ex).__name__)
+try:
+    mydealz = mydealz_deals.hole_mydealz(limit=10)
+except Exception as ex:
+    print("mydealz nicht ladbar:", type(ex).__name__)
+    mydealz = []
+try:
+    gezeiten_daten = gezeiten.hole_gezeiten()
+except Exception as ex:
+    print("Gezeiten nicht ladbar:", type(ex).__name__)
+    gezeiten_daten = {}
 
 
 def aufhaenger_bauen():
@@ -201,9 +214,14 @@ REGELN:
 - Das Zitat muss echt und belegt sein; wenn keins vorliegt, lass "text" leer statt zu erfinden.
 - Das Quiz stellt eine Frage, die sich aus dieser Ausgabe beantworten laesst (richtig = Index 0-3).
 - Das Glossar erklaert 3 bis 5 Fachbegriffe, die in der Ausgabe vorkommen.
-- AUSFUEHRLICHKEIT: seite2 hat 4 Meldungen mit je 3-5 Absaetzen (mind. 900 Zeichen). seite3 hat 4-5 Meldungen
-  mit je 2-3 Absaetzen (mind. 600 Zeichen). Jede Meldung nennt in "quelle" den Namen der Quelle (z. B. "Tagesschau",
-  "NDR Oldenburg/Ostfriesland") und in "link" die Adresse des Artikels, sofern sie in den Quellen steht.
+- AUSFUEHRLICHKEIT (wichtigster Punkt): seite2 hat 4 Meldungen mit je 4-6 Absaetzen (mind. 1400 Zeichen).
+  seite3 hat 4-5 Meldungen mit je 3-4 Absaetzen (mind. 900 Zeichen).
+  Die Feeds liefern oft nur 1-2 Saetze. Dann baue die Meldung aus dem, was da ist, sauber aus:
+  Was ist passiert? Wer ist beteiligt? Was heisst das konkret fuer die Menschen in Norden, Norddeich und Ostfriesland?
+  Welche Fragen sind offen? Was passiert als Naechstes? Was fehlt noch an Information?
+  Jeder Absatz ist ein eigener Gedanke mit \n\n dazwischen. Kein Fuellwort, keine Wiederholung, nichts Erfundenes.
+  Nenne in "quelle" den Namen der Quelle (z. B. "Tagesschau", "NDR Oldenburg/Ostfriesland") und in "link" die
+  Adresse des Artikels, sofern sie in den Quellen steht.
 - Bilder: Setze in "bild" die Bild-Adresse aus den Quellen, die in der eckigen Klammer hinter der Meldung steht
   (Format [BILD: https://...]). Nur echte Adressen aus den Quellen, nie erfundene. Gibt es kein Bild, lass "bild" leer.
 - Erfinde keine Details: Was nicht in den Quellen steht, gehoert nicht in den Text. Einordnung ("einordnung", "tipp",
@@ -266,12 +284,22 @@ for versuch in range(1, 4):
 if daten is None:
     sys.exit("Generierung fehlgeschlagen – bestehende Ausgabe bleibt unverändert.")
 
+# --- Ausfuehrliche Texte: echte Artikeltexte nachladen ---
+# Die Feeds liefern nur 1-2 Saetze. Hier kommen die Absaetze von der Artikelseite dazu.
+try:
+    artikel_text.texte_ergaenzen(daten.get("seite2") or [], hoechstens=4)
+    artikel_text.texte_ergaenzen(daten.get("seite3") or [], hoechstens=3)
+except Exception as ex:
+    print("Artikeltexte nicht ladbar:", type(ex).__name__)
+
 daten["meta"] = {"datum": heute, "kw": f"KW {kw}", "stand": jetzt.strftime("%d.%m.%Y %H:%M"),
                  "stunde": stunde}
 daten["seite7"]["tabelle"] = tabelle
 # Gratis-Spiele bleiben echte Daten aus den Stores, nicht aus dem Modell
 daten["gratis"] = gratis
 daten.setdefault("seite5", {})["gratis"] = gratis
+daten["mydealz"] = mydealz
+daten["gezeiten"] = gezeiten_daten
 daten["seite5"]["gratis_titel"] = "Gratis-Spiele: Was es heute umsonst gibt"
 # Titel und Reel bekommen die aktuellen Gratis-Spiele als Aufhaenger
 aufhaenger = aufhaenger_bauen()
