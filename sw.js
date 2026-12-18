@@ -1,4 +1,4 @@
-const CACHE = 'loco-kurier-v8';
+const CACHE = 'loco-kurier-v10';
 const ASSETS = ['./', './index.html', './themes.css', './feinschliff.css', './manifest.json', './icon-512.png', './icon-maskable-512.png', './splash-1080x1920.png'];
 
 self.addEventListener('install', e => {
