@@ -416,9 +416,10 @@
       direkt von YouTube – ohne Werbeseiten und ohne Konto.</p>
     </div>
     <div class="kino-tabs" role="tablist">
-      <button class="kino-tab aktiv" data-tab="filme" onclick="kinoTab('filme', this)">Kostenlose Filme</button>
-      <button class="kino-tab" data-tab="serien" onclick="kinoTab('serien', this)">Serien &amp; Dokus</button>
-      <button class="kino-tab" data-tab="news" onclick="kinoTab('news', this)">Kino-News</button>
+      <button class="kino-tab aktiv" data-tab="filme" onclick="kinoTab('filme', this)" role="tab">Filme</button>
+      <button class="kino-tab" data-tab="serien" onclick="kinoTab('serien', this)" role="tab">Serien &amp; Dokus</button>
+      <button class="kino-tab" data-tab="shorts" onclick="kinoTab('shorts', this)" role="tab">Shorts</button>
+      <button class="kino-tab" data-tab="news" onclick="kinoTab('news', this)" role="tab">News</button>
     </div>
     <div class="kino-body" id="kino-body"></div>
   </div>
@@ -1845,6 +1846,18 @@
       if (b) b.innerHTML = '';
     }
 
+    // Setzt den Kino-Inhalt neu und scrollt dabei immer nach oben.
+    // Ohne das blieb nach einem Tabwechsel die alte Scrollposition stehen und man sah
+    // den Inhalt des vorigen Tabs.
+    function kinoSetzen(html) {
+      const body = document.getElementById('kino-body');
+      if (!body) return;
+      body.innerHTML = html;
+      body.scrollTop = 0;
+      const fenster = document.getElementById('kino');
+      if (fenster) fenster.scrollTop = 0;
+    }
+
     function kinoEingabe() {
       return (document.getElementById('kino-such').value || '').trim();
     }
@@ -1853,21 +1866,21 @@
       const q = kinoEingabe();
       if (!q) { kinoStartseite(); return; }
       if (KINO_GESPERRT.test(q) && !KINO_ERLAUBT.test(q)) {
-        document.getElementById('kino-body').innerHTML =
+        kinoSetzen(
           `<p class="kino-leer">Im Kino läuft nur, was kostenlos ist.<br>
-           Such nach „${e(q)} gratis“ oder nutze die Vorschläge unten.</p>${kinoVorschlaege()}`;
+           Such nach „${e(q)} gratis“ oder nutze die Vorschläge unten.</p>${kinoVorschlaege()}`);
         return;
       }
       // Immer "kostenlos/free" mitgeben, damit keine Kaufangebote oben stehen
       const such = /gratis|kostenlos|free/i.test(q) ? q : q + ' kostenlos';
       const body = document.getElementById('kino-body');
       body.dataset.erst = '1';
-      body.innerHTML = `
+      kinoSetzen(`
         <button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>
         <div id="kino-liste"></div>
         <p class="kino-hinweis">Die Wiedergabe läuft über youtube-nocookie. Kostenlos heißt hier: frei
         zugänglich, ohne Kauf oder Abo.</p>
-        ${kinoVorschlaege()}`;
+        ${kinoVorschlaege()}`);
       kinoListe(such, 'Suche: ' + q, document.getElementById('kino-liste'));
     }
 
@@ -1910,6 +1923,9 @@
       KINO_TAB = name;
       document.querySelectorAll('.kino-tab').forEach(b => b.classList.remove('aktiv'));
       if (btn) btn.classList.add('aktiv');
+      // Alten Inhalt sofort wegnehmen, damit nie der vorige Tab stehen bleibt
+      const body = document.getElementById('kino-body');
+      if (body) { body.innerHTML = ''; body.scrollTop = 0; }
       kinoStartseite();
     }
 
@@ -2040,6 +2056,86 @@
       toast('Download gestartet');
     }
 
+    /* ---------- Shorts ----------
+       Senkrechte Kurzvideos. Gesucht wird ueber dieselbe kostenlose Schnittstelle,
+       abgespielt im Hochformat. Die Suche fragt bewusst nach "shorts", damit auch
+       wirklich Kurzvideos kommen und nicht normale Filme. */
+    const SHORTS_THEMEN = [
+      ['Neu heute', '#shorts heute'],
+      ['Lustig', '#shorts lustig'],
+      ['Gaming', '#shorts gaming'],
+      ['Kochen', '#shorts rezept'],
+      ['Ostfriesland', '#shorts norddeich'],
+    ];
+
+    // Ein Short ist kurz (bis 90 s) und traegt #shorts im Titel. Alles andere ist kein Short -
+    // dann wird es nicht als Short gezeigt, sondern gar nicht.
+    const SHORT_MAX_SEK = 90;
+    async function shortsVideos(such, anzahl) {
+      const wollen = anzahl || 8;
+      let alle = await kinoVideos(such, 25);
+      let kurz = alle.filter(v => v.dauer > 0 && v.dauer <= SHORT_MAX_SEK);
+      // Zu wenige Kurze? Dann mit "shorts" vorneweg breiter suchen.
+      if (kurz.length < 3) {
+        const zweite = await kinoVideos('shorts ' + such.replace(/^#?shorts\s*/i, ''), 25);
+        const gesehen = new Set(kurz.map(v => v.id));
+        kurz = kurz.concat(zweite.filter(v =>
+          v.dauer > 0 && v.dauer <= SHORT_MAX_SEK && !gesehen.has(v.id)));
+      }
+      return kurz.slice(0, wollen);
+    }
+
+    function shortsZeichnen(ziel, videos, titel) {
+      if (!videos.length) {
+        ziel.innerHTML = kinoSucheKasten(titel, titel);
+        return;
+      }
+      ziel.innerHTML = `<div class="kino-gruppe"><h4>${e(titel)}</h4>
+        <div class="shorts-raster">` + videos.map(v => `
+          <button class="short-karte" onclick="shortAbspielen('${v.id}', this)">
+            <img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" loading="lazy"
+                 onerror="if(!this.dataset.alt){this.dataset.alt='1';this.src='https://img.youtube.com/vi/${v.id}/mqdefault.jpg';}else{this.remove();}">
+            ${v.dauer ? `<span class="sk-dauer">${Math.floor(v.dauer / 60)}:${String(v.dauer % 60).padStart(2, '0')}</span>` : ''}
+            <span class="sk-titel">${e(v.titel.replace(/#\w+/g, '').trim().slice(0, 60))}</span>
+          </button>`).join('') + `</div></div>`;
+    }
+
+    function shortAbspielen(videoId, btn) {
+      const titel = (btn && btn.querySelector('.sk-titel')?.textContent) || 'Short';
+      kinoSetzen(`<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>
+        <div class="shorts-buehne">
+          <iframe class="shorts-player" src="https://www.youtube-nocookie.com/embed/${e(videoId)}?rel=0&playsinline=1"
+                  title="${e(titel)}" allow="encrypted-media; picture-in-picture; fullscreen"
+                  allowfullscreen></iframe>
+        </div>
+        <p class="kino-hinweis" style="text-align:center">${e(titel)}</p>`);
+    }
+
+    function kinoShorts() {
+      kinoSetzen(`
+        <p class="kino-hinweis">Kurzvideos, senkrecht. Thema wählen oder oben suchen.</p>
+        ${SHORTS_THEMEN.map(([t, q]) =>
+          `<button class="kino-news" onclick="shortsThema('${q}', '${t}')">
+            <span class="kn-punkt"></span><span>${t}</span><span class="kn-pfeil">&rarr;</span>
+          </button>`).join('')}
+        <div id="kino-liste"></div>`);
+      shortsLaden('#shorts heute', 'Neu heute');
+    }
+
+    async function shortsLaden(such, titel) {
+      const ziel = document.getElementById('kino-liste');
+      if (!ziel) return;
+      ziel.innerHTML = `<p class="kino-hinweis">Lade Kurzvideos zu „${e(titel)}" …</p>`;
+      const videos = await shortsVideos(such, 8);
+      shortsZeichnen(ziel, videos, titel);
+    }
+
+    function shortsThema(q, titel) {
+      kinoSetzen(`<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoShorts()">Zurück zur Übersicht</button>
+        <div id="kino-liste"></div>`);
+      shortsLaden(q, titel);
+    }
+
     // Holt echte Video-Kennungen zu einem Suchbegriff (kostenlos, ohne Schluessel)
     async function kinoVideos(such, anzahl) {
       for (const basis of PIPED) {
@@ -2103,41 +2199,43 @@
     function kinoAbspielen(videoId, btn) {
       const titel = (btn && btn.querySelector('.kk-titel')?.textContent) || 'Video';
       const body = document.getElementById('kino-body');
-      body.innerHTML = `<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>` +
-        kinoVideoPlayer(videoId, titel);
-      body.scrollTop = 0;
+      kinoSetzen(`<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>` +
+        kinoVideoPlayer(videoId, titel));
     }
 
     function kinoStartseite() {
       const body = document.getElementById('kino-body');
       body.dataset.erst = '1';
 
+      // Shorts baut den Body selbst auf - hier nichts weiter schreiben.
+      if (KINO_TAB === 'shorts') { kinoShorts(); return; }
+
       if (KINO_TAB === 'news') {
-        body.innerHTML = `
+        kinoSetzen(`
           <p class="kino-hinweis">Tagesaktuelle Videos rund um kostenlose Filme: Free-TV-Premieren,
           neue Gratis-Angebote, Streaming-News.</p>
           ${KINO_NEWS_SUCHEN.map(([t, q]) =>
             `<button class="kino-news" onclick="kinoNews('${q}')">
               <span class="kn-punkt"></span><span>${t}</span><span class="kn-pfeil">&rarr;</span>
             </button>`).join('')}
-          <div id="kino-liste"></div>`;
+          <div id="kino-liste"></div>`);
         kinoListe('kostenlose filme heute news', 'Heute: News zu Gratis-Filmen',
           document.getElementById('kino-liste'));
         return;
       }
 
       if (KINO_TAB === 'serien') {
-        body.innerHTML = `
+        kinoSetzen(`
           <p class="kino-hinweis">Serien und Dokus, die frei zugänglich sind.</p>
-          <div id="kino-liste"></div>`;
+          <div id="kino-liste"></div>`);
         kinoListe('kostenlose serien dokus deutsch', 'Serien & Dokus gratis',
           document.getElementById('kino-liste'));
         return;
       }
 
-      body.innerHTML = `
+      kinoSetzen(`
         <p class="kino-hinweis">Kostenlose Filme, die frei zugänglich sind – ohne Kauf und ohne Abo.</p>
-        <div id="kino-liste"></div>`;
+        <div id="kino-liste"></div>`);
       kinoListe('kostenlose filme ganzer film deutsch', 'Kostenlose Filme – ganze Filme',
         document.getElementById('kino-liste'));
     }
@@ -2145,9 +2243,8 @@
     function kinoNews(q) {
       const body = document.getElementById('kino-body');
       const titel = (KINO_NEWS_SUCHEN.find(x => x[1] === q) || ['News', q])[0];
-      body.innerHTML = `<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>
-        <div id="kino-liste"></div>`;
-      body.scrollTop = 0;
+      kinoSetzen(`<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>
+        <div id="kino-liste"></div>`);
       kinoListe(q, titel, document.getElementById('kino-liste'));
     }
 
