@@ -1,5 +1,8 @@
 requests
-feedparser
 beautifulsoup4
+feedparser
+edge-tts
+moviepy
+Pillow
 google-genai
 tzdata
