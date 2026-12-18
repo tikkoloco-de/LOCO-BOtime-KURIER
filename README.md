@@ -44,20 +44,12 @@ generate_news.py  ──> news.json  ──> App (index.html)
   Steam-Store-Suche nach 100 % Rabatt). Fällt eine Quelle aus, bleibt der Rest der Ausgabe intakt.
 - Die Gratis-Spiele in `news.json` sind **echte Store-Daten**, nicht vom Modell erfunden.
 
-### Zeitplan – jede Stunde
+### Zeitplan
 
-`.github/workflows/update.yml` läuft **jede volle Stunde** (`0 * * * *`, UTC):
-
-1. Gratis-Spiele aus Steam, Epic und GOG frisch holen
-2. Ausgabe erzeugen (der redaktionelle Text höchstens einmal pro Stunde, der Rest der Stunde
-   wird nur die Store-Liste aufgefrischt – `refresh_stores.py`)
-3. Reel + 5 Karussell-Bilder bauen (`make_video.py`)
-4. Release `reel-JJJJ-MM-TT` mit `JJJJ-MM-TT-HH.mp4` aktualisieren
-
-Ohne `GEMINI_API_KEY` läuft alles trotzdem: Text bleibt, Store-Daten und Video werden
-stündlich erneuert. Auch manuell startbar (*Actions → „Tagesausgabe generieren“ → Run workflow*).
-GitHub Actions ist im öffentlichen Repo kostenlos; rechnet man Pausen der Runner ein,
-entstehen realistisch 20–24 Videos pro Tag.
+`.github/workflows/update.yml` erzeugt die Ausgabe zweimal täglich:
+**05:00 UTC** (06:00/07:00 Uhr deutscher Zeit) und **17:00 UTC** (18:00/19:00 Uhr),
+damit neue Gratis-Aktionen des Tages mitkommen. Auch manuell startbar
+(*Actions → „Tagesausgabe generieren“ → Run workflow*).
 
 ---
 
@@ -126,3 +118,48 @@ verwendet wird deshalb `steamdb.com/de/tools/free-games`.
 ---
 
 *LOCO BOtime KURIER – nah dran. Klar im Blick.*
+
+## Kino-Fenster (kostenlose Filme + News)
+
+Das Kino öffnet sich über den Knopf **Kino** in der Werkzeugleiste und hat drei Tabs:
+
+- **Kostenlose Filme** – Suche nach ganzen, frei zugänglichen Filmen
+- **Serien & Dokus** – Serien und Dokus, frei zugänglich
+- **Kino-News** – vier Themen für tagesaktuelle Videos rund um kostenlose Filme
+  (Gratis-Filme heute, Free-TV-Premiere, Streaming gratis, Film-Neuheiten)
+
+Wiedergabe über `youtube-nocookie.com` (Datenschutz). Suchanfragen mit „kaufen", „mieten",
+„Abo" oder „premium" werden abgewiesen; an jede Suche wird „kostenlos" angehängt, damit
+keine Kaufangebote oben stehen.
+
+## Was nach jedem Stundenlauf frisch ist
+
+| Bereich | Quelle | Modul |
+|---|---|---|
+| Gratis-Spiele + Titelbilder + Screenshots | steamdb.com, Steam-API | `steam_deals.py` |
+| mydealz Top 10 mit Temperatur | mydealz RSS + Deals-Übersicht | `mydealz_deals.py` |
+| Gezeiten Norddeich | norddeich.de (Daten vom BSH) | `gezeiten.py` |
+| Gratis-Apps / Windows-Vollversionen | app-sales.net, giveawayoftheday, CHIP | `gratis_apps.py` |
+| Ausführliche Meldungen | Artikelseiten von NDR/Tagesschau | `artikel_text.py` |
+| Nachrichten, Quiz, Zitat | RSS-Feeds + Gemini | `generate_news.py` |
+
+Fällt eine Quelle aus, bleibt ihr Bereich leer und die App sagt das offen – es wird nichts erfunden.
+
+## Download-Kopf im Kino (Video und Ton)
+
+In der Kopfzeile des Kino-Fensters sitzt der Knopf **Download**. Er klappt ein Feld auf:
+
+1. YouTube-Link einfügen (`youtube.com/watch?v=…`, `youtu.be/…`, `/shorts/…` oder die
+   reine Kennung) → **Prüfen**
+2. Art wählen: **Video (MP4)** oder **Ton (M4A)** → **Herunterladen**
+
+Geholt werden die direkten Dateiadressen über die kostenlose Piped-Schnittstelle
+(`/streams/<kennung>`). Der Download läuft danach direkt vom Dateiserver – keine
+Werbeseiten, kein Konto, kein Schlüssel.
+
+Grenzen, die die App offen anzeigt statt zu verschweigen:
+
+- Liefert die Quelle keine reine Tonspur, sagt die App das und schaltet „Herunterladen" ab.
+  Dann bleibt der Weg über das MP4.
+- Eine unbekannte Dateigröße wird nicht als „0 kB" angezeigt, sondern weggelassen.
+- Ist die Abfrage nicht erreichbar, sagt die App das – sie rät keine Adresse.
