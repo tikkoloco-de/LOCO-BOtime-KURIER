@@ -521,3 +521,31 @@ body.musik #musik-bar { display: flex; }
 .short-karte .sk-dauer { position: absolute; top: 8px; right: 8px; padding: 2px 7px;
   border-radius: 999px; background: rgba(0,0,0,.72); color: #fff; font-size: 10.5px;
   font-weight: 700; letter-spacing: .3px; }
+
+/* ---------- YouTube-Karte statt eingebettetem Player (Fehler 153) ---------- */
+.yt-karte { display: flex; gap: 14px; align-items: stretch; background: #101a2b;
+  border-radius: 16px; overflow: hidden; max-width: 760px; }
+.yt-karte img { width: 45%; max-width: 320px; object-fit: cover; display: block; flex: none; }
+.yt-karte .yt-text { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px;
+  justify-content: center; min-width: 0; }
+.yt-karte h4 { margin: 0; font-size: 14px; line-height: 1.35; color: #fff; text-transform: none;
+  letter-spacing: 0; }
+.yt-karte .kino-hinweis { margin: 0; }
+.yt-los { display: inline-block; align-self: flex-start; margin-top: 4px; padding: 10px 16px;
+  border-radius: 999px; background: #ff0033; color: #fff; font-size: 13px; font-weight: 700;
+  text-decoration: none; }
+.yt-los:hover { background: #d10029; }
+.yt-karte.hoch { flex-direction: column; max-width: 360px; }
+.yt-karte.hoch img { width: 100%; max-width: none; aspect-ratio: 16 / 9; }
+
+/* Symbole auf den Karten */
+.sk-yt { position: absolute; top: 8px; left: 8px; width: 24px; height: 24px; border-radius: 50%;
+  background: #ff0033; color: #fff; font-size: 10px; display: flex; align-items: center;
+  justify-content: center; }
+.kino-karte .kk-yt { display: block; padding: 0 9px 10px; font-size: 10.5px; font-weight: 700;
+  color: #ff5c7a; text-align: left; }
+
+@media (max-width: 640px) {
+  .yt-karte { flex-direction: column; }
+  .yt-karte img { width: 100%; max-width: none; aspect-ratio: 16 / 9; }
+}
