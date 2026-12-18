@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "18.12.2026 16:28"
+    "stand": "18.12.2026 17:24"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "18.12.2026 16:28",
+      "stand": "18.12.2026 17:24",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -147,27 +147,17 @@
       ],
       "epic": [
         {
-          "titel": "My Time at Sandrock",
-          "typ": "Geschenk im Spiel",
-          "wert": "",
-          "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
-          "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
-          "bis": "18.12. 17:00",
-          "bis_iso": "2026-12-18T16:00:00+00:00"
-        }
-      ],
-      "gog": [],
-      "naechste": [
-        {
           "titel": "PlateUp!",
           "typ": "Geschenk im Spiel",
           "wert": "",
           "url": "https://store.epicgames.com/p/plateup-a99631?lang=de",
-          "bild": "",
-          "ab": "18.12. 17:00",
-          "ab_iso": "2026-12-18T16:00:00+00:00",
-          "store": "Epic Games Store"
-        },
+          "bild": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png?w=400&h=225&quality=medium&resize=1",
+          "bis": "19.12. 17:00",
+          "bis_iso": "2026-12-19T16:00:00+00:00"
+        }
+      ],
+      "gog": [],
+      "naechste": [
         {
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
@@ -182,52 +172,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.245.929",
+          "spieler": "1.175.989",
           "hoch": "1.263.672"
         },
         {
           "name": "Dota 2",
-          "spieler": "801.760",
-          "hoch": "801.760"
+          "spieler": "806.872",
+          "hoch": "808.060"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "766.324",
+          "spieler": "594.467",
           "hoch": "831.914"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "455.658",
+          "spieler": "481.861",
           "hoch": "524.868"
         },
         {
           "name": "ROB RUN",
-          "spieler": "276.958",
+          "spieler": "312.991",
           "hoch": "368.985"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "207.470",
-          "hoch": "209.366"
+          "spieler": "204.633",
+          "hoch": "207.749"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "187.051",
+          "spieler": "147.304",
           "hoch": "199.777"
         },
         {
-          "name": "War Thunder",
-          "spieler": "113.583",
-          "hoch": "114.152"
-        },
-        {
           "name": "Team Fortress 2",
-          "spieler": "104.973",
+          "spieler": "109.127",
           "hoch": "119.528"
         },
         {
+          "name": "War Thunder",
+          "spieler": "106.279",
+          "hoch": "114.152"
+        },
+        {
           "name": "AION 2",
-          "spieler": "89.304",
+          "spieler": "89.788",
           "hoch": "95.113"
         }
       ],
@@ -435,7 +425,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "18.12.2026 16:28",
+    "stand": "18.12.2026 17:24",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -482,27 +472,17 @@
     ],
     "epic": [
       {
-        "titel": "My Time at Sandrock",
-        "typ": "Geschenk im Spiel",
-        "wert": "",
-        "url": "https://store.epicgames.com/p/my-time-at-sandrock?lang=de",
-        "bild": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5?w=400&h=225&quality=medium&resize=1",
-        "bis": "18.12. 17:00",
-        "bis_iso": "2026-12-18T16:00:00+00:00"
-      }
-    ],
-    "gog": [],
-    "naechste": [
-      {
         "titel": "PlateUp!",
         "typ": "Geschenk im Spiel",
         "wert": "",
         "url": "https://store.epicgames.com/p/plateup-a99631?lang=de",
-        "bild": "",
-        "ab": "18.12. 17:00",
-        "ab_iso": "2026-12-18T16:00:00+00:00",
-        "store": "Epic Games Store"
-      },
+        "bild": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png?w=400&h=225&quality=medium&resize=1",
+        "bis": "19.12. 17:00",
+        "bis_iso": "2026-12-19T16:00:00+00:00"
+      }
+    ],
+    "gog": [],
+    "naechste": [
       {
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
@@ -517,52 +497,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.245.929",
+        "spieler": "1.175.989",
         "hoch": "1.263.672"
       },
       {
         "name": "Dota 2",
-        "spieler": "801.760",
-        "hoch": "801.760"
+        "spieler": "806.872",
+        "hoch": "808.060"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "766.324",
+        "spieler": "594.467",
         "hoch": "831.914"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "455.658",
+        "spieler": "481.861",
         "hoch": "524.868"
       },
       {
         "name": "ROB RUN",
-        "spieler": "276.958",
+        "spieler": "312.991",
         "hoch": "368.985"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "207.470",
-        "hoch": "209.366"
+        "spieler": "204.633",
+        "hoch": "207.749"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "187.051",
+        "spieler": "147.304",
         "hoch": "199.777"
       },
       {
-        "name": "War Thunder",
-        "spieler": "113.583",
-        "hoch": "114.152"
-      },
-      {
         "name": "Team Fortress 2",
-        "spieler": "104.973",
+        "spieler": "109.127",
         "hoch": "119.528"
       },
       {
+        "name": "War Thunder",
+        "spieler": "106.279",
+        "hoch": "114.152"
+      },
+      {
         "name": "AION 2",
-        "spieler": "89.304",
+        "spieler": "89.788",
         "hoch": "95.113"
       }
     ],
