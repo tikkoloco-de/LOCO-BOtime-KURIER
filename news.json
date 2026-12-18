@@ -3,8 +3,8 @@
     "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
-    "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "18.12.2026 19:26"
+    "aufhaenger": "Gratis: HITMAN WOA - The Undying Pack (statt 4,99 €)",
+    "stand": "18.12.2026 20:32"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,8 +100,22 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "18.12.2026 19:26",
+      "stand": "18.12.2026 20:32",
       "steam": [
+        {
+          "titel": "HITMAN WOA - The Undying Pack",
+          "typ": "Zum Behalten",
+          "wert": "4,99 €",
+          "url": "https://store.steampowered.com/app/2828470",
+          "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/77b50322bfc89aa830e2088da3b2e19862b21aa5/header.jpg?t=1796407626",
+          "bis": "",
+          "bis_iso": "",
+          "screens": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_eb997b050b367912efb5a6d4429ed30ea8407338.1920x1080.jpg?t=1796407626",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_9853fd90567fdcb1fc3a183b4803bfb488f59f74.1920x1080.jpg?t=1796407626",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_fca431368bb1d9575cceb46823cc126ef0b8e955.1920x1080.jpg?t=1796407626"
+          ]
+        },
         {
           "titel": "The Holiday Express",
           "typ": "Zum Behalten",
@@ -157,20 +171,6 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d/ss_5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d.1920x1080.jpg?t=1794565828",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/aafd9a9042b0d1d53d3da55ce24865f75e577ec6/ss_aafd9a9042b0d1d53d3da55ce24865f75e577ec6.1920x1080.jpg?t=1794565828"
           ]
-        },
-        {
-          "titel": "HITMAN WOA - The Undying Pack",
-          "typ": "Zum Behalten",
-          "bis": "",
-          "bis_iso": "",
-          "wert": "4,99€",
-          "url": "https://store.steampowered.com/app/2828470",
-          "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/77b50322bfc89aa830e2088da3b2e19862b21aa5/header.jpg?t=1796407626",
-          "screens": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_eb997b050b367912efb5a6d4429ed30ea8407338.1920x1080.jpg?t=1796407626",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_9853fd90567fdcb1fc3a183b4803bfb488f59f74.1920x1080.jpg?t=1796407626",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_fca431368bb1d9575cceb46823cc126ef0b8e955.1920x1080.jpg?t=1796407626"
-          ]
         }
       ],
       "epic": [
@@ -200,53 +200,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.133.553",
+          "spieler": "1.130.663",
           "hoch": "1.263.672"
         },
         {
           "name": "Dota 2",
-          "spieler": "732.619",
+          "spieler": "730.517",
           "hoch": "808.060"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "511.708",
+          "spieler": "523.697",
           "hoch": "524.868"
         },
         {
           "name": "ROB RUN",
-          "spieler": "365.217",
-          "hoch": "368.985"
+          "spieler": "380.715",
+          "hoch": "380.715"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "323.055",
+          "spieler": "261.625",
           "hoch": "831.914"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "197.743",
+          "spieler": "196.167",
           "hoch": "207.749"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "116.738",
-          "hoch": "119.528"
-        },
-        {
-          "name": "War Thunder",
-          "spieler": "91.882",
-          "hoch": "114.152"
+          "spieler": "116.195",
+          "hoch": "118.037"
         },
         {
           "name": "AION 2",
-          "spieler": "90.175",
+          "spieler": "90.021",
           "hoch": "95.113"
         },
         {
-          "name": "Apex Legends™",
-          "spieler": "84.345",
-          "hoch": "199.777"
+          "name": "War Thunder",
+          "spieler": "88.418",
+          "hoch": "114.152"
+        },
+        {
+          "name": "Warframe",
+          "spieler": "71.003",
+          "hoch": "85.207"
         }
       ],
       "quellen": [
@@ -453,8 +453,22 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "18.12.2026 19:26",
+    "stand": "18.12.2026 20:32",
     "steam": [
+      {
+        "titel": "HITMAN WOA - The Undying Pack",
+        "typ": "Zum Behalten",
+        "wert": "4,99 €",
+        "url": "https://store.steampowered.com/app/2828470",
+        "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/77b50322bfc89aa830e2088da3b2e19862b21aa5/header.jpg?t=1796407626",
+        "bis": "",
+        "bis_iso": "",
+        "screens": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_eb997b050b367912efb5a6d4429ed30ea8407338.1920x1080.jpg?t=1796407626",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_9853fd90567fdcb1fc3a183b4803bfb488f59f74.1920x1080.jpg?t=1796407626",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_fca431368bb1d9575cceb46823cc126ef0b8e955.1920x1080.jpg?t=1796407626"
+        ]
+      },
       {
         "titel": "The Holiday Express",
         "typ": "Zum Behalten",
@@ -510,20 +524,6 @@
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d/ss_5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d.1920x1080.jpg?t=1794565828",
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/aafd9a9042b0d1d53d3da55ce24865f75e577ec6/ss_aafd9a9042b0d1d53d3da55ce24865f75e577ec6.1920x1080.jpg?t=1794565828"
         ]
-      },
-      {
-        "titel": "HITMAN WOA - The Undying Pack",
-        "typ": "Zum Behalten",
-        "bis": "",
-        "bis_iso": "",
-        "wert": "4,99€",
-        "url": "https://store.steampowered.com/app/2828470",
-        "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/77b50322bfc89aa830e2088da3b2e19862b21aa5/header.jpg?t=1796407626",
-        "screens": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_eb997b050b367912efb5a6d4429ed30ea8407338.1920x1080.jpg?t=1796407626",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_9853fd90567fdcb1fc3a183b4803bfb488f59f74.1920x1080.jpg?t=1796407626",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/ss_fca431368bb1d9575cceb46823cc126ef0b8e955.1920x1080.jpg?t=1796407626"
-        ]
       }
     ],
     "epic": [
@@ -553,53 +553,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.133.553",
+        "spieler": "1.130.663",
         "hoch": "1.263.672"
       },
       {
         "name": "Dota 2",
-        "spieler": "732.619",
+        "spieler": "730.517",
         "hoch": "808.060"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "511.708",
+        "spieler": "523.697",
         "hoch": "524.868"
       },
       {
         "name": "ROB RUN",
-        "spieler": "365.217",
-        "hoch": "368.985"
+        "spieler": "380.715",
+        "hoch": "380.715"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "323.055",
+        "spieler": "261.625",
         "hoch": "831.914"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "197.743",
+        "spieler": "196.167",
         "hoch": "207.749"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "116.738",
-        "hoch": "119.528"
-      },
-      {
-        "name": "War Thunder",
-        "spieler": "91.882",
-        "hoch": "114.152"
+        "spieler": "116.195",
+        "hoch": "118.037"
       },
       {
         "name": "AION 2",
-        "spieler": "90.175",
+        "spieler": "90.021",
         "hoch": "95.113"
       },
       {
-        "name": "Apex Legends™",
-        "spieler": "84.345",
-        "hoch": "199.777"
+        "name": "War Thunder",
+        "spieler": "88.418",
+        "hoch": "114.152"
+      },
+      {
+        "name": "Warframe",
+        "spieler": "71.003",
+        "hoch": "85.207"
       }
     ],
     "quellen": [
