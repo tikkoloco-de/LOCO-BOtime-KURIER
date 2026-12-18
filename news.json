@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "18.12.2026 15:35"
+    "stand": "18.12.2026 16:28"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "18.12.2026 15:35",
+      "stand": "18.12.2026 16:28",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -159,66 +159,76 @@
       "gog": [],
       "naechste": [
         {
+          "titel": "PlateUp!",
+          "typ": "Geschenk im Spiel",
+          "wert": "",
+          "url": "https://store.epicgames.com/p/plateup-a99631?lang=de",
+          "bild": "",
+          "ab": "18.12. 17:00",
+          "ab_iso": "2026-12-18T16:00:00+00:00",
+          "store": "Epic Games Store"
+        },
+        {
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
           "wert": "",
           "url": "",
           "bild": "",
-          "ab": "18.12. 17:00",
-          "ab_iso": "2026-12-18T16:00:00+00:00",
+          "ab": "19.12. 17:00",
+          "ab_iso": "2026-12-19T16:00:00+00:00",
           "store": "Epic Games Store"
         }
       ],
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.254.811",
-          "hoch": "1.254.811"
-        },
-        {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "831.787",
-          "hoch": "831.914"
+          "spieler": "1.245.929",
+          "hoch": "1.263.672"
         },
         {
           "name": "Dota 2",
-          "spieler": "758.983",
-          "hoch": "769.697"
+          "spieler": "801.760",
+          "hoch": "801.760"
+        },
+        {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "766.324",
+          "hoch": "831.914"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "425.500",
+          "spieler": "455.658",
           "hoch": "524.868"
         },
         {
-          "name": "Bongo Cat",
-          "spieler": "207.563",
-          "hoch": "211.267"
-        },
-        {
-          "name": "Apex Legends™",
-          "spieler": "199.777",
-          "hoch": "199.777"
-        },
-        {
           "name": "ROB RUN",
-          "spieler": "181.651",
+          "spieler": "276.958",
           "hoch": "368.985"
         },
         {
-          "name": "Team Fortress 2",
-          "spieler": "118.037",
-          "hoch": "119.528"
+          "name": "Bongo Cat",
+          "spieler": "207.470",
+          "hoch": "209.366"
+        },
+        {
+          "name": "Apex Legends™",
+          "spieler": "187.051",
+          "hoch": "199.777"
         },
         {
           "name": "War Thunder",
-          "spieler": "112.715",
-          "hoch": "112.715"
+          "spieler": "113.583",
+          "hoch": "114.152"
         },
         {
-          "name": "Delta Force",
-          "spieler": "90.387",
-          "hoch": "90.487"
+          "name": "Team Fortress 2",
+          "spieler": "104.973",
+          "hoch": "119.528"
+        },
+        {
+          "name": "AION 2",
+          "spieler": "89.304",
+          "hoch": "95.113"
         }
       ],
       "quellen": [
@@ -425,7 +435,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "18.12.2026 15:35",
+    "stand": "18.12.2026 16:28",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -484,66 +494,76 @@
     "gog": [],
     "naechste": [
       {
+        "titel": "PlateUp!",
+        "typ": "Geschenk im Spiel",
+        "wert": "",
+        "url": "https://store.epicgames.com/p/plateup-a99631?lang=de",
+        "bild": "",
+        "ab": "18.12. 17:00",
+        "ab_iso": "2026-12-18T16:00:00+00:00",
+        "store": "Epic Games Store"
+      },
+      {
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
         "wert": "",
         "url": "",
         "bild": "",
-        "ab": "18.12. 17:00",
-        "ab_iso": "2026-12-18T16:00:00+00:00",
+        "ab": "19.12. 17:00",
+        "ab_iso": "2026-12-19T16:00:00+00:00",
         "store": "Epic Games Store"
       }
     ],
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.254.811",
-        "hoch": "1.254.811"
-      },
-      {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "831.787",
-        "hoch": "831.914"
+        "spieler": "1.245.929",
+        "hoch": "1.263.672"
       },
       {
         "name": "Dota 2",
-        "spieler": "758.983",
-        "hoch": "769.697"
+        "spieler": "801.760",
+        "hoch": "801.760"
+      },
+      {
+        "name": "PUBG: BATTLEGROUNDS",
+        "spieler": "766.324",
+        "hoch": "831.914"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "425.500",
+        "spieler": "455.658",
         "hoch": "524.868"
       },
       {
-        "name": "Bongo Cat",
-        "spieler": "207.563",
-        "hoch": "211.267"
-      },
-      {
-        "name": "Apex Legends™",
-        "spieler": "199.777",
-        "hoch": "199.777"
-      },
-      {
         "name": "ROB RUN",
-        "spieler": "181.651",
+        "spieler": "276.958",
         "hoch": "368.985"
       },
       {
-        "name": "Team Fortress 2",
-        "spieler": "118.037",
-        "hoch": "119.528"
+        "name": "Bongo Cat",
+        "spieler": "207.470",
+        "hoch": "209.366"
+      },
+      {
+        "name": "Apex Legends™",
+        "spieler": "187.051",
+        "hoch": "199.777"
       },
       {
         "name": "War Thunder",
-        "spieler": "112.715",
-        "hoch": "112.715"
+        "spieler": "113.583",
+        "hoch": "114.152"
       },
       {
-        "name": "Delta Force",
-        "spieler": "90.387",
-        "hoch": "90.487"
+        "name": "Team Fortress 2",
+        "spieler": "104.973",
+        "hoch": "119.528"
+      },
+      {
+        "name": "AION 2",
+        "spieler": "89.304",
+        "hoch": "95.113"
       }
     ],
     "quellen": [
