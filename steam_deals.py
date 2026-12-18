@@ -2,7 +2,7 @@
 
 Wird von generate_news.py importiert. Liefert ein dict mit:
   stand      - Zeitstempel der Abfrage (Europe/Berlin)
-  steam      - [{titel, typ, bis, bis_iso, wert, url, bild}]
+  steam      - [{titel, typ, bis, bis_iso, wert, url, bild, screens}]
   epic       - [{titel, typ, bis, bis_iso, wert, url, bild}]
   gog        - [{titel, typ, bis, bis_iso, wert, url, bild}]
   naechste   - [{titel, typ, ab, ab_iso, store}]
@@ -121,6 +121,46 @@ def _parse_f2p(html):
     return out[:10]
 
 
+def _steam_appid(url):
+    m = re.search(r"store\.steampowered\.com/app/(\d+)", url or "")
+    return m.group(1) if m else ""
+
+
+def _steam_bilder(appid):
+    """Titelbild und echte Spielscreenshots aus der offiziellen Steam-API."""
+    try:
+        r = requests.get("https://store.steampowered.com/api/appdetails?appids=" + appid +
+                         "&l=german&filters=basic,screenshots", headers=HEADERS, timeout=TIMEOUT)
+        daten = (r.json() or {}).get(appid, {}).get("data") or {}
+        if not daten:
+            return "", []
+        kopf = daten.get("header_image") or ""
+        shots = [s.get("path_full") for s in (daten.get("screenshots") or []) if s.get("path_full")]
+        return kopf, shots[:3]
+    except Exception as ex:
+        print("Steam-Bilder nicht ladbar:", type(ex).__name__)
+        return "", []
+
+
+def bilder_nachbessern(daten):
+    """Fuer alle Steam-Aktionen Titelbild + Screenshots holen (max. 12 Abfragen)."""
+    zaehler = 0
+    for eintrag in daten.get("steam", []):
+        appid = _steam_appid(eintrag.get("url"))
+        if not appid:
+            continue
+        if zaehler >= 12:
+            break
+        kopf, shots = _steam_bilder(appid)
+        zaehler += 1
+        if kopf:
+            eintrag["bild"] = kopf
+        if shots:
+            eintrag["screens"] = shots
+    if zaehler:
+        print(f"steam-bilder: {zaehler} Aktionen mit Titelbild/Screenshots")
+
+
 def hole_gratis_spiele():
     jetzt_berlin = datetime.now(ZoneInfo("Europe/Berlin"))
     daten = {
@@ -170,6 +210,7 @@ def hole_gratis_spiele():
     except Exception as ex:
         print("Steam-Store nicht ladbar:", ex)
 
+    bilder_nachbessern(daten)
     return daten
 
 
