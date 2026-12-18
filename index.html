@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- YouTube braucht eine Herkunft, sonst Fehler 153 im eingebetteten Player -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>LOCO BOTime KURIER</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" href="icon-512.png">
@@ -133,6 +135,13 @@
     .free-store:first-child { margin-top: 4px; }
     .free-item { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #1e293b; }
     .free-item:last-child { border-bottom: 0; }
+    .free-item.mit-bild { display: block; }
+    .free-item.mit-bild .fi-kopf { display: flex; gap: 12px; align-items: flex-start; }
+    .fi-gross { width: 100%; aspect-ratio: 460 / 215; object-fit: cover; border-radius: 10px;
+      margin-bottom: 10px; background: #0f172a; display: block; }
+    .fi-screens { display: flex; gap: 6px; margin-top: 8px; overflow-x: auto; padding-bottom: 2px; }
+    .fi-screens img { width: 128px; height: 72px; object-fit: cover; border-radius: 8px;
+      flex: 0 0 auto; cursor: zoom-in; background: #0f172a; }
     .free-item img { width: 84px; height: 47px; object-fit: cover; border-radius: 6px; flex: 0 0 auto; background: #0f172a; }
     .free-item .fi-body { min-width: 0; flex: 1 1 auto; }
     .free-item .fi-title { font-size: 15px; font-weight: 600; color: #fff; margin: 0 0 4px; line-height: 1.35; }
@@ -158,9 +167,9 @@
     /* ===== Zusammenlegung: Wetter, Radio, Fahrzeug-Modus, Navigation ===== */
     #splash { position: fixed; inset: 0; z-index: 9000; display: flex; flex-direction: column;
       align-items: center; justify-content: center; gap: 10px;
-      background: radial-gradient(circle at center, #1a2634 0%, var(--bg) 85%);
+      background: #0d1420 url("splash-1080x1920.png") center / cover no-repeat;
       transition: opacity .45s ease, visibility .45s ease; }
-    #splash.weg { opacity: 0; visibility: hidden; pointer-events: none; }
+    #splash.weg { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
     #splash .s-titel { font-size: 20px; font-weight: 800; letter-spacing: 1px; color: #fff; }
     #splash .s-sub { font-size: 12px; color: #90caf9; }
     .cockpit { padding: 12px 16px 0; max-width: 720px; margin: 0 auto; }
@@ -186,6 +195,14 @@
     .wdot { display: block; width: 10px; height: 10px; border-radius: 50%; margin: 3px auto; }
     .f3d .fd .t { color: #fff; font-weight: 700; }
     .f3d .fd .r { color: var(--muted); font-size: 10px; display: block; margin-top: 2px; }
+    .gezeiten { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin: 8px 0 2px; }
+    .gz { font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+      border: 1px solid var(--line2); color: var(--text); background: color-mix(in srgb, var(--text) 7%, transparent); }
+    .gz.hw { border-color: #38bdf8; color: #38bdf8; }
+    .gz.nw { border-color: #a78bfa; color: #a78bfa; }
+    .gz.jetzt { background: var(--accent); color: #07101c; border-color: var(--accent); }
+    .gz-lbl { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; width: 100%; }
+    .gz-lnk { font-size: 11px; color: var(--muted); text-decoration: underline; }
     .warnung { background: rgba(211,47,47,.18); border: 1px solid #d32f2f; border-radius: 8px;
       padding: 8px 10px; font-size: 12px; color: #ffcdd2; margin-bottom: 8px; }
     .modus { display: flex; background: var(--card); border-radius: 12px; padding: 4px; margin-bottom: 12px; border: 1px solid #1e293b; }
@@ -201,13 +218,51 @@
     .navbox .go { border: none; border-radius: 8px; padding: 0 14px; font-weight: 700; font-size: 13px;
       color: #fff; background: #1565c0; cursor: pointer; min-height: 40px; white-space: nowrap; }
     .navbox .go.bike { background: #2e7d32; }
-    .radbox { background: var(--card); border-radius: 12px; padding: 12px; margin-bottom: 12px; border: 1px solid #1e293b; }
+    .mic-btn { background: color-mix(in srgb, var(--card) 70%, transparent); color: var(--accent);
+      border: 1px solid var(--line2); border-radius: 10px; padding: 0 12px; font-size: 12px;
+      font-weight: 700; cursor: pointer; flex: none; min-height: 40px; }
+    .mic-btn.listening { background: #e11d48; color: #fff; border-color: #e11d48;
+      animation: mic-puls .9s ease-in-out infinite; }
+    @keyframes mic-puls { 0%,100% { opacity: 1; } 50% { opacity: .55; } }
+    .tts-btn { background: color-mix(in srgb, var(--text) 8%, transparent); border: 1px solid var(--line2);
+      color: var(--accent); width: 100%; padding: 10px; border-radius: 12px; font-size: 13px;
+      font-weight: 700; cursor: pointer; margin-top: 10px; font-family: inherit; }
+    .tts-btn.spricht { background: var(--accent); color: #07101c; border-color: var(--accent); }
+    .mehr-btn { display: block; width: 100%; margin: 10px 0 0; padding: 10px; border-radius: 12px;
+      background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent);
+      border: 1px dashed color-mix(in srgb, var(--accent) 45%, transparent);
+      font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .mehr-btn:hover { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+    /* mydealz: Top-Angebote mit Filter */
+    .mz-kopf { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .mz-kopf a { font-size: 11.5px; color: #f97316; font-weight: 700; text-decoration: none; }
+    .filter-bar { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 4px; }
+    .filter-btn { background: color-mix(in srgb, var(--text) 8%, transparent); color: var(--text);
+      border: 1px solid var(--line2); padding: 6px 11px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .filter-btn.active { background: #f97316; color: #fff; border-color: #f97316; }
+    .temp-badge { display: inline-block; background: rgba(249,115,22,.14); color: #fb923c;
+      border: 1px solid rgba(249,115,22,.45); font-weight: 800; font-size: 11px;
+      padding: 1px 7px; border-radius: 6px; }
+    .mz-zeile { display: grid; grid-template-columns: 26px 1fr auto; gap: 10px;
+      align-items: start; padding: 11px 0; border-top: 1px solid var(--line); }
+    .mz-zeile:first-child { border-top: none; }
+    .mz-rang { font-size: 15px; font-weight: 800; color: #f97316; font-variant-numeric: tabular-nums; }
+    .mz-titel { font-size: 13.5px; line-height: 1.4; color: var(--text); margin: 3px 0 0; }
+    .mz-meta { font-size: 11px; color: var(--muted); margin-top: 3px; }
+    .mz-aktion { text-align: right; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+    .mz-preis { font-size: 13px; font-weight: 800; color: #f97316; white-space: nowrap; }
+    .mz-los { background: #f97316; color: #fff; text-decoration: none; font-size: 11.5px;
+      font-weight: 700; padding: 6px 10px; border-radius: 8px; white-space: nowrap; }
+    .mz-leer { color: var(--muted); font-size: 13px; padding: 10px 0; }
+    .radbox { background: var(--card); border-radius: 12px; padding: 12px; margin-bottom: 12px;
+      border: 1px solid #1e293b; border-left: 4px solid var(--accent); }
     .radbox .kopf { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;
       font-size: 12px; font-weight: 700; color: #90caf9; text-transform: uppercase; letter-spacing: .04em; }
     .radgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .radbtn { background: #1e293b; color: var(--text); border: 1px solid #334155; border-radius: 9px;
       padding: 10px 8px; font-size: 12px; font-weight: 700; cursor: pointer; min-height: 40px; }
-    .radbtn.on { background: var(--accent); color: #0b111e; border-color: var(--accent); }
+    .radbtn.on { background: var(--accent); color: #07101c; border-color: var(--accent); font-weight: 800; }
     .fab { position: fixed; bottom: calc(18px + env(safe-area-inset-bottom)); right: 18px; z-index: 40;
       background: #25D366; color: #fff; border: none; border-radius: 50px; padding: 13px 18px;
       font-size: 14px; font-weight: 800; box-shadow: 0 4px 16px rgba(0,0,0,.6); cursor: pointer; }
@@ -219,14 +274,16 @@
     body.hell .wsuche input, body.hell .navbox input { background: #fff; color: #0f172a; }
     body.hell .radbtn { background: #eef2f7; color: #1e293b; }
   </style>
+  <link rel="stylesheet" href="themes.css">
+  <link rel="stylesheet" href="feinschliff.css">
 </head>
 <body>
 
 
   <div id="splash" aria-hidden="true">
-    <img src="icon-512.png" alt="" style="width:96px;height:96px;border-radius:50%;border:3px solid var(--accent);object-fit:cover" onerror="this.remove()">
-    <div class="s-titel">LOCO BOTime KURIER</div>
-    <div class="s-sub">Ostfriesland Live-System startet …</div>
+    <!-- Splash-Bild 1080x1920 liegt hinter dem Starttext (siehe CSS #splash) -->
+    <div class="s-titel" style="margin-top:auto">LOCO BOTime KURIER</div>
+    <div class="s-sub" style="margin-bottom:auto">Ostfriesland Live-System startet …</div>
   </div>
 
   <div class="progress" id="progress"></div>
@@ -254,6 +311,7 @@
     <button class="tbtn" id="btn-suche" onclick="openPage(8)">Suche</button>
     <button class="tbtn" id="btn-merk" onclick="openPage(9)">★ Gemerkt <span id="merk-count">0</span></button>
     <button class="tbtn" id="btn-verlauf" onclick="openPage(10)">Verlauf</button>
+    <button class="tbtn" id="btn-kino" onclick="kinoAuf()" title="YouTube-Suche mit Vollbild">Kino</button>
     <button class="tbtn" id="btn-hell" onclick="tglHell()">Hell</button>
     <button class="tbtn" id="btn-gross" onclick="tglGross()">A+</button>
     <button class="tbtn" onclick="teilen()">↗ Teilen</button>
@@ -262,6 +320,18 @@
 
   <!-- ===== Cockpit: Wetter Norden, Fahrzeug-Modus, Navigation, Radio ===== -->
   <div class="cockpit" id="cockpit">
+    <!-- Live-Radio zuerst: oben im Cockpit, ohne Scrollen erreichbar -->
+    <div class="radbox">
+      <div class="kopf"><span>Live-Radio</span><span id="rad-status" style="color:var(--muted);font-weight:400">aus</span></div>
+      <div class="radgrid">
+        <button class="radbtn" data-url="https://stream.radio-nordseewelle.de/alt_whv/mp3-128/stream" onclick="radioSpielen(this)">Radio Nordseewelle</button>
+        <button class="radbtn" data-url="https://listen.technobase.fm/tunein-mp3" onclick="radioSpielen(this)">Technobase.FM</button>
+        <button class="radbtn" data-url="https://icecast.ndr.de/ndr/ndr1niedersachsen/oldenburg/mp3/128/stream.mp3" onclick="radioSpielen(this)">NDR 1 Oldenburg</button>
+        <button class="radbtn" data-url="https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3" onclick="radioSpielen(this)">NDR 2 NDS</button>
+        <button class="radbtn" data-url="https://icecast.ndr.de/ndr/ndrinfo/live/mp3/128/stream.mp3" onclick="radioSpielen(this)">NDR Info</button>
+        <button class="radbtn" data-url="https://icecast.ndr.de/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3" onclick="radioSpielen(this)">NDR 1 Hannover</button>
+      </div>
+    </div>
     <div class="wbox">
       <div class="whead">
         <span id="w-titel">WETTER NORDEN (DWD-MODELL)</span>
@@ -278,6 +348,7 @@
         <div class="dncard"><span class="lbl">Heute Nacht</span><span class="tmp" id="w-nacht-temp">-- °C</span><span class="sub" id="w-nacht-sub">Lade …</span></div>
       </div>
       <div class="f3d" id="w-3tage"></div>
+      <div class="gezeiten" id="w-gezeiten" style="display:none"></div>
     </div>
 
     <div class="modus">
@@ -289,26 +360,68 @@
       <h3>Schnell-Navigation</h3>
       <div class="row">
         <input id="nav-ziel" type="text" placeholder="Zieladresse (z. B. Neuer Weg 1, Norden)" onkeydown="if(event.key==='Enter')navigiere()">
+        <button class="mic-btn" id="mic-nav-btn" onclick="startVoiceAddress()" title="Zieladresse einsprechen" aria-label="Zieladresse einsprechen">Mikro</button>
         <button class="go" id="nav-go" onclick="navigiere()">Route</button>
       </div>
     </div>
 
-    <div class="radbox">
-      <div class="kopf"><span>Live-Radio</span><span id="rad-status" style="color:var(--muted);font-weight:400">aus</span></div>
-      <div class="radgrid">
-        <button class="radbtn" data-url="https://stream.radio-nordseewelle.de/alt_whv/mp3-128/stream" onclick="radioSpielen(this)">Radio Nordseewelle</button>
-        <button class="radbtn" data-url="https://listen.technobase.fm/tunein-mp3" onclick="radioSpielen(this)">Technobase.FM</button>
-        <button class="radbtn" data-url="https://icecast.ndr.de/ndr/ndr1niedersachsen/oldenburg/mp3/128/stream.mp3" onclick="radioSpielen(this)">NDR 1 Oldenburg</button>
-        <button class="radbtn" data-url="https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3" onclick="radioSpielen(this)">NDR 2 NDS</button>
-        <button class="radbtn" data-url="https://icecast.ndr.de/ndr/ndrinfo/live/mp3/128/stream.mp3" onclick="radioSpielen(this)">NDR Info</button>
-        <button class="radbtn" data-url="https://icecast.ndr.de/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3" onclick="radioSpielen(this)">NDR 1 Hannover</button>
-      </div>
-    </div>
+  </div>
+
+  <div id="viz" aria-hidden="true"></div>
+
+  <div id="musik-bar" aria-live="polite">
+    <span class="mb-punkt"></span>
+    <span class="mb-txt" id="mb-txt">Radio läuft</span>
+    <button onclick="musikStopp()" title="Radio stoppen">Stopp</button>
   </div>
 
   <button class="fab" onclick="dispoWhatsApp()" title="Disposition über WhatsApp">Dispo</button>
 
   <main id="app-content"></main>
+
+  <nav class="bottomnav" role="navigation" aria-label="Hauptnavigation">
+    <button data-seite="1" onclick="openPage(1)" class="aktiv"><span class="bn-zeichen">1</span>Titel</button>
+    <button data-seite="2" onclick="openPage(2)"><span class="bn-zeichen">2</span>Welt</button>
+    <button data-seite="3" onclick="openPage(3)"><span class="bn-zeichen">3</span>Lokal</button>
+    <button data-seite="5" onclick="openPage(5)"><span class="bn-zeichen">5</span>Gaming</button>
+    <button data-seite="8" onclick="openPage(8)"><span class="bn-zeichen">?</span>Suche</button>
+  </nav>
+
+  <!-- Kino: YouTube-Suche mit Vollbild -->
+  <div id="kino" role="dialog" aria-modal="true" aria-label="Kino – YouTube">
+    <div class="kino-kopf">
+      <h3>KINO</h3>
+      <input id="kino-such" type="search" inputmode="search" placeholder="Filme, Serien, News suchen …"
+             onkeydown="if(event.key==='Enter'){event.preventDefault();kinoSuchen();}">
+      <button class="haupt" onclick="kinoSuchen()">Suchen</button>
+      <button class="dl-knopf" id="dl-knopf" onclick="dlUmschalten()"
+              title="Download von YouTube-Videos und Ton" aria-expanded="false">Download</button>
+      <button onclick="kinoZu()" title="Schließen">Schließen</button>
+    </div>
+
+    <!-- Download-Kopf: erscheint unter der Kopfzeile, wenn "Download" gedrückt ist.
+         Holt einen direkten Link zu Video oder Ton. Kein Umweg ueber fremde Download-Seiten. -->
+    <div class="dl-kopf" id="dl-kopf" hidden>
+      <div class="dl-zeile">
+        <input id="dl-url" type="url" inputmode="url" placeholder="YouTube-Link einfügen (youtube.com/watch?v=…)"
+               onkeydown="if(event.key==='Enter'){event.preventDefault();dlPruefen();}">
+        <button class="haupt" onclick="dlPruefen()">Prüfen</button>
+      </div>
+      <div class="dl-zeile">
+        <button class="dl-wahl aktiv" id="dl-video" onclick="dlArt('video', this)">Video (MP4)</button>
+        <button class="dl-wahl" id="dl-ton" onclick="dlArt('ton', this)">Ton (M4A)</button>
+        <button class="dl-los" id="dl-los" onclick="dlStarten()" disabled>Herunterladen</button>
+      </div>
+      <p class="dl-hinweis" id="dl-hinweis">Link einfügen, prüfen, dann herunterladen. Der Download läuft
+      direkt von YouTube – ohne Werbeseiten und ohne Konto.</p>
+    </div>
+    <div class="kino-tabs" role="tablist">
+      <button class="kino-tab aktiv" data-tab="filme" onclick="kinoTab('filme', this)">Kostenlose Filme</button>
+      <button class="kino-tab" data-tab="serien" onclick="kinoTab('serien', this)">Serien &amp; Dokus</button>
+      <button class="kino-tab" data-tab="news" onclick="kinoTab('news', this)">Kino-News</button>
+    </div>
+    <div class="kino-body" id="kino-body"></div>
+  </div>
 
   <footer>
     <strong>LOCO BOtime KURIER – nah dran. Klar im Blick.</strong><br><br>
@@ -421,6 +534,34 @@
     };
 
     const e = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])).replace(/&lt;br\s*\/?&gt;|\n/g, '<br>');
+
+    // Optiken: muessen vor themeLaden() stehen
+    const THEMES = [
+      { id: 'standard', name: 'Standard', farben: ['#0b111e', '#151f32', '#38bdf8'] },
+      { id: 'kawaii',   name: 'Kawaii',   farben: ['#fff5fa', '#ff7ab6', '#ffd9ec'] },
+      { id: 'cyberpunk',name: 'Cyberpunk',farben: ['#06060c', '#00f0ff', '#ff2bd6'] },
+      { id: 'retro',    name: 'Retro',    farben: ['#2b2118', '#ffb000', '#57402c'] },
+      { id: 'zeitung',  name: 'Zeitung',  farben: ['#f6f3ec', '#8a1c1c', '#ded7c9'] },
+      { id: 'ozean',    name: 'Ozean',    farben: ['#04212e', '#2dd4bf', '#073345'] }
+    ];
+    const THEME_KEY = 'kurier_optik';
+
+    // Kino-Konstanten: muessen vor den Kino-Funktionen stehen (sonst ReferenceError beim Klick)
+    // ACHTUNG: "listType=search" im iframe liefert seit 2025 den YouTube-Fehler 153
+    // (der Player verlangt ein echtes Video oder eine echte Playlist).
+    // Deshalb: echte Video-Kennungen ueber die kostenlose Piped-API holen.
+    const KINO_VIDEO = 'https://www.youtube-nocookie.com/embed/';
+    const KINO_YT_SUCHE = 'https://www.youtube.com/results?search_query=';
+    const PIPED = ['https://api.piped.private.coffee', 'https://pipedapi.adminforge.de'];
+    // Themen, die nach "kostenlos" klingen. Alles andere wird gesperrt.
+    const KINO_ERLAUBT = /(gratis|kostenlos|free|vollständig|komplett|top ?10|charts|hitmix|livestream|radio|podcast|doku|trailer|official|offiziell|open ?source)/i;
+    const KINO_GESPERRT = /(kaufen|kauf|leihen|mieten|kostenpflichtig|abo|premium|subscription|pay|shop|store)/i;
+
+    // Radio-Element: muss vor radioSpielen() und musikStopp() stehen
+    let radioEl = null;
+
+
+
     const tabs = () => [...document.querySelectorAll('.tab-btn')];
     let current = 1;
 
@@ -432,9 +573,14 @@
       document.querySelectorAll('.page').forEach(x => x.classList.remove('active'));
       tabs().forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
       p.classList.add('active');
-      btn.classList.add('active');
-      btn.setAttribute('aria-selected', 'true');
-      btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      if (btn) {
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      }
+      // Untere Navigation mitführen
+      document.querySelectorAll('.bottomnav button').forEach(b =>
+        b.classList.toggle('aktiv', Number(b.dataset.seite) === num));
       try { localStorage.setItem('kurier_tab', num); } catch (_) {}
       history.replaceState(null, '', '#s' + num);
       window.scrollTo(0, 0);
@@ -485,9 +631,20 @@
       if (s.wert) teile.push(`statt ${e(s.wert)}`);
       if (s.bis) teile.push(`bis <strong>${e(s.bis)}</strong>`);
       if (s.ab) teile.push(`ab <strong>${e(s.ab)}</strong>`);
-      const bild = s.bild ? `<img src="${e(s.bild)}" alt="" loading="lazy" onerror="this.remove()">` : '';
       const link = s.url ? ` <a href="${e(s.url)}" target="_blank" rel="noopener">Zum Store &rarr;</a>` : '';
-      return `<div class="free-item">${bild}<div class="fi-body"><p class="fi-title">${e(s.titel)}</p>
+      const screens = (s.screens || []).slice(0, 3);
+      // Mit echtem Titelbild: grosses Bild oben, Screenshots darunter.
+      // Sonst wie bisher: kleines Vorschaubild links.
+      if (s.bild) {
+        return `<div class="free-item mit-bild">
+          <img class="fi-gross" src="${e(s.bild)}" alt="${e(s.titel)}" loading="lazy" onerror="this.remove()">
+          <div class="fi-body"><p class="fi-title">${e(s.titel)}</p>
+            <p class="fi-meta">${chip}${teile.join(' · ') || 'kostenlos'}${link}</p>
+            ${screens.length ? `<div class="fi-screens">` + screens.map(u =>
+              `<img src="${e(u)}" alt="Screenshot ${e(s.titel)}" loading="lazy" onerror="this.remove()">`).join('') + `</div>` : ''}
+          </div></div>`;
+      }
+      return `<div class="free-item"><div class="fi-body"><p class="fi-title">${e(s.titel)}</p>
         <p class="fi-meta">${chip}${teile.join(' · ') || 'kostenlos'}${link}</p></div></div>`;
     }
 
@@ -1034,22 +1191,153 @@
       if (/^https?:\/\//.test(b)) return b;
       return '';
     }
+    // Kurze, stabile Kennung aus einem Text - fuer die Vorlese-Knoepfe
+    function hashCode(t) {
+      let h = 0;
+      for (let i = 0; i < t.length; i++) { h = (h << 5) - h + t.charCodeAt(i); h |= 0; }
+      return h;
+    }
+
+    // Text mit \n\n in echte Absaetze zerlegen (ausfuehrliche Meldungen)
+    function absaetzeHtml(text) {
+      return String(text || '').split(/\n\s*\n/).filter(x => x.trim())
+        .map(x => `<p>${e(x.trim())}</p>`).join('');
+    }
+
+    // "Ganze Meldung lesen": Rest einblenden, Knopf verschwindet
+    function meldungMehr(btn) {
+      const karte = btn.closest('.card');
+      const rest = karte && karte.querySelector('.mehr-text');
+      if (!rest) return;
+      rest.hidden = false;
+      btn.remove();
+    }
+
     function meldung(a, badge, zusatz) {
       const bild = bildUrl(a.bild);
       const lese = Math.max(1, Math.round(String(a.text || '').length / 900));
-      const absaetze = String(a.text || '').split(/\n{2,}|<br\s*\/?>/).filter(x => x.trim())
-        .map(p => `<p>${e(p)}</p>`).join('');
+      const teile = String(a.text || '').split(/\n{2,}|<br\s*\/?>/).filter(x => x.trim());
+      // Lange Meldungen: die ersten drei Absaetze stehen da, der Rest kommt auf Klick
+      const lang = teile.length > 4;
+      const sichtbar = lang ? teile.slice(0, 3) : teile;
+      const rest = lang ? teile.slice(3) : [];
+      const absaetze = sichtbar.map(p => `<p>${e(p)}</p>`).join('') +
+        (rest.length ? `<div class="mehr-text" hidden>${rest.map(p => `<p>${e(p)}</p>`).join('')}</div>
+          <button class="mehr-btn" onclick="meldungMehr(this)">Ganze Meldung lesen (${rest.length} Absätze mehr)</button>` : '');
       const quelle = a.quelle || a.link
         ? `<div class="quelle"><span>Quelle: ${e(a.quelle || 'Originalmeldung')}</span>${a.link ? `<a href="${e(a.link)}" target="_blank" rel="noopener">Zum Artikel →</a>` : ''}<span class="lesezeit" style="margin-left:auto">${lese} Min</span></div>`
         : `<div class="quelle"><span class="lesezeit">${lese} Min Lesezeit</span></div>`;
+      // Vorlesen: Titel und Text in data-Attributen, damit nichts in Anfuehrungszeichen bricht
+      const vorleseId = 'm' + Math.abs(hashCode((a.titel || '') + (a.link || '')));
+      const vorleseText = String(a.text || '').replace(/\s+/g, ' ').slice(0, 2500);
       return `<div class="card artikel">
         <span class="badge">${badge}</span>
         ${bild ? `<img class="artikel-bild" src="${e(bild)}" alt="" loading="lazy" onerror="this.remove()">` : ''}
         <h2>${e(a.titel)}</h2>
         ${absaetze}
         ${zusatz ? `<div class="box">${zusatz}</div>` : ''}
+        <button class="tts-btn" data-id="${vorleseId}" data-titel="${e(a.titel)}" data-text="${e(vorleseText)}"
+          onclick="vorlesen(this.dataset.id, this.dataset.titel, this.dataset.text)">Meldung vorlesen</button>
         ${quelle}
       </div>`;
+    }
+
+    // Titelbild: eigenes Bild der Titelseite, sonst das erste Bild der Ausgabe.
+    // Ohne jedes Bild bleibt der Aufmacher reiner Text - nichts wird erfunden.
+    function aufmacherBild(d) {
+      if (!d) return '';
+      const eigen = bildUrl(d.seite1 && d.seite1.bild);
+      if (eigen) return eigen;
+      const kandidaten = [].concat(d.seite2 || [], d.seite3 || []);
+      for (const a of kandidaten) {
+        const b = bildUrl(a && a.bild);
+        if (b) return b;
+      }
+      const gratis = d.gratis || {};
+      for (const store of ['steam', 'epic', 'gog']) {
+        for (const x of (gratis[store] || [])) {
+          const b = bildUrl(x && x.bild);
+          if (b) return b;
+        }
+      }
+      return '';
+    }
+
+    /* =====================================================================
+       mydealz: Top-Angebote mit Live-Filter
+       Daten kommen aus news.json -> "mydealz" (siehe mydealz_deals.py).
+       Keine Daten = ehrlicher Hinweis, keine erfundenen Deals.
+       ===================================================================== */
+    let MZ_DATEN = [];
+    let MZ_FILTER = 'alle';
+
+    function mydealzKarte(liste) {
+      MZ_DATEN = Array.isArray(liste) ? liste : [];
+      return `<div class="card" id="mydealz-deals" style="border-left:4px solid #f97316">
+        <div class="mz-kopf">
+          <span class="badge" style="color:#f97316;margin:0">COMMUNITY-DEALS · MYDEALZ</span>
+          <a href="https://www.mydealz.de/" target="_blank" rel="noopener">Alle Deals →</a>
+        </div>
+        <h3 style="margin:6px 0 0">Top 10 Angebote des Tages</h3>
+        <div class="filter-bar" id="mz-filter">
+          <button class="filter-btn active" data-f="alle" onclick="mydealzFiltern('alle', this)">Alle</button>
+          <button class="filter-btn" data-f="heiss" onclick="mydealzFiltern('heiss', this)">Über 300° heiß</button>
+          <button class="filter-btn" data-f="gratis" onclick="mydealzFiltern('gratis', this)">Gratis</button>
+          <button class="filter-btn" data-f="tech" onclick="mydealzFiltern('tech', this)">Tech</button>
+          <button class="filter-btn" data-f="shopping" onclick="mydealzFiltern('shopping', this)">Shopping</button>
+        </div>
+        <div id="mz-liste"></div>
+        <div class="box" style="margin-top:12px"><strong>Hinweis:</strong> Temperaturen und Preise sind der Stand
+        des letzten Stundenlaufs. Ein Deal kann ausverkauft sein – der Link führt direkt zu mydealz.</div>
+      </div>`;
+    }
+
+    function mydealzZeichnen() {
+      const ziel = document.getElementById('mz-liste');
+      if (!ziel) return;
+      if (!MZ_DATEN.length) {
+        ziel.innerHTML = '<p class="mz-leer">Für diese Ausgabe liegen keine mydealz-Daten vor.</p>';
+        return;
+      }
+      let liste = MZ_DATEN;
+      if (MZ_FILTER === 'heiss') liste = liste.filter(d => (d.temp || 0) >= 300);
+      else if (MZ_FILTER !== 'alle') liste = liste.filter(d => d.filter === MZ_FILTER);
+
+      if (!liste.length) {
+        ziel.innerHTML = '<p class="mz-leer">Keine Angebote in diesem Filter.</p>';
+        return;
+      }
+      ziel.innerHTML = liste.map(d => {
+        const temp = (d.temp === null || d.temp === undefined) ? '' : `<span class="temp-badge">${d.temp}°</span>`;
+        const preis = d.preis ? `<span class="mz-preis">${e(d.preis)}</span>` : '';
+        const haendler = d.haendler ? ' · ' + e(d.haendler) : '';
+        return `<div class="mz-zeile">
+          <div class="mz-rang">${String(d.rang || '').padStart(2, '0')}</div>
+          <div>
+            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+              ${temp}<span class="mz-meta" style="margin:0">${e((d.filter || '').toUpperCase())}${haendler}</span>
+            </div>
+            <p class="mz-titel">${e(d.titel)}</p>
+            <div class="mz-meta">${e((d.beschreibung || '').slice(0, 110))}</div>
+          </div>
+          <div class="mz-aktion">
+            ${preis}
+            <a class="mz-los" href="${e(d.url)}" target="_blank" rel="noopener">Zum Deal</a>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    function mydealzFiltern(f, btn) {
+      MZ_FILTER = f;
+      document.querySelectorAll('#mz-filter .filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      mydealzZeichnen();
+    }
+
+    // Nach dem Aufbau der Seite die mydealz-Liste zeichnen (steht im HTML, Daten im Speicher)
+    function mydealzNachziehen() {
+      if (MZ_DATEN.length) mydealzZeichnen();
     }
 
     function renderRaw(d) {
@@ -1058,11 +1346,20 @@
       document.getElementById('meta-kw').innerText = d.meta.kw;
       document.getElementById('app-content').innerHTML = `
         <section id="p1" class="page active">
-          <div class="card hero artikel">
-            <span class="badge">SEITE 1 · TITELSEITE</span>
-            ${bildUrl(d.seite1.bild) ? `<img class="artikel-bild" src="${e(d.seite1.bild)}" alt="" loading="lazy" onerror="this.remove()">` : ''}
-            <h2>${e(d.seite1.schlagzeile)}</h2>
-            <h3>${e(d.seite1.untertitel)}</h3>
+          <div class="aufmacher ${aufmacherBild(d) ? '' : 'ohne-bild'}">
+            ${aufmacherBild(d) ? `<img class="aufmacher-bild" src="${e(aufmacherBild(d))}" alt="" onerror="this.parentNode.classList.add('ohne-bild');this.remove()">` : ''}
+            <div class="aufmacher-text">
+              <span class="badge">TITELSEITE</span>
+              <h2>${e(d.seite1.schlagzeile)}</h2>
+              <p class="unterzeile">${e(d.seite1.untertitel)}</p>
+              <button class="tts-btn" style="width:auto;margin-top:12px"
+                data-id="briefing"
+                data-titel="Moin aus Norden, hier ist dein Briefing"
+                data-text="${e(String(d.seite1.untertitel || '') + '. ' + String(d.seite1.text || '') + ' ' + String(d.seite1.deutschland_bezug || ''))}"
+                onclick="vorlesen(this.dataset.id, this.dataset.titel, this.dataset.text)">Briefing anhören</button>
+            </div>
+          </div>
+          <div class="card artikel">
             <p>${e(d.seite1.text)}</p>
             <div class="box"><strong>Was bedeutet das für Deutschland?</strong><br>${e(d.seite1.deutschland_bezug)}</div>
             <div class="kpi-row">
@@ -1076,6 +1373,8 @@
             <ul>${d.seite1.weitere_themen.map(t => `<li>${e(t)}</li>`).join('')}</ul>
             <div class="box"><strong>Unser Titelgedanke:</strong> ${e(d.seite1.titelgedanke)}</div>
           </div>
+        
+          ${optikKarte()}
         </section>
 
         <section id="p2" class="page">
@@ -1132,6 +1431,7 @@
             <ul>${d.seite6.nintendo_wunschliste.map(w => `<li>${e(w)}</li>`).join('')}</ul>
           </div>
           ${gratisInhalt(d.gratis)}
+          ${mydealzKarte(d.mydealz)}
         </section>
 
         <section id="p6" class="page">
@@ -1167,6 +1467,19 @@
       `;
     }
 
+    // ---------- Optik-Auswahl als Karte ----------
+    function optikKarte() {
+      return `<div class="card">
+        <span class="badge">OPTIK</span>
+        <h3 style="margin-top:0">Wie soll der Kurier aussehen?</h3>
+        <p style="color:var(--muted);font-size:12px;margin-top:-4px">
+          Sechs Optiken, jederzeit umschaltbar. Deine Wahl bleibt gespeichert.</p>
+        ${themeKacheln()}
+        <p style="color:var(--muted);font-size:12px;margin:8px 0 0">
+          Aktuell: <strong id="theme-name">Standard</strong></p>
+      </div>`;
+    }
+
     function render(d) {
       AKTUELL = d;
       try { renderRaw(d); } catch (ex) { renderRaw(START_AUSGABE); }
@@ -1175,6 +1488,8 @@
       settingsAnwenden();
       stundenMerken(d);
       warnungZeigen(d);
+      mydealzNachziehen();
+      gezeitenZeichnen(d.gezeiten);
     }
 
     // Stundenlauf sichtbar machen: welcher Stand wurde wann gesehen
@@ -1238,11 +1553,26 @@
        Alles ohne Kosten: Open-Meteo (DWD-ICON) und freie Radio-Streams.
        ===================================================================== */
 
+    // ---------- Gespeicherte Optik beim Start setzen ----------
+    themeLaden();
+
     // ---------- Splashscreen ----------
-    addEventListener('load', () => {
+    // Zwei Wege, damit er nicht haengen bleibt: 'load' kann schon vorbei sein,
+    // wenn das Skript so weit ist. Zusaetzlich display:none als harte Bremse.
+    function splashWeg() {
       const sp = document.getElementById('splash');
-      if (sp) setTimeout(() => sp.classList.add('weg'), 900);
-    });
+      if (!sp || sp.dataset.weg) return;
+      sp.dataset.weg = '1';
+      sp.classList.add('weg');
+      setTimeout(() => { sp.style.display = 'none'; }, 500);
+    }
+    if (document.readyState === 'complete') {
+      setTimeout(splashWeg, 900);
+    } else {
+      addEventListener('load', () => setTimeout(splashWeg, 900));
+    }
+    // Notausstieg: nach 4 Sekunden ist der Startbildschirm immer weg
+    setTimeout(splashWeg, 4000);
 
     // ---------- Wetter (Open-Meteo, DWD-ICON) ----------
     const NORDEN = { name: 'Norden', lat: 53.596, lon: 7.205 };
@@ -1291,6 +1621,39 @@
       document.getElementById('w-titel').textContent = 'WETTER ' + W_ORT.name.toUpperCase() + ' (DWD-MODELL)';
       document.getElementById('w-stand').textContent = 'Stand ' +
         new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + ' Uhr';
+    }
+
+    // ---- Gezeiten Norddeich: kommt aus news.json -> "gezeiten" ----
+    function gezeitenZeichnen(g) {
+      const box = document.getElementById('w-gezeiten');
+      if (!box) return;
+      const tage = (g && g.tage) || {};
+      // Ortszeit, nicht UTC: toISOString() springt sonst um Mitternacht auf den Vortag
+      const jetztD = new Date();
+      const heute = jetztD.getFullYear() + '-' +
+        String(jetztD.getMonth() + 1).padStart(2, '0') + '-' +
+        String(jetztD.getDate()).padStart(2, '0');
+      const liste = tage[heute];
+      if (!liste || !liste.length) { box.style.display = 'none'; return; }
+
+      // Naechster Zeitpunkt ab jetzt
+      const jetzt = new Date().toTimeString().slice(0, 5);
+      let naechster = null;
+      for (const eintrag of liste) {
+        if (eintrag.zeit >= jetzt) { naechster = eintrag; break; }
+      }
+
+      const teile = liste.map(x => {
+        const istJetzt = naechster && x.zeit === naechster.zeit;
+        const art = x.art === 'HW' ? 'hw' : 'nw';
+        const name = x.art === 'HW' ? 'HW' : 'NW';
+        return `<span class="gz ${art}${istJetzt ? ' jetzt' : ''}" title="${x.art === 'HW' ? 'Hochwasser' : 'Niedrigwasser'}">${name} ${x.zeit}</span>`;
+      }).join('');
+
+      const link = (g && g.link) || 'https://gezeiten.bsh.de/norddeich_westerriede';
+      box.innerHTML = `<span class="gz-lbl">Gezeiten Norddeich · heute · Quelle: ${e((g && g.quelle) || 'BSH')}</span>
+        ${teile} <a class="gz-lnk" href="${e(link)}" target="_blank" rel="noopener">Kalender</a>`;
+      box.style.display = 'flex';
     }
 
     async function wetterLaden() {
@@ -1351,28 +1714,450 @@
     }
 
     // ---------- Live-Radio ----------
-    let radioEl = null;
+    // radioEl steht weiter oben schon bereit (Deklaration vor der ersten Benutzung)
     function radioSpielen(btn) {
       const url = btn.dataset.url;
-      document.querySelectorAll('.radbtn').forEach(b => b.classList.remove('on'));
+      const name = btn.textContent.trim();
+      document.querySelectorAll('.radbtn').forEach(b => b.classList.remove('on', 'laeuft'));
       const status = document.getElementById('rad-status');
+
+      // Gleicher Sender nochmal -> aus
       if (radioEl && radioEl.dataset.url === url) {
-        radioEl.pause(); radioEl = null; status.textContent = 'aus'; return;
+        musikStopp();
+        if (status) status.textContent = 'aus';
+        return;
       }
+
       if (!radioEl) {
         radioEl = new Audio();
         radioEl.preload = 'none';
+        radioEl.addEventListener('ended', musikStopp);
+        radioEl.addEventListener('pause', () => { if (!radioEl || !radioEl.dataset.url) musikStopp(); });
       }
       radioEl.dataset.url = url;
       radioEl.src = url;
       radioEl.play().then(() => {
-        btn.classList.add('on');
-        status.textContent = btn.textContent.trim();
+        btn.classList.add('on', 'laeuft');
+        if (status) status.textContent = name;
+        musikLaeuft(name);
       }).catch(() => {
-        status.textContent = 'Stream nicht erreichbar';
+        if (status) status.textContent = 'Stream nicht erreichbar';
         toast('Radio-Stream antwortet nicht');
       });
     }
+
+    // ---------- Musik läuft: Optik reagieren lassen ----------
+    let vizTimer = null;
+    const VIZ_BAEUME = 22;
+
+    function musikLaeuft(name) {
+      document.body.classList.add('musik');
+      const txt = document.getElementById('mb-txt');
+      if (txt) txt.textContent = name;
+      vizStarten();
+      if ('mediaSession' in navigator && window.MediaMetadata) {
+        try { navigator.mediaSession.metadata = new MediaMetadata({ title: name, artist: 'LOCO BOtime KURIER' }); } catch (e) {}
+      }
+    }
+
+    function musikStopp() {
+      document.body.classList.remove('musik');
+      if (radioEl) { try { radioEl.pause(); } catch (e) {} radioEl = null; }
+      document.querySelectorAll('.radbtn').forEach(b => b.classList.remove('on', 'laeuft'));
+      vizStoppen();
+      const status = document.getElementById('rad-status');
+      if (status) status.textContent = 'aus';
+    }
+
+    function vizStarten() {
+      const viz = document.getElementById('viz');
+      if (!viz || vizTimer) return;
+      if (!viz.childElementCount) {
+        viz.innerHTML = Array.from({ length: VIZ_BAEUME }, () => '<i></i>').join('');
+      }
+      const balken = viz.querySelectorAll('i');
+      let phase = 0;
+      vizTimer = setInterval(() => {
+        phase += 0.55;
+        balken.forEach((b, i) => {
+          // ruhige Welle, damit es nicht flackert wie ein Fehler
+          const welle = Math.sin(phase + i * 0.6) * 0.5 + 0.5;
+          const zweit = Math.sin(phase * 1.7 + i * 1.3) * 0.5 + 0.5;
+          const h = 2 + Math.round((welle * 0.7 + zweit * 0.3) * 3);
+          b.style.height = h + 'px';
+          b.style.opacity = 0.45 + welle * 0.55;
+        });
+      }, 120);
+    }
+
+    function vizStoppen() {
+      if (vizTimer) { clearInterval(vizTimer); vizTimer = null; }
+      const viz = document.getElementById('viz');
+      if (viz) viz.innerHTML = '';
+    }
+
+    // ---------- Optiken (Themes) ----------
+
+    function themeSetzen(id) {
+      const t = THEMES.some(x => x.id === id) ? id : 'standard';
+      document.documentElement.setAttribute('data-theme', t);
+      // alte Hell-Schaltung ausschalten, sonst mischen sich zwei Systeme
+      document.body.classList.remove('hell');
+      lsSet(THEME_KEY, t);
+      const meta = document.querySelector('meta[name="theme-color"]');
+      const farbe = (THEMES.find(x => x.id === t) || THEMES[0]).farben[0];
+      if (meta) meta.setAttribute('content', farbe);
+      const feld = document.getElementById('theme-name');
+      if (feld) feld.textContent = (THEMES.find(x => x.id === t) || THEMES[0]).name;
+      document.querySelectorAll('.theme-kachel').forEach(k =>
+        k.classList.toggle('aktiv', k.dataset.theme === t));
+      toast('Optik: ' + (THEMES.find(x => x.id === t) || THEMES[0]).name);
+    }
+
+    function themeLaden() {
+      themeSetzen(ls(THEME_KEY, 'standard'));
+    }
+
+    function themeKacheln() {
+      const aktiv = ls(THEME_KEY, 'standard');
+      return `<div class="theme-grid">${THEMES.map(t => `
+        <button class="theme-kachel ${t.id === aktiv ? 'aktiv' : ''}" data-theme="${t.id}" onclick="themeSetzen('${t.id}')">
+          <span class="tk-name">${t.name}</span>
+          <span class="tk-streifen">${t.farben.map(f => `<i style="background:${f}"></i>`).join('')}</span>
+        </button>`).join('')}</div>`;
+    }
+
+    // ---------- Kino: YouTube-Suche, nur kostenlos, mit Vollbild ----------
+    function kinoAuf() {
+      const k = document.getElementById('kino');
+      if (!k) return;
+      k.classList.add('offen');
+      if (!document.getElementById('kino-body').dataset.erst) {
+        kinoStartseite();
+      }
+      setTimeout(() => { const f = document.getElementById('kino-such'); if (f) f.focus(); }, 60);
+    }
+
+    function kinoZu() {
+      const k = document.getElementById('kino');
+      if (k) k.classList.remove('offen');
+      const b = document.getElementById('kino-body');
+      if (b) b.innerHTML = '';
+    }
+
+    function kinoEingabe() {
+      return (document.getElementById('kino-such').value || '').trim();
+    }
+
+    function kinoSuchen() {
+      const q = kinoEingabe();
+      if (!q) { kinoStartseite(); return; }
+      if (KINO_GESPERRT.test(q) && !KINO_ERLAUBT.test(q)) {
+        document.getElementById('kino-body').innerHTML =
+          `<p class="kino-leer">Im Kino läuft nur, was kostenlos ist.<br>
+           Such nach „${e(q)} gratis“ oder nutze die Vorschläge unten.</p>${kinoVorschlaege()}`;
+        return;
+      }
+      // Immer "kostenlos/free" mitgeben, damit keine Kaufangebote oben stehen
+      const such = /gratis|kostenlos|free/i.test(q) ? q : q + ' kostenlos';
+      const body = document.getElementById('kino-body');
+      body.dataset.erst = '1';
+      body.innerHTML = `
+        <button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>
+        <div id="kino-liste"></div>
+        <p class="kino-hinweis">Die Wiedergabe läuft über youtube-nocookie. Kostenlos heißt hier: frei
+        zugänglich, ohne Kauf oder Abo.</p>
+        ${kinoVorschlaege()}`;
+      kinoListe(such, 'Suche: ' + q, document.getElementById('kino-liste'));
+    }
+
+    function kinoVorschlaege() {
+      const themen = [
+        ['Top 10 Filme (Trailer)', 'top 10 filme trailer'],
+        ['Top 10 Songs / Charts', 'top 10 songs charts'],
+        ['Gratis-Spiele', 'gratis spiele'],
+        ['Dokus', 'doku deutsch'],
+        ['Musik nonstop', 'musik live stream'],
+        ['Ostfriesland', 'ostfriesland norddeich']
+      ];
+      return `<div class="kino-gruppe">
+        <h4>Schnellstart</h4>
+        <div class="kino-raster">
+          ${themen.map(([t, q]) => `<button class="kino-karte" onclick="kinoThema('${q.replace(/'/g, "")}', this)">
+            <span class="kk-kein">${t}</span><span class="kk-titel">${t}</span></button>`).join('')}
+        </div></div>`;
+    }
+
+    function kinoThema(q, btn) {
+      const feld = document.getElementById('kino-such');
+      feld.value = q;
+      kinoSuchen();
+    }
+
+    // ---- Kino-Tabs: kostenlose Filme, Serien/Dokus, Kino-News ----
+    let KINO_TAB = 'filme';
+
+    // Suchbegriffe, die heute tagesaktuelle News zu kostenlosen Filmen liefern.
+    // "heute" und "aktuell" bewusst drin, damit YouTube die neuesten Videos oben zeigt.
+    const KINO_NEWS_SUCHEN = [
+      ['News: Gratis-Filme heute', 'kostenlose filme heute news'],
+      ['News: Free-TV-Premiere', 'free tv premiere film heute'],
+      ['News: Streaming gratis', 'gratis streaming filme news heute'],
+      ['News: Film-Neuheiten', 'film neuigkeiten heute deutsch'],
+    ];
+
+    function kinoTab(name, btn) {
+      KINO_TAB = name;
+      document.querySelectorAll('.kino-tab').forEach(b => b.classList.remove('aktiv'));
+      if (btn) btn.classList.add('aktiv');
+      kinoStartseite();
+    }
+
+    /* ---------- Download: Video oder Ton ----------
+       Weg: Kennung aus dem Link lesen -> Piped-API liefert die direkten Adressen
+       (videoStreams = Bild+Ton, audioStreams = nur Ton). Beides laeuft ohne Schluessel,
+       ohne Werbeseite und ohne Konto. */
+    const PIPED_VIDEO = ['https://api.piped.private.coffee', 'https://pipedapi.adminforge.de'];
+    let DL_ART = 'video';
+    let DL_DATEI = null;      // { url, name, art, groesse }
+
+    function dlUmschalten() {
+      const k = document.getElementById('dl-kopf');
+      const b = document.getElementById('dl-knopf');
+      const auf = k.hasAttribute('hidden');
+      if (auf) { k.removeAttribute('hidden'); b.classList.add('aktiv'); b.setAttribute('aria-expanded', 'true'); }
+      else { k.setAttribute('hidden', ''); b.classList.remove('aktiv'); b.setAttribute('aria-expanded', 'false'); }
+    }
+
+    function dlArt(art, btn) {
+      DL_ART = art;
+      document.getElementById('dl-video').classList.toggle('aktiv', art === 'video');
+      document.getElementById('dl-ton').classList.toggle('aktiv', art === 'ton');
+      // Nur die Anzeige auffrischen - der Download startet ausschliesslich ueber "Herunterladen".
+      if (DL_DATEI) dlAnzeigen();
+    }
+
+    // Zeigt Hinweis und Knopf-Zustand fuer die gewaehlte Art, ohne etwas zu laden
+    function dlAnzeigen() {
+      const hinweis = document.getElementById('dl-hinweis');
+      const los = document.getElementById('dl-los');
+      if (!DL_DATEI) { los.disabled = true; return; }
+      const wahl = DL_ART === 'video' ? DL_DATEI.video : DL_DATEI.ton;
+      if (wahl) {
+        los.disabled = false;
+        hinweis.textContent = DL_DATEI.titel + ' – bereit (' +
+          (DL_ART === 'video' ? 'Video MP4' : 'Ton M4A') +
+          (wahl.groesse ? ', ' + wahl.groesse : '') + ')';
+      } else {
+        los.disabled = true;
+        hinweis.textContent = DL_ART === 'ton'
+          ? DL_DATEI.titel + ' – für dieses Video liefert die Quelle gerade keine reine Tonspur. ' +
+            'Nimm „Video (MP4)" und daraus den Ton, oder versuche es später noch einmal.'
+          : DL_DATEI.titel + ' – als Video nicht verfügbar.';
+      }
+    }
+
+    // Nimmt jede uebliche YouTube-Adresse und gibt die 11-stellige Kennung zurueck
+    function dlKennung(text) {
+      const t = (text || '').trim();
+      if (/^[\w-]{11}$/.test(t)) return t;
+      const muster = [
+        /(?:youtube\.com|youtube-nocookie\.com)\/(?:watch\?[^#]*v=|shorts\/|embed\/|live\/)([\w-]{11})/i,
+        /youtu\.be\/([\w-]{11})/i,
+      ];
+      for (const m of muster) {
+        const treffer = t.match(m);
+        if (treffer) return treffer[1];
+      }
+      return '';
+    }
+
+    function dlGroesse(byte) {
+      const n = Number(byte);
+      if (!n || !isFinite(n) || n < 1024) return '';   // unbekannt bleibt leer, nie "0 kB"
+      const mb = n / 1024 / 1024;
+      return mb >= 1 ? mb.toFixed(1).replace('.', ',') + ' MB' : Math.round(n / 1024) + ' kB';
+    }
+
+    async function dlPruefen() {
+      const feld = document.getElementById('dl-url');
+      const hinweis = document.getElementById('dl-hinweis');
+      const los = document.getElementById('dl-los');
+      const kennung = dlKennung(feld.value);
+      DL_DATEI = null;
+      los.disabled = true;
+      if (!kennung) {
+        hinweis.textContent = 'Das ist kein YouTube-Link. Beispiel: https://www.youtube.com/watch?v=…';
+        return;
+      }
+      hinweis.textContent = 'Prüfe den Link …';
+      for (const basis of PIPED_VIDEO) {
+        try {
+          const r = await fetch(basis + '/streams/' + kennung, { cache: 'no-store' });
+          if (!r.ok) continue;
+          const j = await r.json();
+          if (!j || j.error) continue;
+          const titel = j.title || 'Video';
+          const ton = (j.audioStreams || []).filter(x => x.url);
+          const bild = (j.videoStreams || []).filter(x => x.url && !x.videoOnly);
+          if (!ton.length && !bild.length) continue;
+          // Reine Tonspur gibt es nicht auf jedem Piped-Server. Fehlt sie, wird das gesagt
+          // und die Video-Spur angeboten - nie eine Datei als "Ton" verkauft, die keine ist.
+          const t = ton.sort((a, b) => (b.bitrate || 0) - (a.bitrate || 0))[0] || null;
+          const v = bild.sort((a, b) => (b.bitrate || 0) - (a.bitrate || 0))[0] || null;
+          const name = titel.replace(/[\\/:*?"<>|]+/g, ' ').slice(0, 70).trim();
+          DL_DATEI = {
+            titel: titel,
+            video: v ? { url: v.url, name: name + '.mp4', groesse: dlGroesse(v.contentLength) } : null,
+            ton: t ? { url: t.url, name: name + '.m4a', groesse: dlGroesse(t.contentLength) } : null,
+          };
+          dlAnzeigen();
+          return;
+        } catch (_) { /* naechster Server */ }
+      }
+      hinweis.textContent = 'Die Abfrage ist gerade nicht möglich. Bitte gleich noch einmal versuchen.';
+    }
+
+    function dlStarten() {
+      if (!DL_DATEI) { dlPruefen(); return; }
+      const datei = DL_ART === 'video' ? DL_DATEI.video : DL_DATEI.ton;
+      const hinweis = document.getElementById('dl-hinweis');
+      if (!datei) {
+        hinweis.textContent = 'Für dieses Video gibt es die gewählte Art nicht. Bitte die andere wählen.';
+        return;
+      }
+      // Direkt vom YouTube-Server, ohne Zwischenseite
+      const a = document.createElement('a');
+      a.href = datei.url;
+      a.download = datei.name;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      hinweis.textContent = 'Download gestartet: ' + datei.name +
+        ' – je nach Browser fragt er nach dem Speicherort oder öffnet die Datei direkt.';
+      toast('Download gestartet');
+    }
+
+    // Holt echte Video-Kennungen zu einem Suchbegriff (kostenlos, ohne Schluessel)
+    async function kinoVideos(such, anzahl) {
+      for (const basis of PIPED) {
+        try {
+          const r = await fetch(basis + '/search?q=' + encodeURIComponent(such) + '&filter=videos',
+            { cache: 'no-store' });
+          if (!r.ok) continue;
+          const j = await r.json();
+          const treffer = (j.items || [])
+            .filter(x => x.type === 'stream' && /^\/watch\?v=/.test(x.url || ''))
+            .slice(0, anzahl || 6)
+            .map(x => ({
+              id: (x.url.match(/v=([\w-]{6,})/) || [])[1],
+              titel: x.title || 'Video',
+              kanal: x.uploaderName || '',
+              dauer: x.duration || 0,
+            }))
+            .filter(x => x.id);
+          if (treffer.length) return treffer;
+        } catch (_) { /* naechster Server */ }
+      }
+      return [];
+    }
+
+    // Player: echtes Video per Kennung. Suche oeffnet YouTube, wenn nichts geladen werden kann.
+    function kinoVideoPlayer(videoId, titel) {
+      return `<div class="kino-gruppe">
+        <iframe class="kino-suche-bild" src="${KINO_VIDEO}${e(videoId)}?rel=0"
+                title="${e(titel)}" allow="encrypted-media; picture-in-picture; fullscreen"
+                allowfullscreen></iframe>
+        <p class="kino-hinweis">${e(titel)}</p>
+      </div>`;
+    }
+
+    function kinoSucheKasten(such, titel) {
+      const url = KINO_YT_SUCHE + encodeURIComponent(such);
+      return `<div class="kino-gruppe">
+        <h4>${e(titel)}</h4>
+        <p class="kino-hinweis">Die Video-Liste ließ sich gerade nicht laden. Die Suche öffnet
+        YouTube direkt – dort ist alles frei zugänglich, was ohne Kauf oder Abo läuft.</p>
+        <a class="mz-los" href="${e(url)}" target="_blank" rel="noopener"
+           style="display:inline-block;margin-top:8px">Auf YouTube suchen →</a>
+      </div>`;
+    }
+
+    // Liste echter Videos als Karten mit Vorschaubild
+    async function kinoListe(such, titel, ziel) {
+      ziel.innerHTML = `<p class="kino-hinweis">Lade Videos zu „${e(such)}" …</p>`;
+      const videos = await kinoVideos(such, 6);
+      if (!videos.length) { ziel.innerHTML = kinoSucheKasten(such, titel); return; }
+      ziel.innerHTML = `<div class="kino-gruppe"><h4>${e(titel)}</h4>
+        <div class="kino-raster">` + videos.map(v => `
+          <button class="kino-karte video" onclick="kinoAbspielen('${v.id}', this)">
+            <img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" loading="lazy"
+                 onerror="if(!this.dataset.alt){this.dataset.alt='1';this.src='https://img.youtube.com/vi/${v.id}/mqdefault.jpg';}else{this.remove();}">
+            <span class="kk-titel">${e(v.titel.slice(0, 80))}</span>
+            <span class="kk-kanal">${e(v.kanal)}</span>
+          </button>`).join('') + `</div></div>`;
+    }
+
+    function kinoAbspielen(videoId, btn) {
+      const titel = (btn && btn.querySelector('.kk-titel')?.textContent) || 'Video';
+      const body = document.getElementById('kino-body');
+      body.innerHTML = `<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>` +
+        kinoVideoPlayer(videoId, titel);
+      body.scrollTop = 0;
+    }
+
+    function kinoStartseite() {
+      const body = document.getElementById('kino-body');
+      body.dataset.erst = '1';
+
+      if (KINO_TAB === 'news') {
+        body.innerHTML = `
+          <p class="kino-hinweis">Tagesaktuelle Videos rund um kostenlose Filme: Free-TV-Premieren,
+          neue Gratis-Angebote, Streaming-News.</p>
+          ${KINO_NEWS_SUCHEN.map(([t, q]) =>
+            `<button class="kino-news" onclick="kinoNews('${q}')">
+              <span class="kn-punkt"></span><span>${t}</span><span class="kn-pfeil">&rarr;</span>
+            </button>`).join('')}
+          <div id="kino-liste"></div>`;
+        kinoListe('kostenlose filme heute news', 'Heute: News zu Gratis-Filmen',
+          document.getElementById('kino-liste'));
+        return;
+      }
+
+      if (KINO_TAB === 'serien') {
+        body.innerHTML = `
+          <p class="kino-hinweis">Serien und Dokus, die frei zugänglich sind.</p>
+          <div id="kino-liste"></div>`;
+        kinoListe('kostenlose serien dokus deutsch', 'Serien & Dokus gratis',
+          document.getElementById('kino-liste'));
+        return;
+      }
+
+      body.innerHTML = `
+        <p class="kino-hinweis">Kostenlose Filme, die frei zugänglich sind – ohne Kauf und ohne Abo.</p>
+        <div id="kino-liste"></div>`;
+      kinoListe('kostenlose filme ganzer film deutsch', 'Kostenlose Filme – ganze Filme',
+        document.getElementById('kino-liste'));
+    }
+
+    function kinoNews(q) {
+      const body = document.getElementById('kino-body');
+      const titel = (KINO_NEWS_SUCHEN.find(x => x[1] === q) || ['News', q])[0];
+      body.innerHTML = `<button class="mehr-btn" style="margin:0 0 12px" onclick="kinoStartseite()">Zurück zur Übersicht</button>
+        <div id="kino-liste"></div>`;
+      body.scrollTop = 0;
+      kinoListe(q, titel, document.getElementById('kino-liste'));
+    }
+
+    // Esc schließt das Kino
+    document.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Escape') {
+        const k = document.getElementById('kino');
+        if (k && k.classList.contains('offen')) kinoZu();
+      }
+    });
 
     // ---------- Dispo per WhatsApp ----------
     function dispoWhatsApp() {
@@ -1394,6 +2179,135 @@
       if (!text || !istWarnung) { kasten.style.display = 'none'; return; }
       kasten.textContent = 'ACHTUNG: ' + text;
       kasten.style.display = 'block';
+      // Neu? Dann einmal ansagen - gemerkt wird der Text, damit es nicht wiederholt wird
+      warnungAnsagen(text);
+    }
+
+    /* =====================================================================
+       Sprache - ohne Kosten, ohne API-Schluessel:
+       - Vorlesen mit der eingebauten Sprachausgabe (speechSynthesis)
+       - Einsprechen mit der eingebauten Spracherkennung (webkitSpeechRecognition)
+       - Neue Unwetterwarnungen einmalig ansagen
+       ===================================================================== */
+    const SPRACHE_KEY = 'kurier_gesprochen';
+    let SPRICHT = null;   // welche Meldung gerade vorgelesen wird
+
+    function sprachAusgabe() {
+      return ('speechSynthesis' in window) ? window.speechSynthesis : null;
+    }
+
+    // ---- Vorlesen einer Meldung (Klick auf denselben Knopf stoppt) ----
+    function vorlesen(id, titel, text) {
+      const syn = sprachAusgabe();
+      if (!syn) { toast('Sprachausgabe wird auf diesem Gerät nicht unterstützt'); return; }
+
+      if (SPRICHT === id) { syn.cancel(); SPRICHT = null; sprichMarkieren(); return; }
+
+      syn.cancel();
+      const satz = [titel, text].filter(Boolean).join('. ');
+      const u = new SpeechSynthesisUtterance(satz);
+      u.lang = 'de-DE';
+      u.rate = 1.02;
+      // deutsche Stimme wählen, wenn vorhanden
+      const stimmen = syn.getVoices().filter(v => /de/i.test(v.lang));
+      if (stimmen.length) u.voice = stimmen[0];
+
+      u.onend = () => { SPRICHT = null; sprichMarkieren(); };
+      u.onerror = () => { SPRICHT = null; sprichMarkieren(); };
+      SPRICHT = id;
+      syn.speak(u);
+      sprichMarkieren();
+    }
+
+    function vorlesenStopp() {
+      const syn = sprachAusgabe();
+      if (syn) syn.cancel();
+      SPRICHT = null;
+      sprichMarkieren();
+    }
+
+    // Welcher Knopf gehört zu welcher Meldung? Ueber data-Attribut, damit keine
+    // Anfuehrungszeichen im onclick kaputtgehen.
+    function sprichMarkieren() {
+      document.querySelectorAll('.tts-btn').forEach(b => {
+        b.classList.toggle('spricht', b.dataset.id === SPRICHT);
+      });
+    }
+
+    // ---- Zieladresse einsprechen ----
+    function startVoiceAddress() {
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      const mikro = document.getElementById('mic-nav-btn');
+      const feld = document.getElementById('nav-ziel');
+
+      if (!SR) {
+        toast('Spracheingabe wird hier nicht unterstützt - bitte tippen');
+        if (feld) feld.focus();
+        return;
+      }
+      if (!feld) return;
+
+      // Laeuft schon? Dann abbrechen.
+      if (window.__erkenntnis) { try { window.__erkenntnis.stop(); } catch (e) {} window.__erkenntnis = null; }
+
+      const erkenntnis = new SR();
+      window.__erkenntnis = erkenntnis;
+      erkenntnis.lang = 'de-DE';
+      erkenntnis.interimResults = false;
+      erkenntnis.maxAlternatives = 1;
+      erkenntnis.continuous = false;
+
+      const alt = feld.placeholder;
+      if (mikro) mikro.classList.add('listening');
+      feld.placeholder = 'Bitte Zieladresse sprechen …';
+
+      const zuruecksetzen = () => {
+        if (mikro) mikro.classList.remove('listening');
+        feld.placeholder = alt;
+        window.__erkenntnis = null;
+      };
+
+      erkenntnis.onresult = (ev) => {
+        const gesprochen = (ev.results[0][0].transcript || '').trim();
+        if (gesprochen) {
+          feld.value = gesprochen;
+          toast('Ziel: ' + gesprochen);
+          // Direkt fragen, ob die Route starten soll
+          if (confirm('Route nach "' + gesprochen + '" starten?')) navigiere();
+        }
+      };
+      erkenntnis.onerror = (ev) => {
+        zuruecksetzen();
+        if (ev.error === 'not-allowed' || ev.error === 'service-not-allowed') {
+          toast('Mikrofon nicht erlaubt - in den Android-Einstellungen freigeben');
+        } else if (ev.error !== 'aborted') {
+          toast('Sprache nicht erkannt - bitte nochmal');
+        }
+      };
+      erkenntnis.onend = zuruecksetzen;
+
+      try { erkenntnis.start(); }
+      catch (e) { zuruecksetzen(); toast('Mikrofon lässt sich nicht starten'); }
+    }
+
+    // ---- Unwetterwarnung einmalig ansagen ----
+    // Merkt sich, was schon gesprochen wurde - beim Neustart nicht wiederholen.
+    function warnungAnsagen(text) {
+      if (!text) return;
+      let schon = [];
+      try { schon = JSON.parse(ls(SPRACHE_KEY, []) || '[]'); } catch (e) { schon = []; }
+      if (!Array.isArray(schon)) schon = [];
+      if (schon.includes(text)) return;
+
+      const syn = sprachAusgabe();
+      if (syn) {
+        const u = new SpeechSynthesisUtterance('Achtung Unwetterwarnung. ' + text);
+        u.lang = 'de-DE';
+        u.rate = 1.0;
+        syn.speak(u);
+      }
+      schon.push(text);
+      lsSet(SPRACHE_KEY, schon.slice(-20));
     }
 
     // ---------- Start ----------
