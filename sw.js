@@ -1,5 +1,5 @@
-const CACHE = 'loco-kurier-v4';
-const ASSETS = ['./', './index.html', './manifest.json', './icon-512.png', './icon-maskable-512.png'];
+const CACHE = 'loco-kurier-v8';
+const ASSETS = ['./', './index.html', './themes.css', './feinschliff.css', './manifest.json', './icon-512.png', './icon-maskable-512.png', './splash-1080x1920.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
