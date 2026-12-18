@@ -32,7 +32,7 @@ jobs:
       - name: Web-App vorbereiten (news.json zeigt auf dieses Repo)
         run: |
           mkdir www
-          cp index.html manifest.json sw.js icon-512.png icon-maskable-512.png www/
+          cp index.html themes.css feinschliff.css manifest.json sw.js icon-512.png icon-maskable-512.png splash-1080x1920.png www/
           URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}/news.json"
           sed -i "s|const NEWS_URL = 'news.json';|const NEWS_URL = '${URL}';|" www/index.html
           grep -q "$URL" www/index.html
@@ -43,6 +43,21 @@ jobs:
           npm install
           npx cap add android
           npx cap sync android
+
+      - name: Berechtigungen setzen (Mikrofon fuer Spracheingabe)
+        run: |
+          M=android/app/src/main/AndroidManifest.xml
+          test -f "$M"
+          # RECORD_AUDIO fuer die eingebaute Spracherkennung
+          if ! grep -q 'android.permission.RECORD_AUDIO' "$M"; then
+            sed -i 's|<application|<uses-permission android:name="android.permission.RECORD_AUDIO" />\n    <application|' "$M"
+          fi
+          # Android 11+: Sicht auf Spracherkennung und Karten freigeben
+          if ! grep -q 'android.speech.RecognitionService' "$M"; then
+            sed -i 's|<application|<queries>\n        <intent><action android:name="android.speech.RecognitionService" /></intent>\n        <intent><action android:name="android.intent.action.VIEW" /><data android:scheme="https" android:host="www.google.com" /></intent>\n    </queries>\n    <application|' "$M"
+          fi
+          echo '--- Berechtigungen im Manifest ---'
+          grep -E 'RECORD_AUDIO|RecognitionService|<queries>|</queries>' "$M" || true
 
       - name: App-Icon einsetzen
         run: |
@@ -62,6 +77,27 @@ jobs:
               print("Icon", dichte, px)
           ICONS
           rm -rf android/app/src/main/res/mipmap-anydpi-v26
+
+      - name: Splash-Bild und Icon in die Android-App legen
+        run: |
+          # Splash-Bild 1080x1920 als Android-Splash (SplashScreen-API: drawable/splash.png)
+          for d in drawable drawable-port-xhdpi drawable-land-xhdpi; do
+            mkdir -p android/app/src/main/res/$d
+            cp splash-1080x1920.png android/app/src/main/res/$d/splash.png
+          done
+          # Maskierbares Icon (Android 8+) in alle Dichten
+          pip install --quiet pillow
+          python - <<'SPLASH'
+          from PIL import Image
+          src = Image.open("icon-maskable-512.png").convert("RGBA")
+          for dichte, px in [("mdpi", 48), ("hdpi", 72), ("xhdpi", 96), ("xxhdpi", 144), ("xxxhdpi", 192)]:
+              ziel = "android/app/src/main/res/mipmap-" + dichte
+              import os
+              os.makedirs(ziel, exist_ok=True)
+              src.resize((px, px), Image.LANCZOS).save(os.path.join(ziel, "ic_launcher_maskable.png"), "PNG")
+          print("Maskable-Icon gesetzt")
+          SPLASH
+          ls -la android/app/src/main/res/drawable/splash.png
 
       - name: APK bauen
         run: |
