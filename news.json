@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "18.12.2026 17:24"
+    "stand": "18.12.2026 18:23"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "18.12.2026 17:24",
+      "stand": "18.12.2026 18:23",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -143,6 +143,20 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d/ss_5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d.1920x1080.jpg?t=1794565828",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/aafd9a9042b0d1d53d3da55ce24865f75e577ec6/ss_aafd9a9042b0d1d53d3da55ce24865f75e577ec6.1920x1080.jpg?t=1794565828"
           ]
+        },
+        {
+          "titel": "Vampire Party",
+          "typ": "Zum Behalten",
+          "bis": "",
+          "bis_iso": "",
+          "wert": "1,69€",
+          "url": "https://store.steampowered.com/app/5711280",
+          "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797614179",
+          "screens": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797614179",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797614179",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?t=1797614179"
+          ]
         }
       ],
       "epic": [
@@ -172,52 +186,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.175.989",
+          "spieler": "1.141.520",
           "hoch": "1.263.672"
         },
         {
           "name": "Dota 2",
-          "spieler": "806.872",
+          "spieler": "795.184",
           "hoch": "808.060"
         },
         {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "594.467",
-          "hoch": "831.914"
-        },
-        {
           "name": "Path of Exile 2",
-          "spieler": "481.861",
+          "spieler": "496.443",
           "hoch": "524.868"
         },
         {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "454.239",
+          "hoch": "831.914"
+        },
+        {
           "name": "ROB RUN",
-          "spieler": "312.991",
+          "spieler": "337.719",
           "hoch": "368.985"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "204.633",
+          "spieler": "200.936",
           "hoch": "207.749"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "147.304",
+          "spieler": "115.613",
           "hoch": "199.777"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "109.127",
+          "spieler": "112.397",
           "hoch": "119.528"
         },
         {
           "name": "War Thunder",
-          "spieler": "106.279",
+          "spieler": "99.469",
           "hoch": "114.152"
         },
         {
           "name": "AION 2",
-          "spieler": "89.788",
+          "spieler": "91.388",
           "hoch": "95.113"
         }
       ],
@@ -425,7 +439,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "18.12.2026 17:24",
+    "stand": "18.12.2026 18:23",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -468,6 +482,20 @@
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d/ss_5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d.1920x1080.jpg?t=1794565828",
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/aafd9a9042b0d1d53d3da55ce24865f75e577ec6/ss_aafd9a9042b0d1d53d3da55ce24865f75e577ec6.1920x1080.jpg?t=1794565828"
         ]
+      },
+      {
+        "titel": "Vampire Party",
+        "typ": "Zum Behalten",
+        "bis": "",
+        "bis_iso": "",
+        "wert": "1,69€",
+        "url": "https://store.steampowered.com/app/5711280",
+        "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797614179",
+        "screens": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797614179",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797614179",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?t=1797614179"
+        ]
       }
     ],
     "epic": [
@@ -497,52 +525,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.175.989",
+        "spieler": "1.141.520",
         "hoch": "1.263.672"
       },
       {
         "name": "Dota 2",
-        "spieler": "806.872",
+        "spieler": "795.184",
         "hoch": "808.060"
       },
       {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "594.467",
-        "hoch": "831.914"
-      },
-      {
         "name": "Path of Exile 2",
-        "spieler": "481.861",
+        "spieler": "496.443",
         "hoch": "524.868"
       },
       {
+        "name": "PUBG: BATTLEGROUNDS",
+        "spieler": "454.239",
+        "hoch": "831.914"
+      },
+      {
         "name": "ROB RUN",
-        "spieler": "312.991",
+        "spieler": "337.719",
         "hoch": "368.985"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "204.633",
+        "spieler": "200.936",
         "hoch": "207.749"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "147.304",
+        "spieler": "115.613",
         "hoch": "199.777"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "109.127",
+        "spieler": "112.397",
         "hoch": "119.528"
       },
       {
         "name": "War Thunder",
-        "spieler": "106.279",
+        "spieler": "99.469",
         "hoch": "114.152"
       },
       {
         "name": "AION 2",
-        "spieler": "89.788",
+        "spieler": "91.388",
         "hoch": "95.113"
       }
     ],
