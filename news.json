@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: HITMAN WOA - The Undying Pack (statt 4,99 €)",
-    "stand": "19.12.2026 00:17"
+    "stand": "19.12.2026 01:25"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "19.12.2026 00:17",
+      "stand": "19.12.2026 01:25",
       "steam": [
         {
           "titel": "HITMAN WOA - The Undying Pack",
@@ -149,13 +149,13 @@
           "typ": "Zum Behalten",
           "wert": "1,69 €",
           "url": "https://store.steampowered.com/app/5711280",
-          "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
+          "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
           "bis": "",
           "bis_iso": "",
           "screens": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797617979",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797617979",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?t=1797617979"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797637102",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797637102",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/1564a9ceae064713b7c5a66788088f7451ee8c1e/ss_1564a9ceae064713b7c5a66788088f7451ee8c1e.1920x1080.jpg?t=1797637102"
           ]
         },
         {
@@ -200,52 +200,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "790.396",
+          "spieler": "640.954",
           "hoch": "1.263.672"
         },
         {
-          "name": "Dota 2",
-          "spieler": "487.242",
-          "hoch": "808.060"
-        },
-        {
           "name": "Path of Exile 2",
-          "spieler": "478.895",
+          "spieler": "428.645",
           "hoch": "529.770"
         },
         {
+          "name": "Dota 2",
+          "spieler": "416.356",
+          "hoch": "808.060"
+        },
+        {
           "name": "ROB RUN",
-          "spieler": "356.987",
+          "spieler": "314.484",
           "hoch": "391.228"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "180.062",
+          "spieler": "179.669",
           "hoch": "207.749"
         },
         {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "129.551",
-          "hoch": "831.914"
-        },
-        {
           "name": "Team Fortress 2",
-          "spieler": "106.709",
+          "spieler": "104.989",
           "hoch": "118.037"
         },
         {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "103.391",
+          "hoch": "831.914"
+        },
+        {
           "name": "AION 2",
-          "spieler": "80.537",
+          "spieler": "74.184",
           "hoch": "92.005"
         },
         {
           "name": "Tom Clancy's Rainbow Six Siege",
-          "spieler": "76.726",
+          "spieler": "72.061",
           "hoch": "81.946"
         },
         {
           "name": "Marvel Rivals",
-          "spieler": "65.169",
+          "spieler": "65.987",
           "hoch": "70.868"
         }
       ],
@@ -453,7 +453,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "19.12.2026 00:17",
+    "stand": "19.12.2026 01:25",
     "steam": [
       {
         "titel": "HITMAN WOA - The Undying Pack",
@@ -502,13 +502,13 @@
         "typ": "Zum Behalten",
         "wert": "1,69 €",
         "url": "https://store.steampowered.com/app/5711280",
-        "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
+        "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
         "bis": "",
         "bis_iso": "",
         "screens": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797617979",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797617979",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?t=1797617979"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797637102",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797637102",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/1564a9ceae064713b7c5a66788088f7451ee8c1e/ss_1564a9ceae064713b7c5a66788088f7451ee8c1e.1920x1080.jpg?t=1797637102"
         ]
       },
       {
@@ -553,52 +553,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "790.396",
+        "spieler": "640.954",
         "hoch": "1.263.672"
       },
       {
-        "name": "Dota 2",
-        "spieler": "487.242",
-        "hoch": "808.060"
-      },
-      {
         "name": "Path of Exile 2",
-        "spieler": "478.895",
+        "spieler": "428.645",
         "hoch": "529.770"
       },
       {
+        "name": "Dota 2",
+        "spieler": "416.356",
+        "hoch": "808.060"
+      },
+      {
         "name": "ROB RUN",
-        "spieler": "356.987",
+        "spieler": "314.484",
         "hoch": "391.228"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "180.062",
+        "spieler": "179.669",
         "hoch": "207.749"
       },
       {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "129.551",
-        "hoch": "831.914"
-      },
-      {
         "name": "Team Fortress 2",
-        "spieler": "106.709",
+        "spieler": "104.989",
         "hoch": "118.037"
       },
       {
+        "name": "PUBG: BATTLEGROUNDS",
+        "spieler": "103.391",
+        "hoch": "831.914"
+      },
+      {
         "name": "AION 2",
-        "spieler": "80.537",
+        "spieler": "74.184",
         "hoch": "92.005"
       },
       {
         "name": "Tom Clancy's Rainbow Six Siege",
-        "spieler": "76.726",
+        "spieler": "72.061",
         "hoch": "81.946"
       },
       {
         "name": "Marvel Rivals",
-        "spieler": "65.169",
+        "spieler": "65.987",
         "hoch": "70.868"
       }
     ],
