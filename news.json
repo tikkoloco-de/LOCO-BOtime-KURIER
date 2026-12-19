@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: HITMAN WOA - The Undying Pack (statt 4,99 €)",
-    "stand": "19.12.2026 02:43"
+    "stand": "19.12.2026 03:29"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "19.12.2026 02:43",
+      "stand": "19.12.2026 03:29",
       "steam": [
         {
           "titel": "HITMAN WOA - The Undying Pack",
@@ -200,53 +200,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "551.237",
+          "spieler": "527.965",
           "hoch": "1.263.672"
         },
         {
-          "name": "Path of Exile 2",
-          "spieler": "393.017",
-          "hoch": "529.770"
-        },
-        {
           "name": "Dota 2",
-          "spieler": "361.941",
+          "spieler": "383.967",
           "hoch": "808.060"
         },
         {
+          "name": "Path of Exile 2",
+          "spieler": "378.020",
+          "hoch": "529.770"
+        },
+        {
           "name": "ROB RUN",
-          "spieler": "272.807",
+          "spieler": "244.094",
           "hoch": "391.228"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "180.387",
+          "spieler": "183.406",
           "hoch": "207.749"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "120.127",
+          "spieler": "152.155",
           "hoch": "831.914"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "108.573",
+          "spieler": "103.816",
           "hoch": "118.037"
         },
         {
           "name": "Tom Clancy's Rainbow Six Siege",
-          "spieler": "71.445",
+          "spieler": "73.694",
           "hoch": "81.946"
         },
         {
-          "name": "Warframe",
-          "spieler": "69.190",
-          "hoch": "85.207"
+          "name": "Marvel Rivals",
+          "spieler": "72.016",
+          "hoch": "72.016"
         },
         {
-          "name": "Marvel Rivals",
-          "spieler": "69.059",
-          "hoch": "70.868"
+          "name": "Warframe",
+          "spieler": "71.792",
+          "hoch": "85.207"
         }
       ],
       "quellen": [
@@ -453,7 +453,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "19.12.2026 02:43",
+    "stand": "19.12.2026 03:29",
     "steam": [
       {
         "titel": "HITMAN WOA - The Undying Pack",
@@ -553,53 +553,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "551.237",
+        "spieler": "527.965",
         "hoch": "1.263.672"
       },
       {
-        "name": "Path of Exile 2",
-        "spieler": "393.017",
-        "hoch": "529.770"
-      },
-      {
         "name": "Dota 2",
-        "spieler": "361.941",
+        "spieler": "383.967",
         "hoch": "808.060"
       },
       {
+        "name": "Path of Exile 2",
+        "spieler": "378.020",
+        "hoch": "529.770"
+      },
+      {
         "name": "ROB RUN",
-        "spieler": "272.807",
+        "spieler": "244.094",
         "hoch": "391.228"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "180.387",
+        "spieler": "183.406",
         "hoch": "207.749"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "120.127",
+        "spieler": "152.155",
         "hoch": "831.914"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "108.573",
+        "spieler": "103.816",
         "hoch": "118.037"
       },
       {
         "name": "Tom Clancy's Rainbow Six Siege",
-        "spieler": "71.445",
+        "spieler": "73.694",
         "hoch": "81.946"
       },
       {
-        "name": "Warframe",
-        "spieler": "69.190",
-        "hoch": "85.207"
+        "name": "Marvel Rivals",
+        "spieler": "72.016",
+        "hoch": "72.016"
       },
       {
-        "name": "Marvel Rivals",
-        "spieler": "69.059",
-        "hoch": "70.868"
+        "name": "Warframe",
+        "spieler": "71.792",
+        "hoch": "85.207"
       }
     ],
     "quellen": [
