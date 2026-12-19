@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: HITMAN WOA - The Undying Pack (statt 4,99 €)",
-    "stand": "19.12.2026 13:22"
+    "stand": "19.12.2026 14:29"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "19.12.2026 13:22",
+      "stand": "19.12.2026 14:29",
       "steam": [
         {
           "titel": "HITMAN WOA - The Undying Pack",
@@ -200,53 +200,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.078.428",
+          "spieler": "1.252.087",
           "hoch": "1.263.672"
         },
         {
-          "name": "Dota 2",
-          "spieler": "711.354",
-          "hoch": "808.060"
-        },
-        {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "642.349",
+          "spieler": "809.677",
           "hoch": "831.914"
         },
         {
+          "name": "Dota 2",
+          "spieler": "793.806",
+          "hoch": "808.060"
+        },
+        {
           "name": "Path of Exile 2",
-          "spieler": "427.185",
+          "spieler": "473.875",
           "hoch": "529.770"
         },
         {
           "name": "ROB RUN",
-          "spieler": "252.373",
+          "spieler": "289.746",
           "hoch": "391.228"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "208.209",
-          "hoch": "208.209"
+          "spieler": "211.467",
+          "hoch": "211.467"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "149.080",
+          "spieler": "198.025",
           "hoch": "199.777"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "109.575",
+          "spieler": "117.898",
           "hoch": "118.037"
         },
         {
           "name": "War Thunder",
-          "spieler": "104.142",
-          "hoch": "114.152"
+          "spieler": "114.155",
+          "hoch": "114.155"
         },
         {
-          "name": "AION 2",
-          "spieler": "82.680",
-          "hoch": "92.005"
+          "name": "Delta Force",
+          "spieler": "89.994",
+          "hoch": "90.487"
         }
       ],
       "quellen": [
@@ -453,7 +453,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "19.12.2026 13:22",
+    "stand": "19.12.2026 14:29",
     "steam": [
       {
         "titel": "HITMAN WOA - The Undying Pack",
@@ -553,53 +553,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.078.428",
+        "spieler": "1.252.087",
         "hoch": "1.263.672"
       },
       {
-        "name": "Dota 2",
-        "spieler": "711.354",
-        "hoch": "808.060"
-      },
-      {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "642.349",
+        "spieler": "809.677",
         "hoch": "831.914"
       },
       {
+        "name": "Dota 2",
+        "spieler": "793.806",
+        "hoch": "808.060"
+      },
+      {
         "name": "Path of Exile 2",
-        "spieler": "427.185",
+        "spieler": "473.875",
         "hoch": "529.770"
       },
       {
         "name": "ROB RUN",
-        "spieler": "252.373",
+        "spieler": "289.746",
         "hoch": "391.228"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "208.209",
-        "hoch": "208.209"
+        "spieler": "211.467",
+        "hoch": "211.467"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "149.080",
+        "spieler": "198.025",
         "hoch": "199.777"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "109.575",
+        "spieler": "117.898",
         "hoch": "118.037"
       },
       {
         "name": "War Thunder",
-        "spieler": "104.142",
-        "hoch": "114.152"
+        "spieler": "114.155",
+        "hoch": "114.155"
       },
       {
-        "name": "AION 2",
-        "spieler": "82.680",
-        "hoch": "92.005"
+        "name": "Delta Force",
+        "spieler": "89.994",
+        "hoch": "90.487"
       }
     ],
     "quellen": [
