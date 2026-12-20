@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "20.12.2026 16:26"
+    "stand": "20.12.2026 17:43"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "20.12.2026 16:26",
+      "stand": "20.12.2026 17:43",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -131,20 +131,6 @@
           ]
         },
         {
-          "titel": "Vampire Party",
-          "typ": "Zum Behalten",
-          "wert": "1,69 €",
-          "url": "https://store.steampowered.com/app/5711280",
-          "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
-          "bis": "",
-          "bis_iso": "",
-          "screens": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797637102",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797637102",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/1564a9ceae064713b7c5a66788088f7451ee8c1e/ss_1564a9ceae064713b7c5a66788088f7451ee8c1e.1920x1080.jpg?t=1797637102"
-          ]
-        },
-        {
           "titel": "World of Warships – Starterpaket: Ishizuchi",
           "typ": "Zum Behalten",
           "wert": "21,78 €",
@@ -159,17 +145,7 @@
           ]
         }
       ],
-      "epic": [
-        {
-          "titel": "1000xRESIST",
-          "typ": "Geschenk im Spiel",
-          "wert": "",
-          "url": "https://store.epicgames.com/p/1000xresist-fd0537?lang=de",
-          "bild": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg?w=400&h=225&quality=medium&resize=1",
-          "bis": "20.12. 17:00",
-          "bis_iso": "2026-12-20T16:00:00+00:00"
-        }
-      ],
+      "epic": [],
       "gog": [],
       "naechste": [
         {
@@ -181,58 +157,68 @@
           "ab": "21.12. 17:00",
           "ab_iso": "2026-12-21T16:00:00+00:00",
           "store": "Epic Games Store"
+        },
+        {
+          "titel": "Graveyard Keeper",
+          "typ": "Geschenk im Spiel",
+          "wert": "",
+          "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116?lang=de",
+          "bild": "",
+          "ab": "21.12. 17:00",
+          "ab_iso": "2026-12-21T16:00:00+00:00",
+          "store": "Epic Games Store"
         }
       ],
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.233.589",
+          "spieler": "1.134.769",
           "hoch": "1.329.991"
         },
         {
           "name": "Dota 2",
-          "spieler": "874.618",
+          "spieler": "834.646",
           "hoch": "880.269"
         },
         {
+          "name": "Path of Exile 2",
+          "spieler": "577.487",
+          "hoch": "577.487"
+        },
+        {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "630.751",
+          "spieler": "429.220",
           "hoch": "835.362"
         },
         {
-          "name": "Path of Exile 2",
-          "spieler": "564.506",
-          "hoch": "571.484"
-        },
-        {
           "name": "ROB RUN",
-          "spieler": "361.381",
+          "spieler": "384.822",
           "hoch": "410.341"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "209.803",
+          "spieler": "204.848",
           "hoch": "215.683"
         },
         {
-          "name": "Apex Legends™",
-          "spieler": "157.430",
-          "hoch": "205.683"
-        },
-        {
           "name": "Team Fortress 2",
-          "spieler": "115.976",
+          "spieler": "114.767",
           "hoch": "123.443"
         },
         {
+          "name": "Apex Legends™",
+          "spieler": "110.123",
+          "hoch": "205.683"
+        },
+        {
           "name": "War Thunder",
-          "spieler": "113.901",
+          "spieler": "102.524",
           "hoch": "122.493"
         },
         {
           "name": "AION 2",
-          "spieler": "95.280",
-          "hoch": "96.579"
+          "spieler": "94.254",
+          "hoch": "96.117"
         }
       ],
       "quellen": [
@@ -439,7 +425,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "20.12.2026 16:26",
+    "stand": "20.12.2026 17:43",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -470,20 +456,6 @@
         ]
       },
       {
-        "titel": "Vampire Party",
-        "typ": "Zum Behalten",
-        "wert": "1,69 €",
-        "url": "https://store.steampowered.com/app/5711280",
-        "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
-        "bis": "",
-        "bis_iso": "",
-        "screens": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg?t=1797637102",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/d9c3f71245e6285944b9a7743730f711623e04ca/ss_d9c3f71245e6285944b9a7743730f711623e04ca.1920x1080.jpg?t=1797637102",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/1564a9ceae064713b7c5a66788088f7451ee8c1e/ss_1564a9ceae064713b7c5a66788088f7451ee8c1e.1920x1080.jpg?t=1797637102"
-        ]
-      },
-      {
         "titel": "World of Warships – Starterpaket: Ishizuchi",
         "typ": "Zum Behalten",
         "wert": "21,78 €",
@@ -498,17 +470,7 @@
         ]
       }
     ],
-    "epic": [
-      {
-        "titel": "1000xRESIST",
-        "typ": "Geschenk im Spiel",
-        "wert": "",
-        "url": "https://store.epicgames.com/p/1000xresist-fd0537?lang=de",
-        "bild": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg?w=400&h=225&quality=medium&resize=1",
-        "bis": "20.12. 17:00",
-        "bis_iso": "2026-12-20T16:00:00+00:00"
-      }
-    ],
+    "epic": [],
     "gog": [],
     "naechste": [
       {
@@ -520,58 +482,68 @@
         "ab": "21.12. 17:00",
         "ab_iso": "2026-12-21T16:00:00+00:00",
         "store": "Epic Games Store"
+      },
+      {
+        "titel": "Graveyard Keeper",
+        "typ": "Geschenk im Spiel",
+        "wert": "",
+        "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116?lang=de",
+        "bild": "",
+        "ab": "21.12. 17:00",
+        "ab_iso": "2026-12-21T16:00:00+00:00",
+        "store": "Epic Games Store"
       }
     ],
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.233.589",
+        "spieler": "1.134.769",
         "hoch": "1.329.991"
       },
       {
         "name": "Dota 2",
-        "spieler": "874.618",
+        "spieler": "834.646",
         "hoch": "880.269"
       },
       {
+        "name": "Path of Exile 2",
+        "spieler": "577.487",
+        "hoch": "577.487"
+      },
+      {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "630.751",
+        "spieler": "429.220",
         "hoch": "835.362"
       },
       {
-        "name": "Path of Exile 2",
-        "spieler": "564.506",
-        "hoch": "571.484"
-      },
-      {
         "name": "ROB RUN",
-        "spieler": "361.381",
+        "spieler": "384.822",
         "hoch": "410.341"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "209.803",
+        "spieler": "204.848",
         "hoch": "215.683"
       },
       {
-        "name": "Apex Legends™",
-        "spieler": "157.430",
-        "hoch": "205.683"
-      },
-      {
         "name": "Team Fortress 2",
-        "spieler": "115.976",
+        "spieler": "114.767",
         "hoch": "123.443"
       },
       {
+        "name": "Apex Legends™",
+        "spieler": "110.123",
+        "hoch": "205.683"
+      },
+      {
         "name": "War Thunder",
-        "spieler": "113.901",
+        "spieler": "102.524",
         "hoch": "122.493"
       },
       {
         "name": "AION 2",
-        "spieler": "95.280",
-        "hoch": "96.579"
+        "spieler": "94.254",
+        "hoch": "96.117"
       }
     ],
     "quellen": [
