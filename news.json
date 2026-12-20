@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "20.12.2026 10:23"
+    "stand": "20.12.2026 11:20"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "20.12.2026 10:23",
+      "stand": "20.12.2026 11:20",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -186,52 +186,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "826.161",
+          "spieler": "847.272",
           "hoch": "1.320.202"
         },
         {
           "name": "Dota 2",
-          "spieler": "594.305",
+          "spieler": "628.899",
           "hoch": "867.155"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "536.720",
+          "spieler": "478.984",
           "hoch": "842.443"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "363.253",
+          "spieler": "396.572",
           "hoch": "571.484"
         },
         {
-          "name": "Bongo Cat",
-          "spieler": "197.651",
-          "hoch": "212.916"
-        },
-        {
           "name": "ROB RUN",
-          "spieler": "176.518",
+          "spieler": "204.228",
           "hoch": "410.341"
         },
         {
+          "name": "Bongo Cat",
+          "spieler": "202.365",
+          "hoch": "212.916"
+        },
+        {
           "name": "Apex Legends™",
-          "spieler": "136.456",
+          "spieler": "115.351",
           "hoch": "209.205"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "103.095",
+          "spieler": "110.087",
           "hoch": "123.443"
         },
         {
           "name": "War Thunder",
-          "spieler": "73.566",
+          "spieler": "78.375",
           "hoch": "117.422"
         },
         {
           "name": "Warframe",
-          "spieler": "72.409",
+          "spieler": "72.986",
           "hoch": "91.926"
         }
       ],
@@ -439,7 +439,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "20.12.2026 10:23",
+    "stand": "20.12.2026 11:20",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -525,52 +525,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "826.161",
+        "spieler": "847.272",
         "hoch": "1.320.202"
       },
       {
         "name": "Dota 2",
-        "spieler": "594.305",
+        "spieler": "628.899",
         "hoch": "867.155"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "536.720",
+        "spieler": "478.984",
         "hoch": "842.443"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "363.253",
+        "spieler": "396.572",
         "hoch": "571.484"
       },
       {
-        "name": "Bongo Cat",
-        "spieler": "197.651",
-        "hoch": "212.916"
-      },
-      {
         "name": "ROB RUN",
-        "spieler": "176.518",
+        "spieler": "204.228",
         "hoch": "410.341"
       },
       {
+        "name": "Bongo Cat",
+        "spieler": "202.365",
+        "hoch": "212.916"
+      },
+      {
         "name": "Apex Legends™",
-        "spieler": "136.456",
+        "spieler": "115.351",
         "hoch": "209.205"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "103.095",
+        "spieler": "110.087",
         "hoch": "123.443"
       },
       {
         "name": "War Thunder",
-        "spieler": "73.566",
+        "spieler": "78.375",
         "hoch": "117.422"
       },
       {
         "name": "Warframe",
-        "spieler": "72.409",
+        "spieler": "72.986",
         "hoch": "91.926"
       }
     ],
