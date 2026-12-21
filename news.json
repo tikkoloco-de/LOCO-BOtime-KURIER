@@ -3,8 +3,8 @@
     "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
-    "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "21.12.2026 17:31"
+    "aufhaenger": "Gratis: Avatar Legends: The Fighting Game - Tagah Character Pack (statt 6,99 €)",
+    "stand": "21.12.2026 18:28"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,8 +100,22 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "21.12.2026 17:31",
+      "stand": "21.12.2026 18:28",
       "steam": [
+        {
+          "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+          "typ": "Zum Behalten",
+          "wert": "6,99 €",
+          "url": "https://store.steampowered.com/app/5557680",
+          "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797872498",
+          "bis": "",
+          "bis_iso": "",
+          "screens": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/1d112588a164e8d276c715d26eb483dcd5fc1f97/ss_1d112588a164e8d276c715d26eb483dcd5fc1f97.1920x1080.jpg?t=1797872498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/5b4df401b8f9bbb1d93c81fd9479465934519718/ss_5b4df401b8f9bbb1d93c81fd9479465934519718.1920x1080.jpg?t=1797872498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/700c98a69ddc87a06c20b05311fd462aac9a7a6b/ss_700c98a69ddc87a06c20b05311fd462aac9a7a6b.1920x1080.jpg?t=1797872498"
+          ]
+        },
         {
           "titel": "The Holiday Express",
           "typ": "Zum Behalten",
@@ -136,8 +150,8 @@
           "wert": "21,78 €",
           "url": "https://store.steampowered.com/app/844890",
           "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
-          "bis": "18.12. 01:00",
-          "bis_iso": "2026-12-18T00:00:00",
+          "bis": "21.12. 01:00",
+          "bis_iso": "2026-12-21T00:00:00",
           "screens": [
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c615264c8059fd6c771f9323c03e0a8f4423f16a/ss_c615264c8059fd6c771f9323c03e0a8f4423f16a.1920x1080.jpg?t=1794565828",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d/ss_5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d.1920x1080.jpg?t=1794565828",
@@ -172,53 +186,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.031.092",
+          "spieler": "1.032.401",
           "hoch": "1.182.415"
         },
         {
           "name": "Dota 2",
-          "spieler": "755.260",
-          "hoch": "831.682"
+          "spieler": "731.933",
+          "hoch": "791.426"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "477.688",
+          "spieler": "494.168",
           "hoch": "592.303"
         },
         {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "434.555",
-          "hoch": "810.945"
-        },
-        {
           "name": "ROB RUN",
-          "spieler": "342.919",
+          "spieler": "373.714",
           "hoch": "430.085"
         },
         {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "322.434",
+          "hoch": "810.945"
+        },
+        {
           "name": "Bongo Cat",
-          "spieler": "200.066",
+          "spieler": "197.055",
           "hoch": "206.561"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "119.442",
+          "spieler": "117.416",
           "hoch": "125.203"
         },
         {
-          "name": "Apex Legends™",
-          "spieler": "105.416",
-          "hoch": "194.982"
-        },
-        {
           "name": "War Thunder",
-          "spieler": "91.196",
-          "hoch": "101.679"
+          "spieler": "87.102",
+          "hoch": "101.448"
         },
         {
           "name": "AION 2",
-          "spieler": "81.931",
-          "hoch": "94.201"
+          "spieler": "82.840",
+          "hoch": "92.714"
+        },
+        {
+          "name": "Apex Legends™",
+          "spieler": "81.315",
+          "hoch": "194.982"
         }
       ],
       "quellen": [
@@ -425,8 +439,22 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "21.12.2026 17:31",
+    "stand": "21.12.2026 18:28",
     "steam": [
+      {
+        "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+        "typ": "Zum Behalten",
+        "wert": "6,99 €",
+        "url": "https://store.steampowered.com/app/5557680",
+        "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797872498",
+        "bis": "",
+        "bis_iso": "",
+        "screens": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/1d112588a164e8d276c715d26eb483dcd5fc1f97/ss_1d112588a164e8d276c715d26eb483dcd5fc1f97.1920x1080.jpg?t=1797872498",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/5b4df401b8f9bbb1d93c81fd9479465934519718/ss_5b4df401b8f9bbb1d93c81fd9479465934519718.1920x1080.jpg?t=1797872498",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/700c98a69ddc87a06c20b05311fd462aac9a7a6b/ss_700c98a69ddc87a06c20b05311fd462aac9a7a6b.1920x1080.jpg?t=1797872498"
+        ]
+      },
       {
         "titel": "The Holiday Express",
         "typ": "Zum Behalten",
@@ -461,8 +489,8 @@
         "wert": "21,78 €",
         "url": "https://store.steampowered.com/app/844890",
         "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
-        "bis": "18.12. 01:00",
-        "bis_iso": "2026-12-18T00:00:00",
+        "bis": "21.12. 01:00",
+        "bis_iso": "2026-12-21T00:00:00",
         "screens": [
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c615264c8059fd6c771f9323c03e0a8f4423f16a/ss_c615264c8059fd6c771f9323c03e0a8f4423f16a.1920x1080.jpg?t=1794565828",
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d/ss_5ea4ced6b7e14ecb4c6a048c1ed2c3b676037d8d.1920x1080.jpg?t=1794565828",
@@ -497,53 +525,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.031.092",
+        "spieler": "1.032.401",
         "hoch": "1.182.415"
       },
       {
         "name": "Dota 2",
-        "spieler": "755.260",
-        "hoch": "831.682"
+        "spieler": "731.933",
+        "hoch": "791.426"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "477.688",
+        "spieler": "494.168",
         "hoch": "592.303"
       },
       {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "434.555",
-        "hoch": "810.945"
-      },
-      {
         "name": "ROB RUN",
-        "spieler": "342.919",
+        "spieler": "373.714",
         "hoch": "430.085"
       },
       {
+        "name": "PUBG: BATTLEGROUNDS",
+        "spieler": "322.434",
+        "hoch": "810.945"
+      },
+      {
         "name": "Bongo Cat",
-        "spieler": "200.066",
+        "spieler": "197.055",
         "hoch": "206.561"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "119.442",
+        "spieler": "117.416",
         "hoch": "125.203"
       },
       {
-        "name": "Apex Legends™",
-        "spieler": "105.416",
-        "hoch": "194.982"
-      },
-      {
         "name": "War Thunder",
-        "spieler": "91.196",
-        "hoch": "101.679"
+        "spieler": "87.102",
+        "hoch": "101.448"
       },
       {
         "name": "AION 2",
-        "spieler": "81.931",
-        "hoch": "94.201"
+        "spieler": "82.840",
+        "hoch": "92.714"
+      },
+      {
+        "name": "Apex Legends™",
+        "spieler": "81.315",
+        "hoch": "194.982"
       }
     ],
     "quellen": [
