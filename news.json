@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: Avatar Legends: The Fighting Game - Tagah Character Pack (statt 6,99 €)",
-    "stand": "22.12.2026 15:37"
+    "stand": "22.12.2026 16:34"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "22.12.2026 15:37",
+      "stand": "22.12.2026 16:34",
       "steam": [
         {
           "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -163,13 +163,23 @@
       "gog": [],
       "naechste": [
         {
+          "titel": "Dungeon Clawler",
+          "typ": "Geschenk im Spiel",
+          "wert": "",
+          "url": "https://store.epicgames.com/p/dungeon-clawler-e9f16f?lang=de",
+          "bild": "",
+          "ab": "22.12. 17:00",
+          "ab_iso": "2026-12-22T16:00:00+00:00",
+          "store": "Epic Games Store"
+        },
+        {
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
           "wert": "",
           "url": "",
           "bild": "",
-          "ab": "22.12. 17:00",
-          "ab_iso": "2026-12-22T16:00:00+00:00",
+          "ab": "23.12. 17:00",
+          "ab_iso": "2026-12-23T16:00:00+00:00",
           "store": "Epic Games Store"
         },
         {
@@ -186,53 +196,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.195.241",
+          "spieler": "1.129.413",
           "hoch": "1.211.235"
         },
         {
+          "name": "Dota 2",
+          "spieler": "760.625",
+          "hoch": "769.534"
+        },
+        {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "767.344",
+          "spieler": "627.205",
           "hoch": "817.795"
         },
         {
-          "name": "Dota 2",
-          "spieler": "748.798",
-          "hoch": "774.961"
-        },
-        {
           "name": "Path of Exile 2",
-          "spieler": "423.284",
+          "spieler": "446.641",
           "hoch": "519.730"
         },
         {
           "name": "ROB RUN",
-          "spieler": "293.001",
+          "spieler": "314.729",
           "hoch": "407.123"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "203.974",
-          "hoch": "206.561"
+          "spieler": "199.971",
+          "hoch": "205.409"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "184.761",
+          "spieler": "149.739",
           "hoch": "197.101"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "118.051",
+          "spieler": "119.540",
           "hoch": "120.220"
         },
         {
           "name": "War Thunder",
-          "spieler": "106.739",
+          "spieler": "102.268",
           "hoch": "109.404"
         },
         {
           "name": "Warframe",
-          "spieler": "81.890",
-          "hoch": "86.637"
+          "spieler": "78.921",
+          "hoch": "82.432"
         }
       ],
       "quellen": [
@@ -439,7 +449,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "22.12.2026 15:37",
+    "stand": "22.12.2026 16:34",
     "steam": [
       {
         "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -502,13 +512,23 @@
     "gog": [],
     "naechste": [
       {
+        "titel": "Dungeon Clawler",
+        "typ": "Geschenk im Spiel",
+        "wert": "",
+        "url": "https://store.epicgames.com/p/dungeon-clawler-e9f16f?lang=de",
+        "bild": "",
+        "ab": "22.12. 17:00",
+        "ab_iso": "2026-12-22T16:00:00+00:00",
+        "store": "Epic Games Store"
+      },
+      {
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
         "wert": "",
         "url": "",
         "bild": "",
-        "ab": "22.12. 17:00",
-        "ab_iso": "2026-12-22T16:00:00+00:00",
+        "ab": "23.12. 17:00",
+        "ab_iso": "2026-12-23T16:00:00+00:00",
         "store": "Epic Games Store"
       },
       {
@@ -525,53 +545,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.195.241",
+        "spieler": "1.129.413",
         "hoch": "1.211.235"
       },
       {
+        "name": "Dota 2",
+        "spieler": "760.625",
+        "hoch": "769.534"
+      },
+      {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "767.344",
+        "spieler": "627.205",
         "hoch": "817.795"
       },
       {
-        "name": "Dota 2",
-        "spieler": "748.798",
-        "hoch": "774.961"
-      },
-      {
         "name": "Path of Exile 2",
-        "spieler": "423.284",
+        "spieler": "446.641",
         "hoch": "519.730"
       },
       {
         "name": "ROB RUN",
-        "spieler": "293.001",
+        "spieler": "314.729",
         "hoch": "407.123"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "203.974",
-        "hoch": "206.561"
+        "spieler": "199.971",
+        "hoch": "205.409"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "184.761",
+        "spieler": "149.739",
         "hoch": "197.101"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "118.051",
+        "spieler": "119.540",
         "hoch": "120.220"
       },
       {
         "name": "War Thunder",
-        "spieler": "106.739",
+        "spieler": "102.268",
         "hoch": "109.404"
       },
       {
         "name": "Warframe",
-        "spieler": "81.890",
-        "hoch": "86.637"
+        "spieler": "78.921",
+        "hoch": "82.432"
       }
     ],
     "quellen": [
