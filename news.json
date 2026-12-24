@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: Avatar Legends: The Fighting Game - Tagah Character Pack (statt 6,99 €)",
-    "stand": "24.12.2026 16:34"
+    "stand": "24.12.2026 17:33"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "24.12.2026 16:34",
+      "stand": "24.12.2026 17:33",
       "steam": [
         {
           "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -161,13 +161,13 @@
       ],
       "epic": [
         {
-          "titel": "Fortune Seller",
+          "titel": "Sea of Stars: Sunset Edition",
           "typ": "Geschenk im Spiel",
           "wert": "",
-          "url": "https://store.epicgames.com/p/fortune-seller-218103?lang=de",
-          "bild": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg?w=400&h=225&quality=medium&resize=1",
-          "bis": "24.12. 17:00",
-          "bis_iso": "2026-12-24T16:00:00+00:00"
+          "url": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97?lang=de",
+          "bild": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg?w=400&h=225&quality=medium&resize=1",
+          "bis": "25.12. 17:00",
+          "bis_iso": "2026-12-25T16:00:00+00:00"
         }
       ],
       "gog": [],
@@ -178,60 +178,60 @@
           "wert": "",
           "url": "",
           "bild": "",
-          "ab": "24.12. 17:00",
-          "ab_iso": "2026-12-24T16:00:00+00:00",
+          "ab": "25.12. 17:00",
+          "ab_iso": "2026-12-25T16:00:00+00:00",
           "store": "Epic Games Store"
         }
       ],
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.140.913",
+          "spieler": "1.033.027",
           "hoch": "1.255.940"
         },
         {
           "name": "Dota 2",
-          "spieler": "774.050",
+          "spieler": "760.665",
           "hoch": "774.351"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "724.482",
+          "spieler": "480.987",
           "hoch": "891.468"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "415.160",
+          "spieler": "420.621",
           "hoch": "477.631"
         },
         {
           "name": "ROB RUN",
-          "spieler": "269.158",
+          "spieler": "281.057",
           "hoch": "380.250"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "196.521",
+          "spieler": "191.257",
           "hoch": "198.383"
         },
         {
+          "name": "Team Fortress 2",
+          "spieler": "121.010",
+          "hoch": "121.989"
+        },
+        {
           "name": "Apex Legends™",
-          "spieler": "163.602",
+          "spieler": "113.747",
           "hoch": "200.389"
         },
         {
-          "name": "Team Fortress 2",
-          "spieler": "121.944",
-          "hoch": "121.944"
-        },
-        {
           "name": "War Thunder",
-          "spieler": "104.664",
+          "spieler": "90.482",
           "hoch": "112.240"
         },
         {
           "name": "Crab Game",
-          "spieler": "84.333",
+          "spieler": "84.050",
           "hoch": "84.444"
         }
       ],
@@ -439,7 +439,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "24.12.2026 16:34",
+    "stand": "24.12.2026 17:33",
     "steam": [
       {
         "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -500,13 +500,13 @@
     ],
     "epic": [
       {
-        "titel": "Fortune Seller",
+        "titel": "Sea of Stars: Sunset Edition",
         "typ": "Geschenk im Spiel",
         "wert": "",
-        "url": "https://store.epicgames.com/p/fortune-seller-218103?lang=de",
-        "bild": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg?w=400&h=225&quality=medium&resize=1",
-        "bis": "24.12. 17:00",
-        "bis_iso": "2026-12-24T16:00:00+00:00"
+        "url": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97?lang=de",
+        "bild": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg?w=400&h=225&quality=medium&resize=1",
+        "bis": "25.12. 17:00",
+        "bis_iso": "2026-12-25T16:00:00+00:00"
       }
     ],
     "gog": [],
@@ -517,60 +517,60 @@
         "wert": "",
         "url": "",
         "bild": "",
-        "ab": "24.12. 17:00",
-        "ab_iso": "2026-12-24T16:00:00+00:00",
+        "ab": "25.12. 17:00",
+        "ab_iso": "2026-12-25T16:00:00+00:00",
         "store": "Epic Games Store"
       }
     ],
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.140.913",
+        "spieler": "1.033.027",
         "hoch": "1.255.940"
       },
       {
         "name": "Dota 2",
-        "spieler": "774.050",
+        "spieler": "760.665",
         "hoch": "774.351"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "724.482",
+        "spieler": "480.987",
         "hoch": "891.468"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "415.160",
+        "spieler": "420.621",
         "hoch": "477.631"
       },
       {
         "name": "ROB RUN",
-        "spieler": "269.158",
+        "spieler": "281.057",
         "hoch": "380.250"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "196.521",
+        "spieler": "191.257",
         "hoch": "198.383"
       },
       {
+        "name": "Team Fortress 2",
+        "spieler": "121.010",
+        "hoch": "121.989"
+      },
+      {
         "name": "Apex Legends™",
-        "spieler": "163.602",
+        "spieler": "113.747",
         "hoch": "200.389"
       },
       {
-        "name": "Team Fortress 2",
-        "spieler": "121.944",
-        "hoch": "121.944"
-      },
-      {
         "name": "War Thunder",
-        "spieler": "104.664",
+        "spieler": "90.482",
         "hoch": "112.240"
       },
       {
         "name": "Crab Game",
-        "spieler": "84.333",
+        "spieler": "84.050",
         "hoch": "84.444"
       }
     ],
