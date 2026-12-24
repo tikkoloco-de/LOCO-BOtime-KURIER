@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: Avatar Legends: The Fighting Game - Tagah Character Pack (statt 6,99 €)",
-    "stand": "24.12.2026 15:37"
+    "stand": "24.12.2026 16:34"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "24.12.2026 15:37",
+      "stand": "24.12.2026 16:34",
       "steam": [
         {
           "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -186,52 +186,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.244.334",
-          "hoch": "1.297.530"
-        },
-        {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "870.167",
-          "hoch": "891.468"
+          "spieler": "1.140.913",
+          "hoch": "1.255.940"
         },
         {
           "name": "Dota 2",
-          "spieler": "768.502",
-          "hoch": "769.977"
+          "spieler": "774.050",
+          "hoch": "774.351"
+        },
+        {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "724.482",
+          "hoch": "891.468"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "406.608",
+          "spieler": "415.160",
           "hoch": "477.631"
         },
         {
           "name": "ROB RUN",
-          "spieler": "262.410",
+          "spieler": "269.158",
           "hoch": "380.250"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "198.380",
+          "spieler": "196.521",
           "hoch": "198.383"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "195.966",
+          "spieler": "163.602",
           "hoch": "200.389"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "120.032",
-          "hoch": "122.182"
+          "spieler": "121.944",
+          "hoch": "121.944"
         },
         {
           "name": "War Thunder",
-          "spieler": "111.662",
+          "spieler": "104.664",
           "hoch": "112.240"
         },
         {
           "name": "Crab Game",
-          "spieler": "84.444",
+          "spieler": "84.333",
           "hoch": "84.444"
         }
       ],
@@ -439,7 +439,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "24.12.2026 15:37",
+    "stand": "24.12.2026 16:34",
     "steam": [
       {
         "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -525,52 +525,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.244.334",
-        "hoch": "1.297.530"
-      },
-      {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "870.167",
-        "hoch": "891.468"
+        "spieler": "1.140.913",
+        "hoch": "1.255.940"
       },
       {
         "name": "Dota 2",
-        "spieler": "768.502",
-        "hoch": "769.977"
+        "spieler": "774.050",
+        "hoch": "774.351"
+      },
+      {
+        "name": "PUBG: BATTLEGROUNDS",
+        "spieler": "724.482",
+        "hoch": "891.468"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "406.608",
+        "spieler": "415.160",
         "hoch": "477.631"
       },
       {
         "name": "ROB RUN",
-        "spieler": "262.410",
+        "spieler": "269.158",
         "hoch": "380.250"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "198.380",
+        "spieler": "196.521",
         "hoch": "198.383"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "195.966",
+        "spieler": "163.602",
         "hoch": "200.389"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "120.032",
-        "hoch": "122.182"
+        "spieler": "121.944",
+        "hoch": "121.944"
       },
       {
         "name": "War Thunder",
-        "spieler": "111.662",
+        "spieler": "104.664",
         "hoch": "112.240"
       },
       {
         "name": "Crab Game",
-        "spieler": "84.444",
+        "spieler": "84.333",
         "hoch": "84.444"
       }
     ],
