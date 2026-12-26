@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: Avatar Legends: The Fighting Game - Tagah Character Pack (statt 6,99 €)",
-    "stand": "26.12.2026 22:20"
+    "stand": "26.12.2026 23:19"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "26.12.2026 22:20",
+      "stand": "26.12.2026 23:19",
       "steam": [
         {
           "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -172,53 +172,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.119.127",
+          "spieler": "1.030.078",
           "hoch": "1.366.514"
         },
         {
           "name": "Dota 2",
-          "spieler": "700.857",
+          "spieler": "625.087",
           "hoch": "862.540"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "509.563",
+          "spieler": "492.989",
           "hoch": "510.832"
         },
         {
           "name": "ROB RUN",
-          "spieler": "391.240",
+          "spieler": "380.461",
           "hoch": "391.647"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "217.287",
+          "spieler": "182.177",
           "hoch": "927.766"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "184.489",
+          "spieler": "181.592",
           "hoch": "199.524"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "123.098",
+          "spieler": "120.169",
           "hoch": "124.547"
         },
         {
           "name": "Tom Clancy's Rainbow Six Siege",
-          "spieler": "89.498",
-          "hoch": "89.498"
+          "spieler": "90.686",
+          "hoch": "91.183"
         },
         {
           "name": "Crab Game",
-          "spieler": "84.492",
+          "spieler": "84.384",
           "hoch": "84.660"
         },
         {
-          "name": "War Thunder",
-          "spieler": "80.069",
-          "hoch": "115.549"
+          "name": "Marvel Rivals",
+          "spieler": "80.325",
+          "hoch": "80.325"
         }
       ],
       "quellen": [
@@ -425,7 +425,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "26.12.2026 22:20",
+    "stand": "26.12.2026 23:19",
     "steam": [
       {
         "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -497,53 +497,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.119.127",
+        "spieler": "1.030.078",
         "hoch": "1.366.514"
       },
       {
         "name": "Dota 2",
-        "spieler": "700.857",
+        "spieler": "625.087",
         "hoch": "862.540"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "509.563",
+        "spieler": "492.989",
         "hoch": "510.832"
       },
       {
         "name": "ROB RUN",
-        "spieler": "391.240",
+        "spieler": "380.461",
         "hoch": "391.647"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "217.287",
+        "spieler": "182.177",
         "hoch": "927.766"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "184.489",
+        "spieler": "181.592",
         "hoch": "199.524"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "123.098",
+        "spieler": "120.169",
         "hoch": "124.547"
       },
       {
         "name": "Tom Clancy's Rainbow Six Siege",
-        "spieler": "89.498",
-        "hoch": "89.498"
+        "spieler": "90.686",
+        "hoch": "91.183"
       },
       {
         "name": "Crab Game",
-        "spieler": "84.492",
+        "spieler": "84.384",
         "hoch": "84.660"
       },
       {
-        "name": "War Thunder",
-        "spieler": "80.069",
-        "hoch": "115.549"
+        "name": "Marvel Rivals",
+        "spieler": "80.325",
+        "hoch": "80.325"
       }
     ],
     "quellen": [
