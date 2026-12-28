@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: Avatar Legends: The Fighting Game - Tagah Character Pack (statt 6,99 €)",
-    "stand": "28.12.2026 16:36"
+    "stand": "28.12.2026 17:37"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "28.12.2026 16:36",
+      "stand": "28.12.2026 17:37",
       "steam": [
         {
           "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -147,27 +147,17 @@
       ],
       "epic": [
         {
-          "titel": "Monument Valley 3",
-          "typ": "Zum Behalten",
-          "wert": "",
-          "url": "https://store.epicgames.com/p/monument-valley-3-e8f642?lang=de",
-          "bild": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png?w=400&h=225&quality=medium&resize=1",
-          "bis": "28.12. 17:00",
-          "bis_iso": "2026-12-28T16:00:00+00:00"
-        }
-      ],
-      "gog": [],
-      "naechste": [
-        {
           "titel": "Alien: Isolation",
           "typ": "Zum Behalten",
           "wert": "",
           "url": "https://store.epicgames.com/p/alien-isolation?lang=de",
-          "bild": "",
-          "ab": "28.12. 17:00",
-          "ab_iso": "2026-12-28T16:00:00+00:00",
-          "store": "Epic Games Store"
-        },
+          "bild": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg?w=400&h=225&quality=medium&resize=1",
+          "bis": "29.12. 17:00",
+          "bis_iso": "2026-12-29T16:00:00+00:00"
+        }
+      ],
+      "gog": [],
+      "naechste": [
         {
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
@@ -182,53 +172,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.158.518",
+          "spieler": "1.106.212",
           "hoch": "1.238.338"
         },
         {
           "name": "Dota 2",
-          "spieler": "756.586",
-          "hoch": "846.084"
-        },
-        {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "667.158",
-          "hoch": "896.419"
+          "spieler": "738.316",
+          "hoch": "815.487"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "442.344",
+          "spieler": "461.922",
           "hoch": "527.219"
         },
         {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "457.293",
+          "hoch": "896.419"
+        },
+        {
           "name": "ROB RUN",
-          "spieler": "304.241",
+          "spieler": "329.546",
           "hoch": "403.087"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "197.950",
+          "spieler": "190.154",
           "hoch": "203.147"
         },
         {
-          "name": "ALL PASSENGERS BUCKLE UP Demo",
-          "spieler": "186.947",
-          "hoch": "303.682"
-        },
-        {
-          "name": "Apex Legends™",
-          "spieler": "157.359",
-          "hoch": "199.918"
-        },
-        {
           "name": "Team Fortress 2",
-          "spieler": "119.296",
+          "spieler": "118.667",
           "hoch": "124.597"
         },
         {
+          "name": "Apex Legends™",
+          "spieler": "115.869",
+          "hoch": "199.918"
+        },
+        {
           "name": "War Thunder",
-          "spieler": "99.443",
+          "spieler": "91.373",
           "hoch": "106.294"
+        },
+        {
+          "name": "ALL PASSENGERS BUCKLE UP Demo",
+          "spieler": "85.864",
+          "hoch": "303.682"
         }
       ],
       "quellen": [
@@ -435,7 +425,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "28.12.2026 16:36",
+    "stand": "28.12.2026 17:37",
     "steam": [
       {
         "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -482,27 +472,17 @@
     ],
     "epic": [
       {
-        "titel": "Monument Valley 3",
-        "typ": "Zum Behalten",
-        "wert": "",
-        "url": "https://store.epicgames.com/p/monument-valley-3-e8f642?lang=de",
-        "bild": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png?w=400&h=225&quality=medium&resize=1",
-        "bis": "28.12. 17:00",
-        "bis_iso": "2026-12-28T16:00:00+00:00"
-      }
-    ],
-    "gog": [],
-    "naechste": [
-      {
         "titel": "Alien: Isolation",
         "typ": "Zum Behalten",
         "wert": "",
         "url": "https://store.epicgames.com/p/alien-isolation?lang=de",
-        "bild": "",
-        "ab": "28.12. 17:00",
-        "ab_iso": "2026-12-28T16:00:00+00:00",
-        "store": "Epic Games Store"
-      },
+        "bild": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg?w=400&h=225&quality=medium&resize=1",
+        "bis": "29.12. 17:00",
+        "bis_iso": "2026-12-29T16:00:00+00:00"
+      }
+    ],
+    "gog": [],
+    "naechste": [
       {
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
@@ -517,53 +497,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.158.518",
+        "spieler": "1.106.212",
         "hoch": "1.238.338"
       },
       {
         "name": "Dota 2",
-        "spieler": "756.586",
-        "hoch": "846.084"
-      },
-      {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "667.158",
-        "hoch": "896.419"
+        "spieler": "738.316",
+        "hoch": "815.487"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "442.344",
+        "spieler": "461.922",
         "hoch": "527.219"
       },
       {
+        "name": "PUBG: BATTLEGROUNDS",
+        "spieler": "457.293",
+        "hoch": "896.419"
+      },
+      {
         "name": "ROB RUN",
-        "spieler": "304.241",
+        "spieler": "329.546",
         "hoch": "403.087"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "197.950",
+        "spieler": "190.154",
         "hoch": "203.147"
       },
       {
-        "name": "ALL PASSENGERS BUCKLE UP Demo",
-        "spieler": "186.947",
-        "hoch": "303.682"
-      },
-      {
-        "name": "Apex Legends™",
-        "spieler": "157.359",
-        "hoch": "199.918"
-      },
-      {
         "name": "Team Fortress 2",
-        "spieler": "119.296",
+        "spieler": "118.667",
         "hoch": "124.597"
       },
       {
+        "name": "Apex Legends™",
+        "spieler": "115.869",
+        "hoch": "199.918"
+      },
+      {
         "name": "War Thunder",
-        "spieler": "99.443",
+        "spieler": "91.373",
         "hoch": "106.294"
+      },
+      {
+        "name": "ALL PASSENGERS BUCKLE UP Demo",
+        "spieler": "85.864",
+        "hoch": "303.682"
       }
     ],
     "quellen": [
