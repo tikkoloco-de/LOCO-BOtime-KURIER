@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: Avatar Legends: The Fighting Game - Tagah Character Pack (statt 6,99 €)",
-    "stand": "28.12.2026 15:41"
+    "stand": "28.12.2026 16:36"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "28.12.2026 15:41",
+      "stand": "28.12.2026 16:36",
       "steam": [
         {
           "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -159,65 +159,75 @@
       "gog": [],
       "naechste": [
         {
+          "titel": "Alien: Isolation",
+          "typ": "Zum Behalten",
+          "wert": "",
+          "url": "https://store.epicgames.com/p/alien-isolation?lang=de",
+          "bild": "",
+          "ab": "28.12. 17:00",
+          "ab_iso": "2026-12-28T16:00:00+00:00",
+          "store": "Epic Games Store"
+        },
+        {
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
           "wert": "",
           "url": "https://store.epicgames.com/free-games?lang=de",
           "bild": "",
-          "ab": "28.12. 17:00",
-          "ab_iso": "2026-12-28T16:00:00+00:00",
+          "ab": "29.12. 17:00",
+          "ab_iso": "2026-12-29T16:00:00+00:00",
           "store": "Epic Games Store"
         }
       ],
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.238.338",
-          "hoch": "1.337.288"
-        },
-        {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "871.132",
-          "hoch": "896.419"
+          "spieler": "1.158.518",
+          "hoch": "1.238.338"
         },
         {
           "name": "Dota 2",
-          "spieler": "742.598",
-          "hoch": "856.713"
+          "spieler": "756.586",
+          "hoch": "846.084"
+        },
+        {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "667.158",
+          "hoch": "896.419"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "412.924",
+          "spieler": "442.344",
           "hoch": "527.219"
         },
         {
-          "name": "ALL PASSENGERS BUCKLE UP Demo",
-          "spieler": "298.048",
-          "hoch": "303.682"
-        },
-        {
           "name": "ROB RUN",
-          "spieler": "274.666",
+          "spieler": "304.241",
           "hoch": "403.087"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "199.668",
+          "spieler": "197.950",
           "hoch": "203.147"
         },
         {
+          "name": "ALL PASSENGERS BUCKLE UP Demo",
+          "spieler": "186.947",
+          "hoch": "303.682"
+        },
+        {
           "name": "Apex Legends™",
-          "spieler": "196.663",
+          "spieler": "157.359",
           "hoch": "199.918"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "118.505",
-          "hoch": "125.015"
+          "spieler": "119.296",
+          "hoch": "124.597"
         },
         {
           "name": "War Thunder",
-          "spieler": "106.261",
+          "spieler": "99.443",
           "hoch": "106.294"
         }
       ],
@@ -425,7 +435,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "28.12.2026 15:41",
+    "stand": "28.12.2026 16:36",
     "steam": [
       {
         "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
@@ -484,65 +494,75 @@
     "gog": [],
     "naechste": [
       {
+        "titel": "Alien: Isolation",
+        "typ": "Zum Behalten",
+        "wert": "",
+        "url": "https://store.epicgames.com/p/alien-isolation?lang=de",
+        "bild": "",
+        "ab": "28.12. 17:00",
+        "ab_iso": "2026-12-28T16:00:00+00:00",
+        "store": "Epic Games Store"
+      },
+      {
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
         "wert": "",
         "url": "https://store.epicgames.com/free-games?lang=de",
         "bild": "",
-        "ab": "28.12. 17:00",
-        "ab_iso": "2026-12-28T16:00:00+00:00",
+        "ab": "29.12. 17:00",
+        "ab_iso": "2026-12-29T16:00:00+00:00",
         "store": "Epic Games Store"
       }
     ],
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.238.338",
-        "hoch": "1.337.288"
-      },
-      {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "871.132",
-        "hoch": "896.419"
+        "spieler": "1.158.518",
+        "hoch": "1.238.338"
       },
       {
         "name": "Dota 2",
-        "spieler": "742.598",
-        "hoch": "856.713"
+        "spieler": "756.586",
+        "hoch": "846.084"
+      },
+      {
+        "name": "PUBG: BATTLEGROUNDS",
+        "spieler": "667.158",
+        "hoch": "896.419"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "412.924",
+        "spieler": "442.344",
         "hoch": "527.219"
       },
       {
-        "name": "ALL PASSENGERS BUCKLE UP Demo",
-        "spieler": "298.048",
-        "hoch": "303.682"
-      },
-      {
         "name": "ROB RUN",
-        "spieler": "274.666",
+        "spieler": "304.241",
         "hoch": "403.087"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "199.668",
+        "spieler": "197.950",
         "hoch": "203.147"
       },
       {
+        "name": "ALL PASSENGERS BUCKLE UP Demo",
+        "spieler": "186.947",
+        "hoch": "303.682"
+      },
+      {
         "name": "Apex Legends™",
-        "spieler": "196.663",
+        "spieler": "157.359",
         "hoch": "199.918"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "118.505",
-        "hoch": "125.015"
+        "spieler": "119.296",
+        "hoch": "124.597"
       },
       {
         "name": "War Thunder",
-        "spieler": "106.261",
+        "spieler": "99.443",
         "hoch": "106.294"
       }
     ],
