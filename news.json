@@ -3,8 +3,8 @@
     "datum": "Donnerstag, 17. Dezember 2026 · Ausgabe 01",
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
-    "aufhaenger": "Gratis: Avatar Legends: The Fighting Game - Tagah Character Pack (statt 6,99 €)",
-    "stand": "28.12.2026 17:37"
+    "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
+    "stand": "28.12.2026 18:33"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,22 +100,8 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "28.12.2026 17:37",
+      "stand": "28.12.2026 18:33",
       "steam": [
-        {
-          "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
-          "typ": "Zum Behalten",
-          "wert": "6,99 €",
-          "url": "https://store.steampowered.com/app/5557680",
-          "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
-          "bis": "",
-          "bis_iso": "",
-          "screens": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/1d112588a164e8d276c715d26eb483dcd5fc1f97/ss_1d112588a164e8d276c715d26eb483dcd5fc1f97.1920x1080.jpg?t=1797908661",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/5b4df401b8f9bbb1d93c81fd9479465934519718/ss_5b4df401b8f9bbb1d93c81fd9479465934519718.1920x1080.jpg?t=1797908661",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/700c98a69ddc87a06c20b05311fd462aac9a7a6b/ss_700c98a69ddc87a06c20b05311fd462aac9a7a6b.1920x1080.jpg?t=1797908661"
-          ]
-        },
         {
           "titel": "The Holiday Express",
           "typ": "Zum Behalten",
@@ -172,53 +158,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.106.212",
+          "spieler": "1.111.991",
           "hoch": "1.238.338"
         },
         {
           "name": "Dota 2",
-          "spieler": "738.316",
-          "hoch": "815.487"
+          "spieler": "721.790",
+          "hoch": "789.332"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "461.922",
+          "spieler": "470.849",
           "hoch": "527.219"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "457.293",
+          "spieler": "358.692",
           "hoch": "896.419"
         },
         {
           "name": "ROB RUN",
-          "spieler": "329.546",
+          "spieler": "352.698",
           "hoch": "403.087"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "190.154",
+          "spieler": "185.637",
           "hoch": "203.147"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "118.667",
+          "spieler": "121.218",
           "hoch": "124.597"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "115.869",
+          "spieler": "95.487",
           "hoch": "199.918"
         },
         {
           "name": "War Thunder",
-          "spieler": "91.373",
+          "spieler": "87.094",
           "hoch": "106.294"
         },
         {
-          "name": "ALL PASSENGERS BUCKLE UP Demo",
-          "spieler": "85.864",
-          "hoch": "303.682"
+          "name": "Crab Game",
+          "spieler": "84.533",
+          "hoch": "84.533"
         }
       ],
       "quellen": [
@@ -425,22 +411,8 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "28.12.2026 17:37",
+    "stand": "28.12.2026 18:33",
     "steam": [
-      {
-        "titel": "Avatar Legends: The Fighting Game - Tagah Character Pack",
-        "typ": "Zum Behalten",
-        "wert": "6,99 €",
-        "url": "https://store.steampowered.com/app/5557680",
-        "bild": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
-        "bis": "",
-        "bis_iso": "",
-        "screens": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/1d112588a164e8d276c715d26eb483dcd5fc1f97/ss_1d112588a164e8d276c715d26eb483dcd5fc1f97.1920x1080.jpg?t=1797908661",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/5b4df401b8f9bbb1d93c81fd9479465934519718/ss_5b4df401b8f9bbb1d93c81fd9479465934519718.1920x1080.jpg?t=1797908661",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/700c98a69ddc87a06c20b05311fd462aac9a7a6b/ss_700c98a69ddc87a06c20b05311fd462aac9a7a6b.1920x1080.jpg?t=1797908661"
-        ]
-      },
       {
         "titel": "The Holiday Express",
         "typ": "Zum Behalten",
@@ -497,53 +469,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.106.212",
+        "spieler": "1.111.991",
         "hoch": "1.238.338"
       },
       {
         "name": "Dota 2",
-        "spieler": "738.316",
-        "hoch": "815.487"
+        "spieler": "721.790",
+        "hoch": "789.332"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "461.922",
+        "spieler": "470.849",
         "hoch": "527.219"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "457.293",
+        "spieler": "358.692",
         "hoch": "896.419"
       },
       {
         "name": "ROB RUN",
-        "spieler": "329.546",
+        "spieler": "352.698",
         "hoch": "403.087"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "190.154",
+        "spieler": "185.637",
         "hoch": "203.147"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "118.667",
+        "spieler": "121.218",
         "hoch": "124.597"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "115.869",
+        "spieler": "95.487",
         "hoch": "199.918"
       },
       {
         "name": "War Thunder",
-        "spieler": "91.373",
+        "spieler": "87.094",
         "hoch": "106.294"
       },
       {
-        "name": "ALL PASSENGERS BUCKLE UP Demo",
-        "spieler": "85.864",
-        "hoch": "303.682"
+        "name": "Crab Game",
+        "spieler": "84.533",
+        "hoch": "84.533"
       }
     ],
     "quellen": [
