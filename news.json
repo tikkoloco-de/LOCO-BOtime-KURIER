@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "29.12.2026 16:36"
+    "stand": "29.12.2026 17:37"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "29.12.2026 16:36",
+      "stand": "29.12.2026 17:37",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -133,27 +133,17 @@
       ],
       "epic": [
         {
-          "titel": "Alien: Isolation",
-          "typ": "Zum Behalten",
-          "wert": "",
-          "url": "https://store.epicgames.com/p/alien-isolation?lang=de",
-          "bild": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg?w=400&h=225&quality=medium&resize=1",
-          "bis": "29.12. 17:00",
-          "bis_iso": "2026-12-29T16:00:00+00:00"
-        }
-      ],
-      "gog": [],
-      "naechste": [
-        {
           "titel": "The Survivalists",
           "typ": "Zum Behalten",
           "wert": "",
           "url": "https://store.epicgames.com/p/the-survivalists-a43bfc?lang=de",
-          "bild": "",
-          "ab": "29.12. 17:00",
-          "ab_iso": "2026-12-29T16:00:00+00:00",
-          "store": "Epic Games Store"
-        },
+          "bild": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png?w=400&h=225&quality=medium&resize=1",
+          "bis": "30.12. 17:00",
+          "bis_iso": "2026-12-30T16:00:00+00:00"
+        }
+      ],
+      "gog": [],
+      "naechste": [
         {
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
@@ -168,52 +158,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.156.106",
+          "spieler": "1.111.823",
           "hoch": "1.227.608"
         },
         {
           "name": "Dota 2",
-          "spieler": "779.730",
+          "spieler": "761.089",
           "hoch": "779.730"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "651.773",
+          "spieler": "461.895",
           "hoch": "872.122"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "434.843",
+          "spieler": "450.063",
           "hoch": "487.820"
         },
         {
           "name": "ROB RUN",
-          "spieler": "298.248",
+          "spieler": "323.415",
           "hoch": "387.694"
         },
         {
-          "name": "ALL PASSENGERS BUCKLE UP Demo",
-          "spieler": "201.414",
-          "hoch": "325.544"
+          "name": "Bongo Cat",
+          "spieler": "140.787",
+          "hoch": "193.162"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "156.955",
+          "spieler": "120.679",
           "hoch": "196.138"
         },
         {
-          "name": "Bongo Cat",
-          "spieler": "148.551",
-          "hoch": "197.101"
-        },
-        {
           "name": "Team Fortress 2",
-          "spieler": "119.831",
+          "spieler": "120.575",
           "hoch": "125.714"
         },
         {
+          "name": "ALL PASSENGERS BUCKLE UP Demo",
+          "spieler": "98.126",
+          "hoch": "325.544"
+        },
+        {
           "name": "War Thunder",
-          "spieler": "93.236",
+          "spieler": "87.411",
           "hoch": "97.872"
         }
       ],
@@ -421,7 +411,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "29.12.2026 16:36",
+    "stand": "29.12.2026 17:37",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -454,27 +444,17 @@
     ],
     "epic": [
       {
-        "titel": "Alien: Isolation",
-        "typ": "Zum Behalten",
-        "wert": "",
-        "url": "https://store.epicgames.com/p/alien-isolation?lang=de",
-        "bild": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg?w=400&h=225&quality=medium&resize=1",
-        "bis": "29.12. 17:00",
-        "bis_iso": "2026-12-29T16:00:00+00:00"
-      }
-    ],
-    "gog": [],
-    "naechste": [
-      {
         "titel": "The Survivalists",
         "typ": "Zum Behalten",
         "wert": "",
         "url": "https://store.epicgames.com/p/the-survivalists-a43bfc?lang=de",
-        "bild": "",
-        "ab": "29.12. 17:00",
-        "ab_iso": "2026-12-29T16:00:00+00:00",
-        "store": "Epic Games Store"
-      },
+        "bild": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png?w=400&h=225&quality=medium&resize=1",
+        "bis": "30.12. 17:00",
+        "bis_iso": "2026-12-30T16:00:00+00:00"
+      }
+    ],
+    "gog": [],
+    "naechste": [
       {
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
@@ -489,52 +469,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.156.106",
+        "spieler": "1.111.823",
         "hoch": "1.227.608"
       },
       {
         "name": "Dota 2",
-        "spieler": "779.730",
+        "spieler": "761.089",
         "hoch": "779.730"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "651.773",
+        "spieler": "461.895",
         "hoch": "872.122"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "434.843",
+        "spieler": "450.063",
         "hoch": "487.820"
       },
       {
         "name": "ROB RUN",
-        "spieler": "298.248",
+        "spieler": "323.415",
         "hoch": "387.694"
       },
       {
-        "name": "ALL PASSENGERS BUCKLE UP Demo",
-        "spieler": "201.414",
-        "hoch": "325.544"
+        "name": "Bongo Cat",
+        "spieler": "140.787",
+        "hoch": "193.162"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "156.955",
+        "spieler": "120.679",
         "hoch": "196.138"
       },
       {
-        "name": "Bongo Cat",
-        "spieler": "148.551",
-        "hoch": "197.101"
-      },
-      {
         "name": "Team Fortress 2",
-        "spieler": "119.831",
+        "spieler": "120.575",
         "hoch": "125.714"
       },
       {
+        "name": "ALL PASSENGERS BUCKLE UP Demo",
+        "spieler": "98.126",
+        "hoch": "325.544"
+      },
+      {
         "name": "War Thunder",
-        "spieler": "93.236",
+        "spieler": "87.411",
         "hoch": "97.872"
       }
     ],
