@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "30.12.2026 16:36"
+    "stand": "30.12.2026 17:32"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "30.12.2026 16:36",
+      "stand": "30.12.2026 17:32",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -133,27 +133,17 @@
       ],
       "epic": [
         {
-          "titel": "The Survivalists",
-          "typ": "Zum Behalten",
-          "wert": "",
-          "url": "https://store.epicgames.com/p/the-survivalists-a43bfc?lang=de",
-          "bild": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png?w=400&h=225&quality=medium&resize=1",
-          "bis": "30.12. 17:00",
-          "bis_iso": "2026-12-30T16:00:00+00:00"
-        }
-      ],
-      "gog": [],
-      "naechste": [
-        {
           "titel": "Another Crab's Treasure",
           "typ": "Zum Behalten",
           "wert": "",
           "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46?lang=de",
-          "bild": "",
-          "ab": "30.12. 17:00",
-          "ab_iso": "2026-12-30T16:00:00+00:00",
-          "store": "Epic Games Store"
-        },
+          "bild": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg?w=400&h=225&quality=medium&resize=1",
+          "bis": "31.12. 17:00",
+          "bis_iso": "2026-12-31T16:00:00+00:00"
+        }
+      ],
+      "gog": [],
+      "naechste": [
         {
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
@@ -168,52 +158,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.219.506",
+          "spieler": "1.153.710",
           "hoch": "1.311.202"
         },
         {
           "name": "Dota 2",
-          "spieler": "770.898",
-          "hoch": "776.893"
+          "spieler": "756.988",
+          "hoch": "770.898"
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "677.941",
+          "spieler": "503.936",
           "hoch": "882.601"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "419.237",
+          "spieler": "432.983",
           "hoch": "471.206"
         },
         {
           "name": "ROB RUN",
-          "spieler": "292.097",
+          "spieler": "311.284",
           "hoch": "388.706"
         },
         {
-          "name": "ALL PASSENGERS BUCKLE UP Demo",
-          "spieler": "195.570",
-          "hoch": "302.684"
-        },
-        {
-          "name": "Apex Legends™",
-          "spieler": "160.590",
-          "hoch": "195.658"
-        },
-        {
           "name": "Bongo Cat",
-          "spieler": "155.948",
+          "spieler": "155.345",
           "hoch": "160.660"
         },
         {
+          "name": "Apex Legends™",
+          "spieler": "126.139",
+          "hoch": "195.658"
+        },
+        {
           "name": "Team Fortress 2",
-          "spieler": "109.679",
+          "spieler": "108.572",
           "hoch": "128.505"
         },
         {
+          "name": "ALL PASSENGERS BUCKLE UP Demo",
+          "spieler": "107.346",
+          "hoch": "302.684"
+        },
+        {
           "name": "War Thunder",
-          "spieler": "97.304",
+          "spieler": "90.476",
           "hoch": "103.758"
         }
       ],
@@ -421,7 +411,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "30.12.2026 16:36",
+    "stand": "30.12.2026 17:32",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -454,27 +444,17 @@
     ],
     "epic": [
       {
-        "titel": "The Survivalists",
-        "typ": "Zum Behalten",
-        "wert": "",
-        "url": "https://store.epicgames.com/p/the-survivalists-a43bfc?lang=de",
-        "bild": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png?w=400&h=225&quality=medium&resize=1",
-        "bis": "30.12. 17:00",
-        "bis_iso": "2026-12-30T16:00:00+00:00"
-      }
-    ],
-    "gog": [],
-    "naechste": [
-      {
         "titel": "Another Crab's Treasure",
         "typ": "Zum Behalten",
         "wert": "",
         "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46?lang=de",
-        "bild": "",
-        "ab": "30.12. 17:00",
-        "ab_iso": "2026-12-30T16:00:00+00:00",
-        "store": "Epic Games Store"
-      },
+        "bild": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg?w=400&h=225&quality=medium&resize=1",
+        "bis": "31.12. 17:00",
+        "bis_iso": "2026-12-31T16:00:00+00:00"
+      }
+    ],
+    "gog": [],
+    "naechste": [
       {
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
@@ -489,52 +469,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.219.506",
+        "spieler": "1.153.710",
         "hoch": "1.311.202"
       },
       {
         "name": "Dota 2",
-        "spieler": "770.898",
-        "hoch": "776.893"
+        "spieler": "756.988",
+        "hoch": "770.898"
       },
       {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "677.941",
+        "spieler": "503.936",
         "hoch": "882.601"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "419.237",
+        "spieler": "432.983",
         "hoch": "471.206"
       },
       {
         "name": "ROB RUN",
-        "spieler": "292.097",
+        "spieler": "311.284",
         "hoch": "388.706"
       },
       {
-        "name": "ALL PASSENGERS BUCKLE UP Demo",
-        "spieler": "195.570",
-        "hoch": "302.684"
-      },
-      {
-        "name": "Apex Legends™",
-        "spieler": "160.590",
-        "hoch": "195.658"
-      },
-      {
         "name": "Bongo Cat",
-        "spieler": "155.948",
+        "spieler": "155.345",
         "hoch": "160.660"
       },
       {
+        "name": "Apex Legends™",
+        "spieler": "126.139",
+        "hoch": "195.658"
+      },
+      {
         "name": "Team Fortress 2",
-        "spieler": "109.679",
+        "spieler": "108.572",
         "hoch": "128.505"
       },
       {
+        "name": "ALL PASSENGERS BUCKLE UP Demo",
+        "spieler": "107.346",
+        "hoch": "302.684"
+      },
+      {
         "name": "War Thunder",
-        "spieler": "97.304",
+        "spieler": "90.476",
         "hoch": "103.758"
       }
     ],
