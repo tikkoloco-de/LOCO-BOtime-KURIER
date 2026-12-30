@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "30.12.2026 15:40"
+    "stand": "30.12.2026 16:36"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "30.12.2026 15:40",
+      "stand": "30.12.2026 16:36",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -145,65 +145,75 @@
       "gog": [],
       "naechste": [
         {
+          "titel": "Another Crab's Treasure",
+          "typ": "Zum Behalten",
+          "wert": "",
+          "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46?lang=de",
+          "bild": "",
+          "ab": "30.12. 17:00",
+          "ab_iso": "2026-12-30T16:00:00+00:00",
+          "store": "Epic Games Store"
+        },
+        {
           "titel": "Mystery-Spiel",
           "typ": "Zum Behalten",
           "wert": "",
           "url": "https://store.epicgames.com/free-games?lang=de",
           "bild": "",
-          "ab": "30.12. 17:00",
-          "ab_iso": "2026-12-30T16:00:00+00:00",
+          "ab": "31.12. 17:00",
+          "ab_iso": "2026-12-31T16:00:00+00:00",
           "store": "Epic Games Store"
         }
       ],
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "1.311.202",
+          "spieler": "1.219.506",
           "hoch": "1.311.202"
         },
         {
+          "name": "Dota 2",
+          "spieler": "770.898",
+          "hoch": "776.893"
+        },
+        {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "864.888",
+          "spieler": "677.941",
           "hoch": "882.601"
         },
         {
-          "name": "Dota 2",
-          "spieler": "761.082",
-          "hoch": "779.730"
-        },
-        {
           "name": "Path of Exile 2",
-          "spieler": "393.826",
+          "spieler": "419.237",
           "hoch": "471.206"
         },
         {
-          "name": "ALL PASSENGERS BUCKLE UP Demo",
-          "spieler": "300.122",
-          "hoch": "309.272"
-        },
-        {
           "name": "ROB RUN",
-          "spieler": "267.783",
+          "spieler": "292.097",
           "hoch": "388.706"
         },
         {
+          "name": "ALL PASSENGERS BUCKLE UP Demo",
+          "spieler": "195.570",
+          "hoch": "302.684"
+        },
+        {
           "name": "Apex Legends™",
-          "spieler": "194.408",
+          "spieler": "160.590",
           "hoch": "195.658"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "160.565",
-          "hoch": "160.565"
+          "spieler": "155.948",
+          "hoch": "160.660"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "109.165",
+          "spieler": "109.679",
           "hoch": "128.505"
         },
         {
           "name": "War Thunder",
-          "spieler": "103.741",
+          "spieler": "97.304",
           "hoch": "103.758"
         }
       ],
@@ -411,7 +421,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "30.12.2026 15:40",
+    "stand": "30.12.2026 16:36",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -456,65 +466,75 @@
     "gog": [],
     "naechste": [
       {
+        "titel": "Another Crab's Treasure",
+        "typ": "Zum Behalten",
+        "wert": "",
+        "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46?lang=de",
+        "bild": "",
+        "ab": "30.12. 17:00",
+        "ab_iso": "2026-12-30T16:00:00+00:00",
+        "store": "Epic Games Store"
+      },
+      {
         "titel": "Mystery-Spiel",
         "typ": "Zum Behalten",
         "wert": "",
         "url": "https://store.epicgames.com/free-games?lang=de",
         "bild": "",
-        "ab": "30.12. 17:00",
-        "ab_iso": "2026-12-30T16:00:00+00:00",
+        "ab": "31.12. 17:00",
+        "ab_iso": "2026-12-31T16:00:00+00:00",
         "store": "Epic Games Store"
       }
     ],
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "1.311.202",
+        "spieler": "1.219.506",
         "hoch": "1.311.202"
       },
       {
+        "name": "Dota 2",
+        "spieler": "770.898",
+        "hoch": "776.893"
+      },
+      {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "864.888",
+        "spieler": "677.941",
         "hoch": "882.601"
       },
       {
-        "name": "Dota 2",
-        "spieler": "761.082",
-        "hoch": "779.730"
-      },
-      {
         "name": "Path of Exile 2",
-        "spieler": "393.826",
+        "spieler": "419.237",
         "hoch": "471.206"
       },
       {
-        "name": "ALL PASSENGERS BUCKLE UP Demo",
-        "spieler": "300.122",
-        "hoch": "309.272"
-      },
-      {
         "name": "ROB RUN",
-        "spieler": "267.783",
+        "spieler": "292.097",
         "hoch": "388.706"
       },
       {
+        "name": "ALL PASSENGERS BUCKLE UP Demo",
+        "spieler": "195.570",
+        "hoch": "302.684"
+      },
+      {
         "name": "Apex Legends™",
-        "spieler": "194.408",
+        "spieler": "160.590",
         "hoch": "195.658"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "160.565",
-        "hoch": "160.565"
+        "spieler": "155.948",
+        "hoch": "160.660"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "109.165",
+        "spieler": "109.679",
         "hoch": "128.505"
       },
       {
         "name": "War Thunder",
-        "spieler": "103.741",
+        "spieler": "97.304",
         "hoch": "103.758"
       }
     ],
