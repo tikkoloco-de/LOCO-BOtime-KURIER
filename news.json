@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "02.01.2027 02:44"
+    "stand": "02.01.2027 03:33"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "02.01.2027 02:44",
+      "stand": "02.01.2027 03:33",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -147,52 +147,52 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "616.410",
+          "spieler": "580.758",
           "hoch": "1.244.644"
         },
         {
           "name": "Dota 2",
-          "spieler": "435.607",
+          "spieler": "428.313",
           "hoch": "810.983"
         },
         {
           "name": "Path of Exile 2",
-          "spieler": "364.228",
+          "spieler": "348.503",
           "hoch": "487.409"
         },
         {
           "name": "ROB RUN",
-          "spieler": "279.206",
+          "spieler": "249.483",
           "hoch": "381.903"
         },
         {
-          "name": "Bongo Cat",
-          "spieler": "133.307",
-          "hoch": "158.817"
-        },
-        {
           "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "130.924",
+          "spieler": "157.808",
           "hoch": "805.067"
         },
         {
+          "name": "Bongo Cat",
+          "spieler": "135.136",
+          "hoch": "158.817"
+        },
+        {
           "name": "Team Fortress 2",
-          "spieler": "114.167",
+          "spieler": "112.603",
           "hoch": "126.128"
         },
         {
           "name": "Tom Clancy's Rainbow Six Siege",
-          "spieler": "99.170",
+          "spieler": "100.748",
           "hoch": "107.643"
         },
         {
           "name": "Marvel Rivals",
-          "spieler": "92.239",
-          "hoch": "92.239"
+          "spieler": "94.574",
+          "hoch": "94.574"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "63.120",
+          "spieler": "69.237",
           "hoch": "184.599"
         }
       ],
@@ -400,7 +400,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "02.01.2027 02:44",
+    "stand": "02.01.2027 03:33",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -447,52 +447,52 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "616.410",
+        "spieler": "580.758",
         "hoch": "1.244.644"
       },
       {
         "name": "Dota 2",
-        "spieler": "435.607",
+        "spieler": "428.313",
         "hoch": "810.983"
       },
       {
         "name": "Path of Exile 2",
-        "spieler": "364.228",
+        "spieler": "348.503",
         "hoch": "487.409"
       },
       {
         "name": "ROB RUN",
-        "spieler": "279.206",
+        "spieler": "249.483",
         "hoch": "381.903"
       },
       {
-        "name": "Bongo Cat",
-        "spieler": "133.307",
-        "hoch": "158.817"
-      },
-      {
         "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "130.924",
+        "spieler": "157.808",
         "hoch": "805.067"
       },
       {
+        "name": "Bongo Cat",
+        "spieler": "135.136",
+        "hoch": "158.817"
+      },
+      {
         "name": "Team Fortress 2",
-        "spieler": "114.167",
+        "spieler": "112.603",
         "hoch": "126.128"
       },
       {
         "name": "Tom Clancy's Rainbow Six Siege",
-        "spieler": "99.170",
+        "spieler": "100.748",
         "hoch": "107.643"
       },
       {
         "name": "Marvel Rivals",
-        "spieler": "92.239",
-        "hoch": "92.239"
+        "spieler": "94.574",
+        "hoch": "94.574"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "63.120",
+        "spieler": "69.237",
         "hoch": "184.599"
       }
     ],
