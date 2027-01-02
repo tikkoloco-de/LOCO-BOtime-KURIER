@@ -4,7 +4,7 @@
     "kw": "KW 51",
     "hinweis": "Vorlage – Text wird beim naechsten Lauf mit GEMINI_API_KEY erzeugt.",
     "aufhaenger": "Gratis: The Holiday Express (statt 6,99 €)",
-    "stand": "02.01.2027 09:30"
+    "stand": "02.01.2027 10:25"
   },
   "seite1": {
     "schlagzeile": "EUROPA UND INDIEN: EIN HANDELSABKOMMEN MIT GEWICHT",
@@ -100,7 +100,7 @@
     "updates_text": "PC Gamer hebt neue Inhalte für Hollow Knight: Silksong, Subnautica 2 und Path of Exile 2 hervor. Gute Updates können bestehende Spiele über Monate lebendig halten.",
     "fazit": "Lieber ein starkes Spiel mit 20 guten Stunden als 100 Stunden Beschäftigung ohne echten Mehrwert.",
     "gratis": {
-      "stand": "02.01.2027 09:30",
+      "stand": "02.01.2027 10:25",
       "steam": [
         {
           "titel": "The Holiday Express",
@@ -147,53 +147,53 @@
       "f2p": [
         {
           "name": "Counter-Strike 2",
-          "spieler": "736.269",
+          "spieler": "782.182",
           "hoch": "1.244.644"
         },
         {
-          "name": "PUBG: BATTLEGROUNDS",
-          "spieler": "518.854",
-          "hoch": "805.067"
-        },
-        {
           "name": "Dota 2",
-          "spieler": "509.086",
+          "spieler": "544.074",
           "hoch": "810.983"
         },
         {
+          "name": "PUBG: BATTLEGROUNDS",
+          "spieler": "506.990",
+          "hoch": "805.067"
+        },
+        {
           "name": "Path of Exile 2",
-          "spieler": "278.870",
+          "spieler": "289.276",
           "hoch": "487.409"
         },
         {
           "name": "Bongo Cat",
-          "spieler": "143.438",
+          "spieler": "145.930",
           "hoch": "158.817"
         },
         {
           "name": "ROB RUN",
-          "spieler": "139.234",
+          "spieler": "144.761",
           "hoch": "381.903"
         },
         {
           "name": "Apex Legends™",
-          "spieler": "127.810",
+          "spieler": "120.820",
           "hoch": "184.599"
         },
         {
           "name": "Team Fortress 2",
-          "spieler": "109.148",
+          "spieler": "110.770",
           "hoch": "126.128"
         },
         {
           "name": "ALL PASSENGERS BUCKLE UP Demo",
-          "spieler": "91.539",
+          "spieler": "91.087",
           "hoch": "241.926"
         },
         {
           "name": "Crab Game",
-          "spieler": "77.644",
-          "hoch": "78.541"
+          "spieler": "80.083",
+          "hoch": "80.083"
         }
       ],
       "quellen": [
@@ -400,7 +400,7 @@
     "reel_skript": "„Das sind die Themen des Tages im LOCO BOtime KURIER! Die EU und Indien haben ein großes Handelsabkommen unterzeichnet. In Berlin geht es um neue Regeln für den Mieterschutz. In Ostfriesland bleibt die A31-Baustelle zwischen Riepe und Emden ein Thema. Und in der Bundesliga führt Borussia Dortmund die Tabelle an. Mehr Nachrichten, Gaming und Ostfriesland gibt es im LOCO BOtime KURIER. Bleibt informiert!“"
   },
   "gratis": {
-    "stand": "02.01.2027 09:30",
+    "stand": "02.01.2027 10:25",
     "steam": [
       {
         "titel": "The Holiday Express",
@@ -447,53 +447,53 @@
     "f2p": [
       {
         "name": "Counter-Strike 2",
-        "spieler": "736.269",
+        "spieler": "782.182",
         "hoch": "1.244.644"
       },
       {
-        "name": "PUBG: BATTLEGROUNDS",
-        "spieler": "518.854",
-        "hoch": "805.067"
-      },
-      {
         "name": "Dota 2",
-        "spieler": "509.086",
+        "spieler": "544.074",
         "hoch": "810.983"
       },
       {
+        "name": "PUBG: BATTLEGROUNDS",
+        "spieler": "506.990",
+        "hoch": "805.067"
+      },
+      {
         "name": "Path of Exile 2",
-        "spieler": "278.870",
+        "spieler": "289.276",
         "hoch": "487.409"
       },
       {
         "name": "Bongo Cat",
-        "spieler": "143.438",
+        "spieler": "145.930",
         "hoch": "158.817"
       },
       {
         "name": "ROB RUN",
-        "spieler": "139.234",
+        "spieler": "144.761",
         "hoch": "381.903"
       },
       {
         "name": "Apex Legends™",
-        "spieler": "127.810",
+        "spieler": "120.820",
         "hoch": "184.599"
       },
       {
         "name": "Team Fortress 2",
-        "spieler": "109.148",
+        "spieler": "110.770",
         "hoch": "126.128"
       },
       {
         "name": "ALL PASSENGERS BUCKLE UP Demo",
-        "spieler": "91.539",
+        "spieler": "91.087",
         "hoch": "241.926"
       },
       {
         "name": "Crab Game",
-        "spieler": "77.644",
-        "hoch": "78.541"
+        "spieler": "80.083",
+        "hoch": "80.083"
       }
     ],
     "quellen": [
